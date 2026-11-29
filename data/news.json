@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:21+09:00",
+ "updated": "2026-11-29T11:37+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,7 +49,7 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 100
+   "count": 34
   },
   {
    "name": "Google ニュース「スマート畜産」",
@@ -59,17 +59,17 @@
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 68
+   "count": 100
   },
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 54
+   "count": 53
   },
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 100
+   "count": 37
   },
   {
    "name": "Google ニュース「農業 AI」",
@@ -79,7 +79,7 @@
   {
    "name": "Google ニュース「農機の展示会」",
    "ok": true,
-   "count": 47
+   "count": 100
   },
   {
    "name": "Google ニュース「農業のセミナー」",
@@ -124,22 +124,22 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 53
+   "count": 100
   },
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 74
+   "count": 35
   },
   {
    "name": "Google News \"ag events\"",
    "ok": true,
-   "count": 77
+   "count": 78
   },
   {
    "name": "Google News \"farm IoT\"",
    "ok": true,
-   "count": 48
+   "count": 100
   },
   {
    "name": "AllAfrica Agriculture",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Kilimo News（ケニア）",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "name": "Smart Farmer Kenya",
@@ -179,17 +179,17 @@
   {
    "name": "Google News Kenya",
    "ok": true,
-   "count": 68
+   "count": 67
   },
   {
    "name": "Google News Tanzania",
    "ok": true,
-   "count": 42
+   "count": 100
   },
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 67
+   "count": 22
   },
   {
    "name": "Google News Africa agritech",
@@ -198,6 +198,21 @@
   }
  ],
  "items": [
+  {
+   "title": "ジャージーと巨大ソフトクリームにご対面！よこすか関口牧場からプレゼントも！",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJaVcwWXB0YVNmR3RKcmhpWFY5N013ZGdPWFp5RGxNdUliNkxXaFJjUGlCMnpBaTJvQ1FGUVlvNHE4aF9wR1pUaTRZdE80N0IzZmc?oc=5",
+   "publisher": "TBSラジオ",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-29T08:00+09:00",
+   "first_seen": "2026-11-29T11:37+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
   {
    "title": "2,000 walk in Nairobi to champion Africa’s animal resources",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXp3UEpRc21NcUM2YS1aUGlNeHRabHlVZC1xWGs4R0JhMkJiQ2RSQVQ5VGtmWFpRa1RiRWV3a2N3OUotZ1dxOG8ydzliVUpwQ0pQMzd3bHA4S0NNNjhraWZyRFlZYXZKdHVFLXNTOXdDM0pFTTd1S1d0RnJqMFpFaEdjblE1Z28?oc=5",
@@ -22843,6 +22858,21 @@
    "area": "africa"
   },
   {
+   "title": "AfDB Approves USD 60 Million Loan for Tanzania Agricultural Bank Recapitalisation Targeting 8,000 Jobs",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvUW5vTkJaSHVxR3hDaDRoYXQ1dUdhdGVHZmFWYmw0d1pBM05ld1c3RDNqRXdEUE4zTEk2dnRxTmpJYzN1cW9VNENObUI1UmxCOTRCSElDdi1MNXpEVlpHd0VtOGNqYllYSFliSTNDRzJsZjdma0tSSg?oc=5",
+   "publisher": "TanzaniaInvest",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-11-08T17:00+09:00",
+   "first_seen": "2026-11-29T11:37+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
    "title": "AI has identified thousands of animals that people had overlooked",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0lhS3IwWlJEZExMX05UU2dWX29qUmNscVFtenZCVVhuNUdnU3VFODlxdlFvNFJhVXZTRzJpenBSTHpMVUZ2ZzU0VmpvZ0RFSGVmZHd5ZU1EVFQyOXVINFhDeE0xY3JhS2xtSE1wbU84WkJhc1UxNDd0MHU0Y29VVnpZcGZ4ZXA2TUE?oc=5",
    "publisher": "UkrMedia News",
@@ -30805,25 +30835,6 @@
    "first_seen": "2026-11-04T21:08+09:00",
    "lang": "ja",
    "area": "japan"
-  },
-  {
-   "title": "Droughts, floods and how drones help",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaWxNbW5QeEQwWjA0ZU9EcURsYnkwUVlmVktfa1FvYTFGX09qa0k3TzRuWjRQQWFVQ1dlU3ZmS3NyaEx5RVRGS2xpbXNSOVg4clNVMGdhbTlEeGdNb1djQXZ6VkFKWmg5TDBOd2lpaXBqVUVrTWxrTG1EeGtDNHBSREhrNFBsdTdoNUVjbnpfbGtJbEdzOEp6eDczVEF3VDk3eXNYUkZERGFtVDVPUENBTzNvT2lvUTVVS25XblJwLVVKdURSNF9GTlRVY19saGswZDJ1dXRUbURwZw?oc=5",
-   "publisher": "Toowoomba Chronicle",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-10-30T10:19+09:00",
-   "first_seen": "2026-11-03T22:13+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "summary": "干ばつや洪水といった気象災害に対して、ドローンがどのように役立つかを取り上げる記事。",
-   "title_ja": "干ばつや洪水とドローンの役割",
-   "summary_en": "This article looks at how drones can help farmers during droughts and floods.",
-   "summary_v": 2
   }
  ]
 }
