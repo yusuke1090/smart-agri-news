@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:48+09:00",
+ "updated": "2026-12-01T21:05+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,27 +49,27 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 28
+   "count": 100
   },
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 37
+   "count": 43
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 94
+   "count": 93
   },
   {
    "name": "Google ニュース「畜産 IoT」",
-   "ok": true,
-   "count": 51
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 36
+   "count": 100
   },
   {
    "name": "Google ニュース「農業 AI」",
@@ -109,7 +109,7 @@
   {
    "name": "Farm Progress",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "name": "Agriland",
@@ -124,17 +124,17 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 100
+   "count": 51
   },
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 34
+   "count": 72
   },
   {
    "name": "Google News \"ag events\"",
    "ok": true,
-   "count": 76
+   "count": 33
   },
   {
    "name": "Google News \"farm IoT\"",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Kilimo News（ケニア）",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "name": "Smart Farmer Kenya",
@@ -178,8 +178,8 @@
   },
   {
    "name": "Google News Kenya",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google News Tanzania",
@@ -194,10 +194,26 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 45
+   "count": 13
   }
  ],
  "items": [
+  {
+   "title": "Schreiber Foods acquires Get Real Foods, pledges investment in Australian dairy manufacturing",
+   "link": "https://www.dairyreporter.com/Article/2026/12/01/schreiber-foods-acquires-get-real-foods-pledges-investment-in-australian-dairy-manufacturing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
+   "publisher": "DairyReporter",
+   "via": "DairyReporter",
+   "region": "world",
+   "snippet": "US giant Schreiber Foods is to invest in Australian dairy manufacturing as it completes the acquisition of Get Real Foods.",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-01T20:47+09:00",
+   "first_seen": "2026-12-01T21:05+09:00",
+   "lang": "en",
+   "area": "overseas",
+   "desc_checked": true
+  },
   {
    "title": "Proparco invests US$163,737.6 in Kenya’s Farm to Feed",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNM3BrTVZkUXdWT25rSk1lQWg4YzBmNk9HOWxzVnY0Um5KYVJvMnNfM3hUWl85S256MjVRUVhvNjN3NmNfT3QzVldKbjRhdGxPTDVDMnJUeUk2WHYtQXRCY205RjJvSUFmaVB3bngzU0ZDV0tNbXJqNUhzZThpYWFoc1NTVkpZTUNhcDRr?oc=5",
