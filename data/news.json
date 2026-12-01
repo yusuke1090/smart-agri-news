@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:14+09:00",
+ "updated": "2026-12-01T21:31+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,27 +49,27 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 28
+   "count": 100
   },
   {
    "name": "Google ニュース「スマート畜産」",
-   "ok": true,
-   "count": 37
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 100
+   "count": 93
   },
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 50
+   "count": 10
   },
   {
    "name": "Google ニュース「農業 IoT」",
-   "ok": true,
-   "count": 37
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「農業 AI」",
@@ -78,13 +78,13 @@
   },
   {
    "name": "Google ニュース「農機の展示会」",
-   "ok": true,
-   "count": 48
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「農業のセミナー」",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "count": 0
   },
   {
    "name": "AgFunderNews",
@@ -129,12 +129,12 @@
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 35
+   "count": 34
   },
   {
    "name": "Google News \"ag events\"",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "name": "Google News \"farm IoT\"",
@@ -184,20 +184,50 @@
   {
    "name": "Google News Tanzania",
    "ok": true,
-   "count": 36
+   "count": 100
   },
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 74
+   "count": 29
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 13
+   "count": 44
   }
  ],
  "items": [
+  {
+   "title": "Port of Cape Town launches US$1.2M operational excellence programme",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORm45VUJNb082Z2dibkVVOFFGMzYyZ1dBNlNtYzE3bHN6SzZHUVZaLTBnZDFqdTROSG5zS2NsNDR4a1NNUUNpc3ZvVDRoY2Y5bWdsS2c5VDlaLVhDNDlUVkU2R3REUWtfNXRTbDNZWUVwaUE3VUtGOWVnOExhdFN5V2xhZFBtc1F3bV9LR21TXzhjUHJxSEJBaXVNTXVzaFlT?oc=5",
+   "publisher": "Food Business Middle East & Africa",
+   "via": "Google News Africa ag events",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "event"
+   ],
+   "published": "2026-12-01T21:17+09:00",
+   "first_seen": "2026-12-01T21:31+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Farmers ‘left shortchanged’ by weighing scheme budget",
+   "link": "https://www.agriland.ie/farming-news/farmers-left-shortchanged-by-weighing-scheme-budget/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "A farm organisation has claimed that farmers have been “left shortchanged” by an inadequate budget in the National Dairy Beef Weighing Scheme. Around €4.1 million in payments have begun issuing to farmers under the National Dairy Beef Weighing Scheme 2026. However, as a result of oversubscription of…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-01T21:15+09:00",
+   "first_seen": "2026-12-01T21:31+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
   {
    "title": "Mumias sugar farmers receive US$3.7M in bonus payments",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2VPcFFHMkx2MjNlRWhPZHRMS3RGcEFYcm5VcUdxbVV2RkF4dVVBVkRPQkpCZUNkV2NveWlHUVVSYTNqT1g0VDIxVDNMYXl5dEdSV0FYNENXQ2FMZlFfTEVBUEktWVRtcDVTYWszSXR2bi0zQ3RlTXFXYldhRU1QejlCZ1JxVFd4SGNSSllqQQ?oc=5",
@@ -12309,6 +12339,21 @@
    "first_seen": "2026-11-20T11:35+09:00",
    "lang": "en",
    "area": "africa"
+  },
+  {
+   "title": "More than 400 ag groups call on Congress to pass a farm bill, Baldwin says negotiations still underway",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcTVibDd5bU5KcWpLMl96Y09zSkZHLVBRVUxGbWVPc0hVUVQ4eWlnT2FvWnNPT0NmWVAyN2FPOC1KSkpMY1BPOEFwYmdFWDhBT1c5RlQ4RXdjQ25HTjZHTXAwUDF2ZDRWTURvdVc0QlpoQTZhZTY4T3dEWXA2RmNoVllRUkJrUU40b3NWUjV4TW1SUENpNjB6VUt0Tzc2d2dnOXlsSW9sd2Q1OWJyV3BMNGsxcGpfMGhLR3RpVEFvRk4yLVl6QXZmV1BrN25ubGIwZUE?oc=5",
+   "publisher": "Brownfield Ag News",
+   "via": "Google News \"ag events\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "event"
+   ],
+   "published": "2026-11-20T00:01+09:00",
+   "first_seen": "2026-12-01T21:31+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "Tanzania steps up fight against antimicrobial resistance",
@@ -32338,23 +32383,6 @@
    "summary": "秋に生まれる子牛の育成では、乳だけでなく水も健康のためにとても大切だと説明する記事。",
    "title_ja": "秋の分娩シーズン：初期の健康に水が欠かせない理由",
    "summary_en": "For young calves, water is as important as milk for early health.",
-   "summary_v": 2
-  },
-  {
-   "title": "中国広東省で無人農機実演 農業の新たな姿示す",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ILV92cFJRazlfcnl5R3laWUJ6M1NzNzFCRlM3RlNqUDRzQVdTOG9hYlZLOXYwZmFDdXd3OTRZZ1VnXzhsT3AzR1JvYnBrS0thWkJ6RGpoQ2ZrNTM5RlZfOHQwT1U1UFFqbTY4ZkhycUdhVmZTdEhoamtQdEM?oc=5",
-   "publisher": "新華網日本語",
-   "via": "Google ニュース「スマート農業」",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-01T21:28+09:00",
-   "first_seen": "2026-11-03T22:07+09:00",
-   "region": "jp",
-   "lang": "ja",
-   "area": "overseas",
-   "summary": "中国広東省で無人農機の実演が行われ、農業の新しい姿が示された。",
    "summary_v": 2
   }
  ]
