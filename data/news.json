@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:05+09:00",
+ "updated": "2026-12-01T21:14+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,42 +49,42 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 100
+   "count": 28
   },
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 43
+   "count": 37
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 93
-  },
-  {
-   "name": "Google ニュース「畜産 IoT」",
-   "ok": false,
-   "count": 0
-  },
-  {
-   "name": "Google ニュース「農業 IoT」",
-   "ok": true,
    "count": 100
   },
   {
-   "name": "Google ニュース「農業 AI」",
+   "name": "Google ニュース「畜産 IoT」",
    "ok": true,
    "count": 50
   },
   {
-   "name": "Google ニュース「農機の展示会」",
+   "name": "Google ニュース「農業 IoT」",
+   "ok": true,
+   "count": 37
+  },
+  {
+   "name": "Google ニュース「農業 AI」",
    "ok": true,
    "count": 100
   },
   {
+   "name": "Google ニュース「農機の展示会」",
+   "ok": true,
+   "count": 48
+  },
+  {
    "name": "Google ニュース「農業のセミナー」",
    "ok": true,
-   "count": 6
+   "count": 12
   },
   {
    "name": "AgFunderNews",
@@ -109,7 +109,7 @@
   {
    "name": "Farm Progress",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "name": "Agriland",
@@ -124,12 +124,12 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 51
+   "count": 100
   },
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 72
+   "count": 35
   },
   {
    "name": "Google News \"ag events\"",
@@ -178,18 +178,18 @@
   },
   {
    "name": "Google News Kenya",
-   "ok": false,
-   "count": 0
-  },
-  {
-   "name": "Google News Tanzania",
    "ok": true,
    "count": 100
   },
   {
+   "name": "Google News Tanzania",
+   "ok": true,
+   "count": 36
+  },
+  {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 73
+   "count": 74
   },
   {
    "name": "Google News Africa agritech",
@@ -198,6 +198,36 @@
   }
  ],
  "items": [
+  {
+   "title": "Mumias sugar farmers receive US$3.7M in bonus payments",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb2VPcFFHMkx2MjNlRWhPZHRMS3RGcEFYcm5VcUdxbVV2RkF4dVVBVkRPQkpCZUNkV2NveWlHUVVSYTNqT1g0VDIxVDNMYXl5dEdSV0FYNENXQ2FMZlFfTEVBUEktWVRtcDVTYWszSXR2bi0zQ3RlTXFXYldhRU1QejlCZ1JxVFd4SGNSSllqQQ?oc=5",
+   "publisher": "Food Business Middle East & Africa",
+   "via": "Google News Africa ag events",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "event"
+   ],
+   "published": "2026-12-01T21:11+09:00",
+   "first_seen": "2026-12-01T21:14+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Tanzania targets 50,000 tonnes in meat exports by 2030",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHhSaTJ4aF9fNE80cWpXakszNzVaUWcxSXZqVVlWSEdoUTJ0TTJ4TWY5WWlfc3d3MFhCMkNhcW1scWxTTGp3dWdTb3BEUEs5YzQ2RENzWUtGZElWQVR0U0Y2djBYUXJIVVlmYm9RQTBjc3U0WTlZR1lRYlFvS3NJWGZ2SzVBMGQ4TVFzaTJFbw?oc=5",
+   "publisher": "Food Business Middle East & Africa",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-01T21:06+09:00",
+   "first_seen": "2026-12-01T21:14+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
   {
    "title": "Schreiber Foods acquires Get Real Foods, pledges investment in Australian dairy manufacturing",
    "link": "https://www.dairyreporter.com/Article/2026/12/01/schreiber-foods-acquires-get-real-foods-pledges-investment-in-australian-dairy-manufacturing/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
@@ -352,6 +382,21 @@
    "area": "overseas"
   },
   {
+   "title": "酪農家と消費者の架け橋プロジェクト",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uRWNSc1lHb2JHZDFTMU54MUxzenZab2NuTFVzd0l4RFZqbDRUVHFIYkhkNWFaNXo0NXQ1WDJ1MjNMZzN5cFV3MExuR2UxZ2hUaERMRGl3NW01RmFLMFE?oc=5",
+   "publisher": "栃木県公式ホームページ",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-01T19:16+09:00",
+   "first_seen": "2026-12-01T21:14+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "ZEエナジー、高含水率の家畜ふんや汚泥などバイオ炭と熱に変える乾燥・炭化一体型「SFDCシリーズ」を受注開始",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90MENVdzZWUGZFc0JnN0swLWlWbENzZjUtNGItTll0cDRTTmsxUEd2ejdLWjg4T0pIRnZPcFRrTjJkU2c2VGhLX2lBVXZyU3VGWnhjSlE5RmU0M3VseW85bnhzNDlhSzdx?oc=5",
    "publisher": "ニコニコニュース",
@@ -393,6 +438,21 @@
    ],
    "published": "2026-12-01T18:00+09:00",
    "first_seen": "2026-12-01T19:10+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "【農学部】アグリビジネス創出フェア2026（東京ビッグサイト）で農学部園芸科学研究室が「カリウム制御野菜（メロン、イチゴ、サツマイモ）」について出展しました",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PZmR4ZnJ4NTktLVhMMlRSRFk4WmNva1ZrQjRLVnA1VzdQbUw5MnFZNE85ZXhLanJsbVBwRmJ4YjlTOTZfRGRHWm8zM3l0UFJEd3dpdzhR?oc=5",
+   "publisher": "摂南大学",
+   "via": "Google ニュース「農機の展示会」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "event"
+   ],
+   "published": "2026-12-01T17:57+09:00",
+   "first_seen": "2026-12-01T21:14+09:00",
    "lang": "ja",
    "area": "japan"
   },
