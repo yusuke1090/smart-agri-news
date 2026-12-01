@@ -114,16 +114,30 @@ def timeline():
             f'font-family="{FONT}">' + "".join(out + body) + "</svg>\n")
 
 
-def timeline_json():
-    """伝言板の board.html が、棒を押すとくわしく見られる年表にするためのデータ（svg と同じ名前の .json）"""
+def months_between(a, b):
+    (y0, m0), (y1, m1) = map(int, a.split("-")), map(int, b.split("-"))
+    return (y1 - y0) * 12 + m1 - m0 + 1
+
+
+def roadmap_json(start, months, items):
+    """board.html の年表のデータ。棒に5つ目（中の年表）があれば、押すと中にその年表が開く"""
     keys = {"僕": "me", "A": "you", "2人": "both"}
     kind = {None: "event", "TRIP": "trip", "GOAL": "goal"}
-    lanes = [{"name": lane, "key": keys[lane],
-              "items": [{"start": s, "end": e if e not in kind else None, "kind": kind.get(e, "bar"),
-                         "label": label, "details": details}
-                        for s, e, label, details in roadmap7.ITEMS[lane]]}
-             for lane in keys]
-    return json.dumps({"start": "%d-%02d" % START, "months": MONTHS, "lanes": lanes}, ensure_ascii=False, indent=1) + "\n"
+
+    def item(s, e, label, details, *sub):
+        it = {"start": s, "end": e if e not in kind else None, "kind": kind.get(e, "bar"), "label": label, "details": details}
+        if e not in kind:   # board.html の棒（1か月 92px、文字 13px）に名前が入るか
+            assert text_w(label, 13) + 20 <= months_between(s, e) * 92 - 6, f"短すぎる: {label}"
+        if sub:
+            it["sub"] = roadmap_json(s, months_between(s, e), sub[0])
+        return it
+    return {"start": start, "months": months,
+            "lanes": [{"name": lane, "key": keys[lane], "items": [item(*it) for it in items[lane]]} for lane in keys if lane in items]}
+
+
+def timeline_json():
+    """伝言板の board.html が、棒を押すとくわしく見られる年表にするためのデータ（svg と同じ名前の .json）"""
+    return json.dumps(roadmap_json("%d-%02d" % START, MONTHS, roadmap7.ITEMS), ensure_ascii=False, indent=1) + "\n"
 
 
 def main():

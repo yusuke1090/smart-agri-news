@@ -368,6 +368,7 @@ footer a { color: var(--link); }
   }
 
   // ---------- 年表（〇〇-timeline.svg と同じ名前の .json があれば、棒を押すとくわしく見られる年表にする） ----------
+  // 棒に sub（中の年表）があれば、押すと説明の下にその年表が開く（#7 の「カラス撃退器の作成」）
   // json は tools/make_board_figures.py が作る。GitHub の画面では、今までどおり svg の画像が出る
   var MW = 92, LW = 48, TRACK = 34;   // 1か月の幅、左の欄の幅、1段の高さ
   function roadmap(im) {
@@ -376,10 +377,13 @@ footer a { color: var(--link); }
       .then(function (j) {
         var a = im.parentNode, p = a.parentNode, el = roadmapEl(j);
         (p.tagName === "P" && p.childNodes.length === 1 ? p : a).replaceWith(el);
-        var s = el.querySelector(".rm-scroll"), t = el.querySelector(".rm-today");   // 今日の少し前から見せる
-        if (t) s.scrollLeft = Math.max(0, parseFloat(t.style.left) - LW - MW);
+        toToday(el);
       })
       .catch(function () { return loaded(im); });
+  }
+  function toToday(el) {   // 今日の少し前から見せる
+    var s = el.querySelector(".rm-scroll"), t = s.querySelector(":scope > .rm-grid > .rm-today");
+    if (t) s.scrollLeft = Math.max(0, parseFloat(t.style.left) - LW - MW);
   }
   function ymIndex(start, ym) {
     var a = start.split("-"), b = ym.split("-");
@@ -431,6 +435,7 @@ footer a { color: var(--link); }
     var detail = el.querySelector(".rm-detail"), cur = null;
     function close() { if (cur) cur.classList.remove("on"); cur = null; detail.hidden = true; }
     el.addEventListener("click", function (e) {
+      if (e.target.closest(".rm") !== el) return;   // 中に開いた年表の中を押したときは、その年表に任せる
       var btn = e.target.closest(".rm-bar");
       if (e.target.closest(".rm-x") || (btn && btn === cur)) return close();
       if (!btn) return;
@@ -441,7 +446,9 @@ footer a { color: var(--link); }
         + '</b><button type="button" class="rm-x" aria-label="閉じる">×</button></div>'
         + '<div class="rm-when">' + ymText(it) + "</div>"
         + "<ul>" + it.details.map(function (d) { return "<li>" + inline(d) + "</li>"; }).join("") + "</ul>";
+      if (it.sub) { var sub = roadmapEl(it.sub); detail.appendChild(sub); }   // 棒の中の年表（だれがいつ何をするか）
       detail.hidden = false;
+      if (sub) toToday(sub);
       var b = el.closest(".body");
       if (b && b.classList.contains("fold")) unfold(b);
     });
