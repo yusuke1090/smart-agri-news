@@ -171,12 +171,10 @@ footer a { color: var(--link); }
 <section class="intro">
   <div class="wrap">
     <h1>📝 伝言板</h1>
-    <p class="lead" id="lead">将来やりたいこと・アイデア・相談を書き込む場所です。誰でも読めます。書き込みと編集には GitHub のアカウント（無料）が必要です。</p>
-    <p class="lead">「やりたいこと」「アイデア」には、似たことをしている会社や製品を調べた結果（🔎 関連する事業）を付けています。</p>
+    <p class="lead">将来やりたいこと・アイデア・相談を書き込む場所です。</p>
     <div class="actions">
       <button class="btn" id="openForm" type="button" hidden>＋ 書き込む（アカウント不要）</button>
       <a class="btn" id="post" href="https://github.com/yusuke1090/smart-agri-news/issues/new?template=board.yml" target="_blank" rel="noopener">＋ 書き込む</a>
-      <a class="btn sub" href="https://github.com/yusuke1090/smart-agri-news/issues?q=label%3A%E4%BC%9D%E8%A8%80%E6%9D%BF" target="_blank" rel="noopener">GitHub で一覧を見る</a>
     </div>
     <form class="form" id="postForm" hidden autocomplete="off">
       <div class="row">
@@ -211,8 +209,6 @@ footer a { color: var(--link); }
 
 <footer>
   <div class="wrap">
-    <p>書き込みは GitHub の Issues（ラベル「伝言板」）に保存され、このページはそれを表示しています。アカウントなしのフォームから書いたものは、サイトの持ち主のアカウントで保存され、書いた人の名前は本文に入ります。書き込んだ内容は誰でも見られるので、個人情報は書かないでください。</p>
-    <p>「🔎 関連する事業」は、Claude（AI）がウェブで調べてまとめたものです。調べた日の時点の内容で、まちがいや古い情報を含むことがあります。出典のページで確かめてください。</p>
     <p><a href="./">スマート農業News</a> ・ <a href="https://github.com/yusuke1090/smart-agri-news" target="_blank" rel="noopener">GitHub</a></p>
   </div>
 </footer>
@@ -526,7 +522,6 @@ footer a { color: var(--link); }
     $("howtoForm").hidden = false;
     $("post").classList.add("sub");
     $("post").textContent = "GitHub で書き込む";
-    $("lead").textContent = "将来やりたいこと・アイデア・相談を書き込む場所です。誰でも読めます。合言葉を知っていれば、アカウントなしで書き込めます（GitHub のアカウントでも書けます）。";
     $("openForm").onclick = function () {
       postForm.hidden = !postForm.hidden;
       if (!postForm.hidden) { fillSaved(postForm); $("fTitle").focus(); }
