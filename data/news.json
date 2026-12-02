@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:37+09:00",
+ "updated": "2026-12-02T20:38+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,27 +49,27 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 28
+   "count": 100
   },
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 43
+   "count": 38
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 81
+   "count": 102
   },
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 10
+   "count": 51
   },
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 100
+   "count": 35
   },
   {
    "name": "Google ニュース「農業 AI」",
@@ -84,7 +84,7 @@
   {
    "name": "Google ニュース「農業のセミナー」",
    "ok": true,
-   "count": 8
+   "count": 11
   },
   {
    "name": "AgFunderNews",
@@ -134,7 +134,7 @@
   {
    "name": "Google News \"ag events\"",
    "ok": true,
-   "count": 33
+   "count": 76
   },
   {
    "name": "Google News \"farm IoT\"",
@@ -179,22 +179,22 @@
   {
    "name": "Google News Kenya",
    "ok": true,
-   "count": 64
+   "count": 100
   },
   {
    "name": "Google News Tanzania",
    "ok": true,
-   "count": 35
+   "count": 100
   },
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 27
+   "count": 73
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 14
+   "count": 42
   }
  ],
  "items": [
