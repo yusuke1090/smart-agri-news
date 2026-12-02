@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:59+09:00",
+ "updated": "2026-12-02T21:04+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,32 +49,32 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 100
+   "count": 28
   },
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 38
+   "count": 44
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 104
+   "count": 85
   },
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 51
+   "count": 10
   },
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 35
+   "count": 100
   },
   {
    "name": "Google ニュース「農業 AI」",
    "ok": true,
-   "count": 51
+   "count": 52
   },
   {
    "name": "Google ニュース「農機の展示会」",
@@ -84,7 +84,7 @@
   {
    "name": "Google ニュース「農業のセミナー」",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "name": "AgFunderNews",
@@ -124,22 +124,22 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 55
+   "count": 100
   },
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 34
+   "count": 73
   },
   {
    "name": "Google News \"ag events\"",
    "ok": true,
-   "count": 76
+   "count": 33
   },
   {
    "name": "Google News \"farm IoT\"",
    "ok": true,
-   "count": 49
+   "count": 100
   },
   {
    "name": "AllAfrica Agriculture",
@@ -179,22 +179,22 @@
   {
    "name": "Google News Kenya",
    "ok": true,
-   "count": 100
+   "count": 63
   },
   {
    "name": "Google News Tanzania",
    "ok": true,
-   "count": 36
+   "count": 35
   },
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 73
+   "count": 27
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 40
+   "count": 14
   }
  ],
  "items": [
@@ -441,6 +441,22 @@
    "lang": "en",
    "area": "overseas",
    "desc_checked": true
+  },
+  {
+   "title": "Agrivaux equips Metis hoes with camera-guided InRow technology",
+   "link": "https://www.futurefarming.com/crop-solutions/weed-pest-control/agrivaux-metis-hoes-camera-guided-inrow-technology/",
+   "publisher": "Future Farming",
+   "via": "Future Farming",
+   "region": "world",
+   "snippet": "Belgian machinery manufacturer Agrivaux is introducing InRow modules for its Metis hoes. With these modules, the machine can also remove weeds between the plants within the crop row.",
+   "cats": [
+    "smart",
+    "iot"
+   ],
+   "published": "2026-12-02T19:00+09:00",
+   "first_seen": "2026-12-02T21:04+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "牛を愛し酪農を学ぶ高校生の日常 岡山で唯一「乳牛」を飼育する高松農業高校【青春のキセキ】",
@@ -32808,21 +32824,6 @@
    ],
    "published": "2026-11-02T21:53+09:00",
    "first_seen": "2026-11-04T21:08+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Pastoralists urged to insure their livestock",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wSFpwTHNmeXNwZmVyS2tyNUhtVFk4UFlPbVdLdTM2RXN6QlpqTUl6aU1JZjhsM3BpOVJybV9BcVhRa24yVjc3MlA1V2kzMmR1OGRfZ0ozcHRoWWJfVFowTE16ZW1HMEU2SW1VT2hrMllibUZnLW01QTJFWmZhZw?oc=5",
-   "publisher": "Kenya News Agency",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-02T21:01+09:00",
-   "first_seen": "2026-11-05T10:47+09:00",
    "lang": "en",
    "area": "africa"
   }
