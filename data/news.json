@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:07+09:00",
+ "updated": "2026-12-02T21:13+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,7 +49,7 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 100
+   "count": 28
   },
   {
    "name": "Google ニュース「スマート畜産」",
@@ -69,7 +69,7 @@
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 100
+   "count": 35
   },
   {
    "name": "Google ニュース「農業 AI」",
@@ -78,13 +78,13 @@
   },
   {
    "name": "Google ニュース「農機の展示会」",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Google ニュース「農業のセミナー」",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "name": "AgFunderNews",
@@ -113,8 +113,8 @@
   },
   {
    "name": "Agriland",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 36
   },
   {
    "name": "FeedNavigator",
@@ -124,7 +124,7 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 55
+   "count": 100
   },
   {
    "name": "Google News \"dairy tech\"",
@@ -139,7 +139,7 @@
   {
    "name": "Google News \"farm IoT\"",
    "ok": true,
-   "count": 100
+   "count": 49
   },
   {
    "name": "AllAfrica Agriculture",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Kilimo News（ケニア）",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "name": "Smart Farmer Kenya",
@@ -179,12 +179,12 @@
   {
    "name": "Google News Kenya",
    "ok": true,
-   "count": 100
+   "count": 63
   },
   {
    "name": "Google News Tanzania",
    "ok": true,
-   "count": 35
+   "count": 100
   },
   {
    "name": "Google News Africa ag events",
@@ -194,7 +194,7 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 40
+   "count": 39
   }
  ],
  "items": [
@@ -1126,6 +1126,21 @@
    "first_seen": "2026-12-02T20:12+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Maserati Celebrates 112 Years of Heritage with the Trident Shining Bright in Modena",
+   "link": "https://farmersreviewafrica.com/maserati-celebrates-112-years-of-heritage-with-the-trident-shining-bright-in-modena/",
+   "publisher": "Farmers Review Africa",
+   "via": "Farmers Review Africa",
+   "region": "africa",
+   "snippet": "The historic Viale Ciro Menotti plant hosted the Trident Stars event: the culmination of an innovative project that, in the year of its iconic symbol’s centenary, pays tribute to the people who have helped shape and preserve the Brand’s identity During an exclusive event in Modena, 100 stars were un…",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-02T11:06+09:00",
+   "first_seen": "2026-12-02T21:13+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "クアルコムと韓国TYM、AI農業ロボットを共同開発",
