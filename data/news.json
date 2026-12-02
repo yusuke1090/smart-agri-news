@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:04+09:00",
+ "updated": "2026-12-02T21:06+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -48,18 +48,18 @@
   },
   {
    "name": "Google ニュース「スマート農業」",
-   "ok": true,
-   "count": 28
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 44
+   "count": 38
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 85
+   "count": 104
   },
   {
    "name": "Google ニュース「畜産 IoT」",
@@ -69,17 +69,17 @@
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 100
+   "count": 35
   },
   {
    "name": "Google ニュース「農業 AI」",
-   "ok": true,
-   "count": 52
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「農機の展示会」",
    "ok": true,
-   "count": 48
+   "count": 100
   },
   {
    "name": "Google ニュース「農業のセミナー」",
@@ -124,12 +124,12 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 100
+   "count": 55
   },
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 73
+   "count": 34
   },
   {
    "name": "Google News \"ag events\"",
@@ -184,7 +184,7 @@
   {
    "name": "Google News Tanzania",
    "ok": true,
-   "count": 35
+   "count": 100
   },
   {
    "name": "Google News Africa ag events",
@@ -194,7 +194,7 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 14
+   "count": 40
   }
  ],
  "items": [
