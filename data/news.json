@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:40+09:00",
+ "updated": "2026-12-02T20:41+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -54,7 +54,7 @@
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 38
+   "count": 43
   },
   {
    "name": "Google ニュース「酪農」",
@@ -64,17 +64,17 @@
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 10
+   "count": 51
   },
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 100
+   "count": 35
   },
   {
    "name": "Google ニュース「農業 AI」",
    "ok": true,
-   "count": 51
+   "count": 100
   },
   {
    "name": "Google ニュース「農機の展示会」",
@@ -124,7 +124,7 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 100
+   "count": 54
   },
   {
    "name": "Google News \"dairy tech\"",
@@ -134,12 +134,12 @@
   {
    "name": "Google News \"ag events\"",
    "ok": true,
-   "count": 33
+   "count": 76
   },
   {
    "name": "Google News \"farm IoT\"",
    "ok": true,
-   "count": 100
+   "count": 49
   },
   {
    "name": "AllAfrica Agriculture",
@@ -189,7 +189,7 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 73
+   "count": 27
   },
   {
    "name": "Google News Africa agritech",
@@ -226,6 +226,21 @@
    ],
    "published": "2026-12-02T20:30+09:00",
    "first_seen": "2026-12-02T20:36+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "「手がでっかくないとできない感じ」 保育園児が乳牛の模型で乳しぼり体験 酪農家による食といのちへの理解を深める特別授業 甲府市 | 山梨のニュース | ＵＴＹテレビ山梨",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15d1FNbm9GU1ZlTFZ0UUM5MXQzUmpHU1hSVGVvOUJveU5ZQi1abDBwYTlvd1ZtSVBIQjdmOUJDYVFqUmU3akY3QlJwQWsxY3dyTzRZaXpQUldOUQ?oc=5",
+   "publisher": "TBS NEWS DIG",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-02T20:30+09:00",
+   "first_seen": "2026-12-02T20:41+09:00",
    "lang": "ja",
    "area": "japan"
   },
