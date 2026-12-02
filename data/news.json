@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:45+09:00",
+ "updated": "2026-12-02T20:53+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -59,7 +59,7 @@
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 84
+   "count": 85
   },
   {
    "name": "Google ニュース「畜産 IoT」",
@@ -79,12 +79,12 @@
   {
    "name": "Google ニュース「農機の展示会」",
    "ok": true,
-   "count": 100
+   "count": 48
   },
   {
    "name": "Google ニュース「農業のセミナー」",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "name": "AgFunderNews",
@@ -124,7 +124,7 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 54
+   "count": 55
   },
   {
    "name": "Google News \"dairy tech\"",
@@ -138,8 +138,8 @@
   },
   {
    "name": "Google News \"farm IoT\"",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 49
   },
   {
    "name": "AllAfrica Agriculture",
@@ -189,15 +189,45 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 27
+   "count": 73
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 14
+   "count": 42
   }
  ],
  "items": [
+  {
+   "title": "Nairobi Coffee Exchange Sale 9: More Coffee, Softer Prices",
+   "link": "https://kilimonews.co.ke/agricultural-products/nairobi-coffee-exchange-sale-9-more-coffee-softer-prices/",
+   "publisher": "Kilimo News（ケニア）",
+   "via": "Kilimo News（ケニア）",
+   "region": "africa",
+   "snippet": "By Henry Kinyua Tuesday’s (1st DEC 2026) Nairobi Coffee Exchange looked like a granary opening its doors on a falling market. More coffee went under the hammer than at any Sale 9 in four seasons, but buyers paid noticeably less for each bag. Buyers cleared 1,314 lots: 26,492 bags weighing 1,628,386…",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-02T20:48+09:00",
+   "first_seen": "2026-12-02T20:53+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Chief Officer for Agriculture, Eng. Margaret Kinyanjui (left) alongside county officials, follows proceedings during the presentation of the Agriculture, Livestock, Fisheries and Veterinary Services sub-sector report in Nakuru.",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWXF0dWVFcjhUYmJiaWJDNGkwbEZEUXk1N3JjVkxIaWNaR1VtaVZ4UXJpQ1gtOURCLVdMdlJRZ19abjJfVkRXdEx5UGJVbUdzNTNKT2xaWXVUM00wbFRGczI4SjhhcFNpVXQ3ZUo0Z1JCSjYwaDJlM2I3S0hxUm5XTHpodlliRVZ1LXlIWWkzcjNoejV0Yjl4OC1OcDhoV1J2bGlDSXRsUDQ0UzlDZk42VHotbW10OHJmZ2RzTklDN04yUmhRdTVURzdPci0xbjFOVmVBOTNWcWN5Q2JLSEE?oc=5",
+   "publisher": "Facebook",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-02T20:46+09:00",
+   "first_seen": "2026-12-02T20:53+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
   {
    "title": "COMESA Countries Move to Harmonise Artificial Intelligence (AI) Regulations",
    "link": "https://kilimonews.co.ke/science-and-technology/comesa-countries-move-to-harmonise-artificial-intelligence-ai-regulations/",
