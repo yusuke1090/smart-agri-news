@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:27+09:00",
+ "updated": "2026-12-02T20:36+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,7 +49,7 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 100
+   "count": 28
   },
   {
    "name": "Google ニュース「スマート畜産」",
@@ -59,17 +59,17 @@
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 80
+   "count": 102
   },
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 51
+   "count": 10
   },
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 100
+   "count": 35
   },
   {
    "name": "Google ニュース「農業 AI」",
@@ -79,12 +79,12 @@
   {
    "name": "Google ニュース「農機の展示会」",
    "ok": true,
-   "count": 100
+   "count": 48
   },
   {
    "name": "Google ニュース「農業のセミナー」",
    "ok": true,
-   "count": 11
+   "count": 8
   },
   {
    "name": "AgFunderNews",
@@ -129,7 +129,7 @@
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 75
+   "count": 73
   },
   {
    "name": "Google News \"ag events\"",
@@ -139,7 +139,7 @@
   {
    "name": "Google News \"farm IoT\"",
    "ok": true,
-   "count": 100
+   "count": 49
   },
   {
    "name": "AllAfrica Agriculture",
@@ -179,7 +179,7 @@
   {
    "name": "Google News Kenya",
    "ok": true,
-   "count": 100
+   "count": 64
   },
   {
    "name": "Google News Tanzania",
@@ -189,7 +189,7 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 72
+   "count": 73
   },
   {
    "name": "Google News Africa agritech",
@@ -198,6 +198,52 @@
   }
  ],
  "items": [
+  {
+   "title": "COMESA Countries Move to Harmonise Artificial Intelligence (AI) Regulations",
+   "link": "https://kilimonews.co.ke/science-and-technology/comesa-countries-move-to-harmonise-artificial-intelligence-ai-regulations/",
+   "publisher": "Kilimo News（ケニア）",
+   "via": "Kilimo News（ケニア）",
+   "region": "africa",
+   "snippet": "By Kimuri Mwangi The Common Market for Eastern and Southern Africa (COMESA) is moving to establish a harmonised regulatory framework for Artificial Intelligence (AI) across its member states, amid growing concerns over regulatory gaps, data security and the risks associated with the rapidly expandin…",
+   "cats": [
+    "smart",
+    "policy"
+   ],
+   "published": "2026-12-02T20:34+09:00",
+   "first_seen": "2026-12-02T20:36+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "「手がでっかくないとできない感じ」 保育園児が乳牛の模型で乳しぼり体験 酪農家による食といのちへの理解を深める特別授業 甲府市",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSRU43RWsxdG9INGZxMEx2RDdWODNjOUhQQnRlWkVnS2RwVGNzMUdNUm82dUYyZGVxU3UxclNaSHZzckRWTjBqTUE2ZDMwejdIUVVtUk10S0d2cHRmelZZREs4VEQ?oc=5",
+   "publisher": "TBS NEWS DIG",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-02T20:30+09:00",
+   "first_seen": "2026-12-02T20:36+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "The Shift from Plastic to Paper Comes with Recycling Challenges",
+   "link": "https://farmersreviewafrica.com/the-shift-from-plastic-to-paper-comes-with-recycling-challenges/",
+   "publisher": "Farmers Review Africa",
+   "via": "Farmers Review Africa",
+   "region": "africa",
+   "snippet": "Paper is replacing plastic on South African shelves, but not all of it can be recycled. That was the warning from Fibre Circle, the country’s producer responsibility organisation for paper and paper packaging, at its third annual Speaking Together Colloquium at Bryanston Country Club on the 26th of…",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-02T20:29+09:00",
+   "first_seen": "2026-12-02T20:36+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
   {
    "title": "Government to introduce blockchain technology and QR-code labelling to boost food safety",
    "link": "https://smartfarmerkenya.com/government-to-introduce-blockchain-technology-and-qr-code-labelling-to-boost-food-safety/",
@@ -363,6 +409,21 @@
    ],
    "published": "2026-12-02T18:39+09:00",
    "first_seen": "2026-12-02T20:12+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "牛を愛し酪農を学ぶ高校生の日常 岡山で唯一「乳牛」を飼育する高松農業高校【青春のキセキ】（KSB瀬戸内海放送）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uTC1sdEVEVGp1Rm1VU0hKOUdvTS1oMDhCWU1zV0pYWUhQYXBYLVE1WWZkbDhPUG9wbWhlZjF1WHAtWENZQlBLRE42cmUzd3ZKTUdXUE5fMEp6LTJWcVZHLXQ0UWYwVkFScWRIU2U4NFIzS1diTVpZQ0VhZGhmOHc?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-02T18:39+09:00",
+   "first_seen": "2026-12-02T20:36+09:00",
    "lang": "ja",
    "area": "japan"
   },
@@ -1617,6 +1678,21 @@
    "area": "japan"
   },
   {
+   "title": "「ニッポンエール酪農応援プロジェクト」 ～共同開発商品を順次発売～",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ealp6SEQtLXFCM2NaUVFLd1dOQUJJTnk1aWh4T2QtS3NOcXB3NHhXR1lLTWZWelhXQ1R6LTFYaGVzZld3OUJLZndkSjZ6YXJhTVYwZHExZy1FenplNHZsU2ZFeExxRVZCb01zZg?oc=5",
+   "publisher": "全農",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-01T19:15+09:00",
+   "first_seen": "2026-12-02T20:36+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "KEPHIS launches RTB-EAGEL laboratory to screen 14,000 samples annually",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2VHZXBQYS1XYTFDdTE5emIyTkRubXcwXzVSdWFDc3E1Nm1qWVlQVFlTVlJ5RThnQWREaTZOQmJZZTBlTXNUSV9xTzR0Z1dMcU1MQzF0TXZXdlBrb0JGWnExblpwQk1CRUxMdndZN3ZKbDhLanFlai0zZmt0Wi1LZTdYemI0d24yZDdpc0ZUOXhsMVo2cTJpSDJSajN2Q1Ffa0JaMQ?oc=5",
    "publisher": "Food Business Middle East & Africa",
@@ -2492,6 +2568,21 @@
    "first_seen": "2026-12-01T19:10+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Coca-Cola HBC completes US$2.6B acquisition of 75% stake in CCBA",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGsxZXNUWGFYLW5PNzlCbXVxWXllaWxwdm1QTF9Jd3BHYUp1RzAtUzNBVUh5WVJWRnVoeUNoZ3h1dWhHZ1JaUkhWaXNBakpYblhXN1lYNklWdloxRXZFRWVBcU5ORmxBZFl1dlllY19UR2JQNGhIVURaUmpaRHZHM0dCY1liQ28tWm0xT1JZSW9uV0I4U3FRekl3aw?oc=5",
+   "publisher": "Food Business Middle East & Africa",
+   "via": "Google News Africa ag events",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "event"
+   ],
+   "published": "2026-11-30T23:09+09:00",
+   "first_seen": "2026-12-02T20:36+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge",
