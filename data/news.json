@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:36+09:00",
+ "updated": "2026-12-02T20:37+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -54,12 +54,12 @@
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 38
+   "count": 43
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 102
+   "count": 81
   },
   {
    "name": "Google ニュース「畜産 IoT」",
@@ -69,12 +69,12 @@
   {
    "name": "Google ニュース「農業 IoT」",
    "ok": true,
-   "count": 35
+   "count": 100
   },
   {
    "name": "Google ニュース「農業 AI」",
    "ok": true,
-   "count": 51
+   "count": 100
   },
   {
    "name": "Google ニュース「農機の展示会」",
@@ -124,22 +124,22 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 54
+   "count": 100
   },
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 73
+   "count": 34
   },
   {
    "name": "Google News \"ag events\"",
    "ok": true,
-   "count": 76
+   "count": 33
   },
   {
    "name": "Google News \"farm IoT\"",
    "ok": true,
-   "count": 49
+   "count": 100
   },
   {
    "name": "AllAfrica Agriculture",
@@ -184,17 +184,17 @@
   {
    "name": "Google News Tanzania",
    "ok": true,
-   "count": 100
+   "count": 35
   },
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 73
+   "count": 27
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 42
+   "count": 14
   }
  ],
  "items": [
@@ -17008,6 +17008,22 @@
    "first_seen": "2026-12-01T19:10+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Bennet outlines farm bill priorities, says Congress can pass legislation by year-end",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVzZVMUhhdzVyNDM2SlhHNjIzYVN1clNGbVlCWGtPOWpiczdvcExhb24wcjVaakdiaUpEMWpPV29nTk5VanRvMldXYVh1eTRTSDBYaGhSTVFDbHVQVmdSaU1Nejk1RmdNM0NaQjB0dmRObElfdi1USFFST2hSMnprTDZ4RnZZN2xQdnlURng3a1VLYnJZS0lxWl9uWnprVFR6ZFhTMWVqbFVKaFRESExhbGUyaGFSeDQ5Q2c?oc=5",
+   "publisher": "Brownfield Ag News",
+   "via": "Google News \"ag events\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "policy",
+    "event"
+   ],
+   "published": "2026-11-17T17:00+09:00",
+   "first_seen": "2026-12-02T20:37+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "Franschhoek Beer Co Crowned Beer of the Year at Premier Industry Awards",
