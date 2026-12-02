@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:12+09:00",
+ "updated": "2026-12-02T20:27+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -49,7 +49,7 @@
   {
    "name": "Google ニュース「スマート農業」",
    "ok": true,
-   "count": 28
+   "count": 100
   },
   {
    "name": "Google ニュース「スマート畜産」",
@@ -59,12 +59,12 @@
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 83
+   "count": 80
   },
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 10
+   "count": 51
   },
   {
    "name": "Google ニュース「農業 IoT」",
@@ -74,12 +74,12 @@
   {
    "name": "Google ニュース「農業 AI」",
    "ok": true,
-   "count": 100
+   "count": 51
   },
   {
    "name": "Google ニュース「農機の展示会」",
    "ok": true,
-   "count": 48
+   "count": 100
   },
   {
    "name": "Google ニュース「農業のセミナー」",
@@ -124,7 +124,7 @@
   {
    "name": "Google News \"smart farming\"",
    "ok": true,
-   "count": 100
+   "count": 54
   },
   {
    "name": "Google News \"dairy tech\"",
@@ -179,7 +179,7 @@
   {
    "name": "Google News Kenya",
    "ok": true,
-   "count": 62
+   "count": 100
   },
   {
    "name": "Google News Tanzania",
@@ -189,7 +189,7 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 26
+   "count": 72
   },
   {
    "name": "Google News Africa agritech",
@@ -198,6 +198,52 @@
   }
  ],
  "items": [
+  {
+   "title": "Government to introduce blockchain technology and QR-code labelling to boost food safety",
+   "link": "https://smartfarmerkenya.com/government-to-introduce-blockchain-technology-and-qr-code-labelling-to-boost-food-safety/",
+   "publisher": "Smart Farmer Kenya",
+   "via": "Smart Farmer Kenya",
+   "region": "africa",
+   "snippet": "The Kenyan government plans to deploy blockchain technology or QR-code-based labelling to improve the tracking and traceability of agricultural products, as part of efforts to...",
+   "cats": [
+    "iot",
+    "policy"
+   ],
+   "published": "2026-12-02T20:22+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "South Africa’s Agriculture Sector Maintains Growth Momentum in Q3 2026",
+   "link": "https://farmersreviewafrica.com/south-africas-agriculture-sector-maintains-growth-momentum-in-q3-2026/",
+   "publisher": "Farmers Review Africa",
+   "via": "Farmers Review Africa",
+   "region": "africa",
+   "snippet": "By Paul Makube, Senior Agricultural Economist, FNB Commercial South Africa’s agriculture sector extended its positive run in the third quarter of 2026, expanding by 2.9% quarter-on-quarter (q/q), seasonally adjusted (sa), its eighth consecutive quarterly increase, as overall GDP grew by 0.4% q/q aft…",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-02T20:19+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "UK feed wheat prices up 1.6% amid global market uncertainty",
+   "link": "https://www.agriland.ie/farming-news/uk-feed-wheat-prices-up-1-6-amid-global-market-uncertainty/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "UK feed wheat futures increased by 1.6% for the trading period ending Friday, November 27, according to the Agricultural and Horticultural and Development Board (AHDB). Meanwhile, global grain markets were mixed over the week but remained broadly supported by geopolitics, robust demand and tightenin…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-02T20:15+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
   {
    "title": "世界の酪農地図に名を連ねるフークイ、そして記録を超えることを目指す彼らの野望。",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUlk2UUxBVldPbGdlbnlsMFh1STRWX2Q1U2FWTEtnMGdjTk95WWRoejRWVEZaQmdjWDBhTUxkNDZyZl90dUJ0aU5BS004V05sQUxlR0ZpeFVFbmpMcU9xYVpLNGRBa2ZZazNRNnlySVJPaVBsYm4xVkhaa0VZMjIzLVlBZml0MXd4SU5FNHVPeHFMR1lHWHQ0?oc=5",
@@ -353,6 +399,21 @@
    "area": "africa"
   },
   {
+   "title": "Balochistan students ride in driverless taxis in Beijing, exploring smart farming Breaking",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb0RqZFgtNENyNGJLT1FfbnZ6MDRPSlFHcjZFZ1pfWG5hN3pyX3lCWDNoSEZzbE1scU9FSGlaek0tNllZelR1Zk5vT1ZxSmJPVFRUSnR6Z2g4OU1kSUNiWUQ0VVVJdWJFUkxtNlBGRFUtUzBCTVd2bzhPWGcybHFnbzZRVjBEd1pqcld5QzNENHZady1qVlVjTTJPRUR0U3pZZTdUY0YtcmhyYkswNXQ5cGhJMDBRMktvZWE2TzVNcmlGaHc?oc=5",
+   "publisher": "Independent News Pakistan",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-02T18:14+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
    "title": "Kenya oil production begins as a test of shared prosperity",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1p4U1RXeXlNcFRfQlVpZHZYc25vM1AwYndmbkpDOF9leWhiblhrT0Fad2RLQnZ4ZFU3RnZSdnN1OV9ZdFh4MDZMZkpOQ3ZRZFVTV1ZUbV8zdFk1YkhGY2lNNHViSXl4N19rSDFfbTFSLS1qWE92aXE4enl1NVctZUFYMjB3WG9DYzQ2dDRB?oc=5",
    "publisher": "Sacco Review",
@@ -441,6 +502,21 @@
    "first_seen": "2026-12-02T20:12+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Mushroom farmer solves crop failures by making own grow bags",
+   "link": "https://farmbizafrica.com/mushroom-farmer-solves-crop-failures-by-making-own-grow-bags/",
+   "publisher": "FarmBiz Africa",
+   "via": "FarmBiz Africa",
+   "region": "africa",
+   "snippet": "Juja farmer Dan Kaburu has halved his costs, and ended erratic supplies…",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-02T17:23+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "チーズ世界大会を日本招致へ、実行委員会設立",
@@ -562,6 +638,21 @@
    "first_seen": "2026-12-02T20:12+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Balochistan Delegation Visits Beijing to Explore Robotics, AI and Smart Farming",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRjBxbTllNk40UE5hTXhZNkJuQ1RZOG1pemJvNlBZQkNfTTNiM0JFQmN1TkdDUjd6cmdzQzlkUnFoNzdRYWtsaWpaaWZyOEFPR05kcUw3ZHpZeWJfcDBQWHRkVmpTV1dqakFsRXRhamhBRC1CSGU0RUN3elR6Zm0wWVgzNWYxRXZvS1BCcFFRdEhwaUtKenc?oc=5",
+   "publisher": "UrduPoint",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-02T16:25+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "Vanuabalavu gets climate smart farming support",
@@ -733,6 +824,36 @@
    "area": "overseas"
   },
   {
+   "title": "Korea to Hold Smart Farming Roadshow in Buenos Aires",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMDhGeGp1d0J0dlpGd294QmoxcTBaRGIweV9BQTZBVEtRNGpyYzkyU3RMdnltX2RtbWgtX1ZUXzNRcHg5d1poY1dwd3NFZHBUWHdhUW9SRjlnTXUxU0NEQWJrd1EtSnc5UDdXWU1tSXhIZldUd2N0c1NJUXBZclZ0bVZMVGxGWkZDRU5JZVhRcw?oc=5",
+   "publisher": "Wisevoter",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-02T15:14+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "スマート農業で育てたお米200kgを板橋区社会福祉協議会へ寄贈",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40cFdvNXRDRDhZYWV5em1DMTdzdHIzOVdtTkRna3pRMTBDNjBpNlNmS292dE4xbXI3Nm1paTdyc1dzNkN5ZU5Ea1lEc3R4bG0tbmNwR1plRlNnQ0JIckZz?oc=5",
+   "publisher": "www.topcon.co.jp",
+   "via": "Google ニュース「スマート農業」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-02T15:12+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "Celebrating the success of the 2026 Cellcheck Champions",
    "link": "https://www.agriland.ie/farming-news/celebrating-the-success-of-the-2026-cellcheck-champions/",
    "publisher": "Agriland",
@@ -806,6 +927,21 @@
    "first_seen": "2026-12-02T20:12+09:00",
    "lang": "en",
    "area": "africa"
+  },
+  {
+   "title": "CCIU Launches State’s First AgTech Pre-Apprenticeship",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ3VOb3JUMWtZZmlKSEMzc3FOZjdMS3c3X2swUFVpLUFDNXhMMjdaSmlRZXA1ZV9iV0hFY0ZOTHJ3WExaYzhjcWFjWERsWUZ2dFhxOTNwNDJvdFZkLXlzdG93UUFUaWJ0eFExMjMzamJnb0Jub3FwNElqYllISEJTVmpvZmZYajJVazladTdKajZkYWZiMDRfYzBqaw?oc=5",
+   "publisher": "MyChesCo",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-02T14:01+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "ALPS処理水の海洋放出に関する国際原子力機関（IAEA）の枠組みの下での追加的モニタリングの分析結果に関する報告書の公表",
@@ -1070,6 +1206,21 @@
    "area": "overseas"
   },
   {
+   "title": "【連載「探求！スマート農業」第3回】ハウス暖房の燃料費、どこから減らす？ 保温・設定温度・機器の見直し順",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uclVjSlZpRUhkeTFHVUkzUHM3czVPUS16Zml1OG94X2dsb0dNakJNemhGRzVUekZFSFZ0VEI5ZTF1Q1R0U2R2cWNJekJFVTQwTFE?oc=5",
+   "publisher": "農業とITの未来メディア",
+   "via": "Google ニュース「スマート農業」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-02T02:02+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "Farm plastic levy increase ‘insulting and counterproductive’",
    "link": "https://www.agriland.ie/farming-news/farm-plastic-levy-increase-insulting-and-counterproductive/",
    "publisher": "Agriland",
@@ -1145,6 +1296,21 @@
    "first_seen": "2026-12-02T20:12+09:00",
    "lang": "en",
    "area": "overseas"
+  },
+  {
+   "title": "BASF positions Agricultural Solutions for mid-2027 IPO with US$16.4B pipeline",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcENOOEhTaWtZTzRtS0R3TTlLYkZfTWVnclp2NlVVTFZKLTNTMmVwYU9CMlJ0TEZnNWpUT3ZuSmMwRUdhekZEdGp1Z2dWZlpkQkU0LXFpYTlHTTJWRFpRbEJzUWdndEJjNW1ESDVNQ2dCOXpfWDE2RU5CNTN4V25BTFpTcHF5T2FVSm4yRzJia0VpUnl2dzhvR1ltdG5TV0tNWkZlQ0NKMEdJQVBvdWc?oc=5",
+   "publisher": "Food Business Middle East & Africa",
+   "via": "Google News Africa ag events",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "event"
+   ],
+   "published": "2026-12-01T22:41+09:00",
+   "first_seen": "2026-12-02T20:27+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "New tariffs on 14 trading partners raise concerns for farm exports",
@@ -32507,26 +32673,6 @@
    "first_seen": "2026-11-05T10:47+09:00",
    "lang": "en",
    "area": "africa"
-  },
-  {
-   "title": "Fonterra raises 2026/27 milk price forecast on stronger global dairy demand",
-   "link": "https://www.dairyreporter.com/Article/2026/11/02/fonterra-raises-202627-milk-price-forecast-on-stronger-global-dairy-demand/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "New Zealand dairy giant Fonterra has increased its 2026/27 Farmgate Milk Price forecast, citing stronger demand for Whole Milk Powder (WMP) and Skim Milk Powder (SMP).",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-02T20:12+09:00",
-   "first_seen": "2026-11-03T22:13+09:00",
-   "desc_checked": true,
-   "lang": "en",
-   "area": "overseas",
-   "summary": "ニュージーランドの乳業大手フォンテラが、2026/27年度の生乳代金（ファームゲート乳価）の見通しを引き上げた。全脂粉乳（WMP）と脱脂粉乳（SMP）の需要が強いことが理由。",
-   "title_ja": "フォンテラ、乳製品需要の増加を受け2026/27年度の乳価見通しを引き上げ",
-   "summary_en": "Fonterra raised its milk price forecast because world demand for milk powder is stronger.",
-   "summary_v": 2
   }
  ]
 }
