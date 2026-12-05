@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:43+09:00",
+ "updated": "2026-12-05T21:46+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -54,7 +54,7 @@
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 45
+   "count": 44
   },
   {
    "name": "Google ニュース「酪農」",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Kilimo News（ケニア）",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "name": "Smart Farmer Kenya",
@@ -194,7 +194,7 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 42
+   "count": 38
   }
  ],
  "items": [
@@ -213,6 +213,22 @@
    "first_seen": "2026-12-05T21:43+09:00",
    "lang": "en",
    "area": "overseas"
+  },
+  {
+   "title": "Government Moves to Turn Prison Farms into Self-Sustaining Enterprises",
+   "link": "https://kilimonews.co.ke/agriculture-investment/government-moves-to-turn-prison-farms-into-self-sustaining-enterprises/",
+   "publisher": "Kilimo News（ケニア）",
+   "via": "Kilimo News（ケニア）",
+   "region": "africa",
+   "snippet": "The Government is stepping up efforts to transform prison farms and industries into commercially viable enterprises through mechanised agriculture, expanded production and partnerships with other public institutions. The initiative seeks to increase food production, generate revenue, strengthen inma…",
+   "cats": [
+    "policy",
+    "general"
+   ],
+   "published": "2026-12-05T21:25+09:00",
+   "first_seen": "2026-12-05T21:46+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "Half of Dairygold suppliers have not yet identified a successor",
