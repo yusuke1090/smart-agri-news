@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:54+09:00",
+ "updated": "2026-12-05T10:59+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -54,12 +54,12 @@
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 43
+   "count": 44
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 100
+   "count": 102
   },
   {
    "name": "Google ニュース「畜産 IoT」",
@@ -129,7 +129,7 @@
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "name": "Google News \"ag events\"",
@@ -194,7 +194,7 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 41
+   "count": 44
   }
  ],
  "items": [
