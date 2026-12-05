@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:13+09:00",
+ "updated": "2026-12-05T11:20+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Google ニュース「スマート畜産」",
-   "ok": true,
-   "count": 43
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「酪農」",
@@ -68,8 +68,8 @@
   },
   {
    "name": "Google ニュース「農業 IoT」",
-   "ok": true,
-   "count": 100
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google ニュース「農業 AI」",
@@ -189,12 +189,12 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 76
+   "count": 75
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 40
+   "count": 41
   }
  ],
  "items": [
@@ -32733,6 +32733,22 @@
    "first_seen": "2026-12-05T11:13+09:00",
    "lang": "en",
    "area": "africa"
+  },
+  {
+   "title": "株式会社センシフィア、11月に「アグリビジネス創出フェア2026」「北海道スマート農業SUMMIT 2026」の2つの展示会に出展",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wZVpsWUg4TFpVT3NZVjB5bDdhRmc5eWdiTDN2Yy1lOF94eG1CSFNxVkdFb0JjT2xNRGJKcUFydnRvbGR3MUNpSkR0ODloTzlxY3V6akZ3?oc=5",
+   "publisher": "フーズチャネル",
+   "via": "Google ニュース「農機の展示会」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart",
+    "event"
+   ],
+   "published": "2026-11-05T17:00+09:00",
+   "first_seen": "2026-12-05T11:20+09:00",
+   "lang": "ja",
+   "area": "japan"
   },
   {
    "title": "FSAI alert over undeclared egg and milk in batch of chicken sliders",
