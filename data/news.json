@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:01+09:00",
+ "updated": "2026-12-05T21:43+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Google ニュース「スマート畜産」",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 45
   },
   {
    "name": "Google ニュース「酪農」",
@@ -63,8 +63,8 @@
   },
   {
    "name": "Google ニュース「畜産 IoT」",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 52
   },
   {
    "name": "Google ニュース「農業 IoT」",
@@ -73,13 +73,13 @@
   },
   {
    "name": "Google ニュース「農業 AI」",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Google ニュース「農機の展示会」",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Google ニュース「農業のセミナー」",
@@ -129,7 +129,7 @@
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 74
+   "count": 75
   },
   {
    "name": "Google News \"ag events\"",
@@ -189,7 +189,7 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 73
+   "count": 66
   },
   {
    "name": "Google News Africa agritech",
@@ -198,6 +198,67 @@
   }
  ],
  "items": [
+  {
+   "title": "Robot milking has helped realise herd's potential on Suffolk dairy farm",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW9SUXdhc0lBWjUzOUI1TzlQb1laOE1ocTZPLVRrdGtnenc4dnZMZVg2VUliZzhUTjMwLVUtSHpzbE1MaktpWXFHZmhNNTJ5dWNzRGdMOUJLTlJIMWpkdUhNNFU1RjdicWk1SS1WOUpWQnlDQzkydFFmRzJjajh3d2loSVFpUFJaWHVSYXRXM3oxMjdvUFMtZXNaTW91SkZDZUplTlpnUG9ON3VUamdJUA?oc=5",
+   "publisher": "Farmers Guardian",
+   "via": "Google News \"dairy tech\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "dairy",
+    "smart"
+   ],
+   "published": "2026-12-05T21:36+09:00",
+   "first_seen": "2026-12-05T21:43+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Half of Dairygold suppliers have not yet identified a successor",
+   "link": "https://www.agriland.ie/farming-news/half-of-dairygold-suppliers-have-not-yet-identified-a-successor/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "Just 15% of Dairygold milk suppliers have a documented succession plan in place, a conference has heard. Paul O’Connell, Dairygold milk supply and farm succession manager, described the findings of a recent census of Dairygold milk suppliers as “sobering”. It found that 51% have not yet identified a…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-05T19:00+09:00",
+   "first_seen": "2026-12-05T21:43+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Smart farming in Syria: New technologies to tackle water scarcity, boost crop yields",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Hc0puWUFFMUctTXpDUDFoSzlOTjR3eWRJUzRnOWVGMC01NWFVZkUxbFhkN25EVTBCRWxKang5LTl2Rlk5dUp5eTZSUTk?oc=5",
+   "publisher": "سانا",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-05T18:56+09:00",
+   "first_seen": "2026-12-05T21:43+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Warrior who fights banditry with farming in West Pokot",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSzNwNTN5X3RyYjY0ZUZBSHQyWXJwdlFmaUhmYW5WYW5Id09fQkgySE1WSkdPQzl6c0prZkMxb2NDQ3FxX3BOdXBPYndlYU45aF93Zk5Ed28wb1FCOVh3N3RrNkZjS2FnTVl0d3BLcXYyRWlValB4cmREUno3NjJzT1RqTzgtVUJjSFhSR01CQjhtRzdDM3pRUWZyRjk2MzdPWUV1dVhrd01XUmUwM0t3aHpYZ2w?oc=5",
+   "publisher": "Daily Nation",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-05T17:00+09:00",
+   "first_seen": "2026-12-05T21:43+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
   {
    "title": "Reminder: Risk of mycotoxins high this winter",
    "link": "https://www.agriland.ie/farming-news/reminder-risk-of-mycotoxins-high-this-winter/",
@@ -227,6 +288,21 @@
    "first_seen": "2026-12-05T18:01+09:00",
    "lang": "en",
    "area": "overseas"
+  },
+  {
+   "title": "From floods to food: The Sh22bn Baringo rescue mission",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObXp4blVPdy1lS1I0Z3FJWVRGSDFKbDgtamladWVZVWRGaFNZY2tvMXVSeXJOWHkzSDh3MHFQVDRMaG1FV2U4THJnVm9YRVoyRUdDVTBmX2psM3Z1MC1xOVhWeGh1ZmRIeWtha1k1blNLYWF5Ny05OWFrcU1lMjh4QWs5c0hsNWthTmtRWUVPcXN0cTBEOTBHcGpuUkprZndZQWl0ejVYc2d3QjA?oc=5",
+   "publisher": "Daily Nation",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-05T12:00+09:00",
+   "first_seen": "2026-12-05T21:43+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "富山・滑川市のスマート農業製品など販売「笑農和」 自己破産申請へ",
@@ -32244,313 +32320,6 @@
    "first_seen": "2026-11-06T10:47+09:00",
    "lang": "en",
    "area": "overseas"
-  },
-  {
-   "title": "Better Meat Co targets large-scale production in India in Q2, 2027 amid brutal mycoprotein shakeout",
-   "link": "https://agfundernews.com/better-meat-co-targets-large-scale-production-in-india-in-q2-2027-amid-brutal-mycoprotein-shakeout",
-   "publisher": "AgFunderNews",
-   "via": "AgFunderNews",
-   "region": "world",
-   "snippet": "The Better Meat Co - now doing business as BMC Ingredients—intends to become \"the first truly global mycelium ingredients company.”",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-05T21:41+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "TADB cherishes its role in financing agriculture, livestock, fisheries while empowering SMEs",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlVRNUhmUGlOcV8tQm01N2VOajNPNU5oX0RPR2QxQzlLZ0NUN1dLcjJORXZLNVA4d0s2ajZmRGNjTzBnRDNtcnBXQmxDVVJheEVoV1ZDaWNKb3V0WGdWOUVNUEc1TDAzZEY0aXJlLWxvY2oyam5LUzlibEd2TTA5YWNtT3hITzJjNmxrdVRsOG1yc1hYUldGY2hOYzNrZ1pERXJVNElPUWZtcUpCN3dZV2NzUm9lUQ?oc=5",
-   "publisher": "Daily News",
-   "via": "Google News Tanzania",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T21:22+09:00",
-   "first_seen": "2026-11-07T10:11+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "グローバル・スマート・農業の農業の市場におけるトップ20企業",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNaVJPaG84eF9uNy1MaHZLQjh4ZWZEbnBlMk1hclZDUTBYaUJRc3poeFNYd0NZdlAtN2F4bTJ4djdTWDVyRmRIQ2YyV0FOZnY5alQ2UW1TZTNLZldHZWw0TWtIMy16TS1VSjBJcTRVdGVWaXNUaTRaeHVoZllhRkdsZjQ4cHFGRWE1R0Y1bGd3dXpxaWxUQ2RySGs2dTlMYzg2dENKZ1hMRlJrUzU0ci1kVmNFemZzSUxaemZlMTB4N05WbXZZRkxub0xOb0Ewa09HdXVWcnVBN0RCMVRGN2Rz?oc=5",
-   "publisher": "Spherical Insights",
-   "via": "Google ニュース「農業 IoT」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "iot"
-   ],
-   "published": "2026-11-05T21:07+09:00",
-   "first_seen": "2026-11-25T13:34+09:00",
-   "lang": "ja",
-   "area": "overseas"
-  },
-  {
-   "title": "Tanzania: Food Security Demands More Than Bumper Harvests",
-   "link": "https://allafrica.com/stories/202611050327.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Daily News] Arusha -- TANZANIA is strengthening efforts to achieve sustainable food security through improved seed varieties, agricultural innovation, stronger extension services and collaboration among the government, private sector, research institutions, development partners and farmers.",
-   "cats": [
-    "policy",
-    "general"
-   ],
-   "published": "2026-11-05T20:51+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Kakamega farmers benefit from subsidized AI services to boost dairy farming",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdS1TdUYwX3l0RkR0Yjh5d1ltaE5JejZVZGtmRFRRb2l0cEwtNk9lNXZsZzJfU2hmRUQzNTRrdW1oRVFhY0JQMXRITEZ1NmNGWjdEbWJyQlF4RTFxNkFFSXpYdHZJbGNMYVVzTjJnNWpKNEVDZ0Ytb01aOGVzWGFOZHN2M2pIdW1BZDFZM0Q5OXdwRGZENmFvajZaYkdFVzN3cC1ESlNiQQ?oc=5",
-   "publisher": "Kenya News Agency",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "smart"
-   ],
-   "published": "2026-11-05T20:47+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "「利益大幅に削られる」生乳減産方針に酪農家不安 牛の健康に影響の恐れ",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QaWI1VFJuLU03YV9WRzg0Q0lNTHZVZ0xMWXJqOEd6d3VGSllPX2U1NzNuS01TMktzOVlINmFnTGNidmFYbVFQN3FOSGZhbkc2aUdYZXEwdWhodw?oc=5",
-   "publisher": "北海道新聞デジタル",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T20:37+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Domestic milk intake down almost 13 million litres in September",
-   "link": "https://www.agriland.ie/farming-news/domestic-milk-intake-down-almost-13-million-litres-in-september/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Domestic milk intake by milk processors and co-ops was estimated at 760.4 million litres in September 2026, according to the Central Statistics Office (CSO). According to the Milk Statistics September 2026 report, this is a decrease of 12.8 million litres or 1.7% when compared with September 2025. T…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T20:30+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Plant-based dairy alternatives linked to nutrient deficiencies",
-   "link": "https://www.dairyreporter.com/Article/2026/11/05/plant-based-dairy-alternatives-linked-to-nutrient-deficiencies-study-calls-for-mandatory-fortification/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "Replacing dairy products, even partially, with unfortified plant-based alternatives could lead to deficiencies in key nutrients, a new study has revealed",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T20:22+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "desc_checked": true
-  },
-  {
-   "title": "Millionaire jackfruit flour moves on from farms in India to make high-health bread",
-   "link": "https://farmbizafrica.com/millionaire-jackfruit-flour-moves-on-from-farms-in-india-to-make-high-health-bread/",
-   "publisher": "FarmBiz Africa",
-   "via": "FarmBiz Africa",
-   "region": "africa",
-   "snippet": "Jackfruit farmers’ in western Kenya and Uganda could earn more from their…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-05T20:07+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "COP31 and the urgency of making climate action work on the ground",
-   "link": "https://farmersreviewafrica.com/cop31-and-the-urgency-of-making-climate-action-work-on-the-ground/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "By Tlotlo Andy Lekwati ,GreenWorks Programme Intern As the world prepares for the 31st Conference of the Parties (COP31), taking place in Antalya, Türkiye, from 9 to 20 November 2026, the focus must extend beyond global climate commitments to how these translate into meaningful action on the ground.…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-05T19:39+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Malawi: Six in 10 Say Malawi On Wrong Track As Hunger, Cash Shortages Bite, Afrobarometer Survey Finds",
-   "link": "https://allafrica.com/stories/202611050274.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Nyasa Times] A majority of Malawians believe the country is heading in the wrong direction as families struggle with food insecurity, shortages of income and a rising cost of living, a new Afrobarometer survey has found.",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-05T19:38+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Cattle seized in DAFM welfare enforcement operation in Clare",
-   "link": "https://www.agriland.ie/farming-news/cattle-seized-in-dafm-welfare-enforcement-operation-in-clare/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "A number of cattle were seized from a Co. Clare farm by the Department of Agriculture, Food and the Marine (DAFM) as part of an animal welfare-related enforcement operation yesterday (Wednesday, November 4). The department has confirmed that it was supported by members of An Garda Síochána during th…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T19:18+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Uganda: Government Distributes Shs1bn Fertiliser to Nakaseke Coffee Farmers",
-   "link": "https://allafrica.com/stories/202611050229.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Nile Post] The government has distributed 5,000 bags of fertiliser worth more than Shs1 billion to coffee farmers in Nakaseke District under a nationwide programme aimed at boosting agricultural production and improving farmers' incomes.",
-   "cats": [
-    "policy",
-    "general"
-   ],
-   "published": "2026-11-05T19:06+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "KALRO to boost certified rice seeds production to meet demand",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNV1pFVXJjd2lUYTJVcGNBRy13RVprZm9lbHY1c1FIVWo4MVZ2VFZ2Q25nTTI5MDVVeVdXY3BmN1ZBc19aRHl2QWh6RnlGekl0Y3lwWDRrWG1vM1pPVlNLODVBLUxjM0ZGUGlYaGlJdjI2RUZ0V3ZEZkpoYXZjUk96aDBTaFV6WWpDSnhLcw?oc=5",
-   "publisher": "KBC Digital",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-05T19:02+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Tanzania launches a 10-year strategic plan to manage human-wildlife disputes",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb2lWckwyb3I5UU9WUE9YMEExd0lMR2YwdV84N2tGQnk5ZFBlTDNYcUtacVoxbU02czRmVHM1S0pNQndobkppME92aVVhNHJsX2J4bnBLZjNIX0c4dXo5cnhtdGx6b3VhNlIybUVaSjNWS0psTFpzbFlDYndzNUgzVnlNNVV0X2JjdHcyN3lTdVpNeXFRYWVzeG9fanZTeF9jcFRJ?oc=5",
-   "publisher": "Daily News",
-   "via": "Google News Tanzania",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-05T19:00+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "農業普及フォーラム：「畜産における生物安全と疾病管理」",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbkdZX3hrcGt3ZEZ0MTl0TGZxbDlDTDhYYlNORkxJa054Z2pDVkYwZUI3Ujg2LWVhMjZrdGhmUXZlV3BLNUtYSURMSG12UkpvalR5cmxZMzkwcVhDTGVnT3gyZEJmdkVxNU1CZVVmdTg4Z1NsVXlyTFoyaHZnSC0tNzg3WEQyVGpIc2NGYlVsNkM1eUpDSGNfbVpRY2dMQkhvelN5cg?oc=5",
-   "publisher": "Vietnam.vn",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "event"
-   ],
-   "published": "2026-11-05T18:39+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "道内の配達灯油が1L160円…過去最高値を更新 酪農業にさらなる打撃 政府と道に対応求め15万筆",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxM1M0bXNwMmZ5SUN2ZGVaWnFUVHJTbGx0M0N3V1dnVW02Ulo1Z0xHUW42MUtlcGMxWUlnWDFOUHQ2THFYc3hYZnBnWWdyelpuVmVaU3ZjMjF0SlBTQ0Z0MXpVNDRVSTFQOERsUTFnTU02VWFyUkQ4QjlRNS1FOVU?oc=5",
-   "publisher": "Yahoo!ニュース",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T18:29+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "道内の配達灯油が1L160円…過去最高値を更新 酪農業にさらなる打撃 政府と道に対応求め15万筆（HTB北海道ニュース）",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2c3JrWFE3VkQ2NmJVRm5HdERfVVBZVm5zYW02R0M5WHBfWjRfaWJtUTRfdkdTdzJWRnFQQzd6Zm1vM0tiN2kzUlRUc2dBQnJsZ0RSLWR3Q25GNkJPSG1UVnRLYWdfeEs3X09GVQ?oc=5",
-   "publisher": "ｄメニューニュース",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T18:29+09:00",
-   "first_seen": "2026-11-09T10:12+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Hizi ni gani?: Outrage as Kenyans ridicule strange animal sculptures at JKIA",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX1EwQVdxOTFGV3l5QTlKTjFsREdCNncyX0FXTnFzQ0RRNDJmSjV6R1ZGX0VaOXhTWlFNOFV4RG1MLXRCWGFPUDdrNGtOSnhzRGVaRmt1WFp1N3ByVDN3SWpTY2liZkNDYklINTg0bnZ3MVh3T19CMXY0R2RjM01YamEzakJ1NExnaUliNVpTRkRfaTFDTTlvbl9oMmhXdWh1RnJCY2F3WkhqYXRjaHZKdThoSXMyckRHS1E?oc=5",
-   "publisher": "Tuko News",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-05T18:11+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "ICRISAT, partners promote innovative soil health and fertilizer management solutions in Southern Ethiopia",
-   "link": "https://farmersreviewafrica.com/icrisat-partners-promote-innovative-soil-health-and-fertilizer-management-solutions-in-southern-ethiopia/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "The International Crops Research Institute for the Semi-Arid Tropics (ICRISAT), in collaboration with Ethiopia’s Ministry of Agriculture and development partners, is conducting a series of farmer field days across Southern Ethiopia from November 4 to 6, 2026, to promote innovative and cost-effective…",
-   "cats": [
-    "policy",
-    "event",
-    "general"
-   ],
-   "published": "2026-11-05T18:05+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "en",
-   "area": "africa"
   }
  ]
 }
