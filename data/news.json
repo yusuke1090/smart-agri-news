@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:41+09:00",
+ "updated": "2026-12-05T12:03+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -54,12 +54,12 @@
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 43
+   "count": 44
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 102
+   "count": 100
   },
   {
    "name": "Google ニュース「畜産 IoT」",
@@ -129,7 +129,7 @@
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "name": "Google News \"ag events\"",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Kilimo News（ケニア）",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Smart Farmer Kenya",
@@ -189,12 +189,12 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 41
+   "count": 40
   }
  ],
  "items": [
@@ -33052,51 +33052,6 @@
     "smart"
    ],
    "published": "2026-11-05T12:18+09:00",
-   "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "農業の未来を支える最新技術が藤沢に集結！ イベント「農業ロボット大集合！」を12月4日に開催",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BVVgwc3ZXX2JQd2xpX0NjYmhWUFZ5N3VoanZQdmhkbWpFNFotMmwxUmJyTDl6d2NsanktM3VQeE1MNmFLM3hCTHFRSFFXUnRKRmw1QkZIcHpGQW5NT1JZ?oc=5",
-   "publisher": "イノベーションズアイ",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-05T12:00+09:00",
-   "first_seen": "2026-11-09T10:12+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "「酪農家がいっぱい頑張っていることを知った」 小学校で学校牛乳生産者が出前授業（テレビ静岡NEWS）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYUnJWdmoxRWIydWtlc19MSWNaQS1ybUpXNFlJSUliNjFuQ2RfYlR5UVgzcXRzQ2owSEN5VklvZUxvVy1meW5UeFlmODFfQk9aQ3JKUXA2emdDTE94R2ZwMl95WXdqWVZicVI1dWxSNDNaYl9BSzZMS1pvQi13OWs?oc=5",
-   "publisher": "Yahoo!ニュース",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T11:58+09:00",
-   "first_seen": "2026-11-07T10:11+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "「酪農家がいっぱい頑張っていることを知った」 小学校で学校牛乳生産者が出前授業",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CSmN2em8wOGJ4R1diaWoza1QxU1JFU2dFMzVmdzFVSHM2eGNIVUw5QXRJN2VRN3haYkZkWEVIdlNLWW9ibk9QVXIwZVhfZw?oc=5",
-   "publisher": "FNNプライムオンライン",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-05T11:50+09:00",
    "first_seen": "2026-11-06T10:47+09:00",
    "lang": "ja",
    "area": "japan"
