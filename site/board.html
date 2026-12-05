@@ -105,10 +105,10 @@ main { padding-bottom: 40px; }
 .rm-detail:last-child { border-bottom: 0; }
 .rm-dh { display: flex; align-items: center; gap: 8px; }
 .rm-dh b { flex: 1; font-size: 15px; }
-.rm-book { margin-left: 10px; font-size: 13px; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--panel);
+.rm-book { font-size: 13px; padding: 3px 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--panel);
   color: var(--link); text-decoration: none; white-space: nowrap; }
 .rm-x { border: 0; background: none; color: var(--muted); font-size: 22px; line-height: 1; padding: 0 4px; cursor: pointer; }
-.rm-when { color: var(--muted); font-size: 12.5px; margin: 2px 0 2px; }
+.rm-when { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; color: var(--muted); font-size: 12.5px; margin: 2px 0 2px; }
 .body.fold { max-height: 15em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
 .more { font: inherit; font-size: 13px; color: var(--link); background: none; border: 0; padding: 0; cursor: pointer; }
 .meta { display: flex; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); margin-top: 8px;
@@ -444,7 +444,9 @@ footer a { color: var(--link); }
       detail.innerHTML = '<div class="rm-dh"><b>' + esc(it.label)
         + '</b><button type="button" class="rm-x" aria-label="閉じる">×</button></div>'
         + '<div class="rm-when">' + ymText(it)
-        + (it.book ? '<a class="rm-book" href="' + esc(it.book.url) + '" target="_blank" rel="noopener">📘 ' + esc(it.book.text) + "</a>" : "")
+        + (it.books || []).map(function (bk) {   // 教科書の章へ
+          return '<a class="rm-book" href="' + esc(bk.url) + '" title="' + esc(bk.title) + '" target="_blank" rel="noopener">📘 ' + esc(bk.text) + "</a>";
+        }).join("")
         + "</div>"
         + "<ul>" + it.details.map(function (d) { return "<li>" + inline(d) + "</li>"; }).join("") + "</ul>";
       if (it.sub) { var sub = roadmapEl(it.sub); detail.appendChild(sub); }   // 棒の中の年表（だれがいつ何をするか）

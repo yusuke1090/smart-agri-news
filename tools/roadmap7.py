@@ -140,7 +140,7 @@ ITEMS = {
             "**終わり**: 1月末までに、撃退器と首輪0号を置く牧場が1つ決まる",
         ]),
         ("2026-12", "2027-03", "データベースの作成", [
-            "[データベースの教科書](https://yusuke1090.github.io/textbooks/?b=db#ch=0)の1〜10章を見て、手元の PC に PostgreSQL を作る（Docker・dbmate・DBeaver）",
+            "データベースの教科書の1〜10章を見て、手元の PC に PostgreSQL を作る（Docker・dbmate・DBeaver）",
             "表は、牧場と機器、撃退器（カラスを見つけた・撃った）、牛（首輪の動き・分娩などの出来事）。牧場ごとに分けて入れる",
             "撃退器の見つけた記録、首輪0号の microSD のデータ、「動きと分娩・妊娠の記録を集める」の表を入れられるようにする",
             "AWS に出す（教科書の11〜13章）のは、ここではしない",
@@ -390,24 +390,78 @@ ITEMS = {
     ],
 }
 
-# 伝言板で棒を押すと、説明の日付の横に「📘 教科書」のボタンが出る（棒の名前 → ボタンの文字・本・章のファイル）
+# 伝言板で棒を押すと、説明の日付の横に「📘 会社 3章」のような教科書のボタンが出る（棒の名前 → [(本, 章のファイル), ...]）
 BOOKS = {
-    "カラス撃退器の作成": ("ピコの教科書 付録I", "pico", "i-camera.md"),
-    "首振りと水の回路": ("ピコの教科書 付録I", "pico", "i-camera.md"),
-    "ピコのプログラム": ("ピコの教科書 付録I", "pico", "i-camera.md"),
-    "首輪0号（IMU記録）": ("ピコの教科書 付録J", "pico", "j-collar.md"),
-    "首輪を10頭に付ける": ("ピコの教科書 付録J", "pico", "j-collar.md"),
+    # 僕
+    "データベースの作成": [("db", "01-what.md")],
+    "動きと分娩・妊娠の記録を集める": [("cow", "03-breeding.md"), ("cow", "11-diseases.md")],
+    "府県の起業支援金に応募": [("company", "12-funding.md")],
+    "試験の3牧場を集める": [("company", "14-contracts-ip.md"), ("company", "11-insurance.md")],
+    "事業計画書・公庫に相談": [("company", "12-funding.md")],
+    "分娩前後・妊娠の兆しを探す": [("cow", "03-breeding.md"), ("ml", "06-features.md"), ("ml", "07-evaluation.md")],
+    "JICA に応募": [("africa", "09-entry.md"), ("company", "15-overseas.md")],
+    "撃退器を売る（目標30牧場）": [("company", "13-product-law.md")],
+    "兆しの確かさをまとめる": [("ml", "07-evaluation.md"), ("company", "14-contracts-ip.md")],
+    "タンザニアの登録・許可": [("company", "15-overseas.md"), ("africa", "06-tanzania.md")],
+    "JICA の実証事業に応募": [("africa", "09-entry.md"), ("company", "15-overseas.md")],
+    # A
+    "首輪0号（IMU記録）": [("pico", "j-collar.md"), ("pico", "16-development.md")],
+    "受託で稼ぐ": [("company", "01-what.md")],
+    "首輪を10頭に付ける": [("pico", "j-collar.md"), ("cow", "03-breeding.md")],
+    "TCRA の型式認証": [("company", "15-overseas.md"), ("africa", "06-tanzania.md")],
+    # 2人
+    "カラス撃退器の作成": [("pico", "i-camera.md")],
+    "決まりを紙にして署名": [("company", "04-shares.md"), ("company", "14-contracts-ip.md")],
+    "NEDO の NEP に応募": [("company", "12-funding.md")],
+    "JICA に条件を聞く": [("company", "12-funding.md"), ("africa", "09-entry.md")],
+    "知財の窓口に相談": [("company", "14-contracts-ip.md")],
+    "創業塾（市町村）": [("company", "03-setup.md")],
+    "会社を作る": [("company", "03-setup.md"), ("company", "10-payroll.md")],
+    "タンザニア 1回目": [("africa", "06-tanzania.md"), ("swahili", "16-dairy.md"), ("cow", "09-mastitis.md")],
+    "タンザニアで売る物を決める": [("africa", "09-entry.md")],
+    "タンザニアで売る物の試作": [("africa", "09-entry.md")],
+    "特許を出すか決める": [("company", "14-contracts-ip.md")],
+    "補助金に応募": [("company", "12-funding.md")],
+    "タンザニア 2回目・覚え書き": [("africa", "06-tanzania.md"), ("company", "14-contracts-ip.md"), ("swahili", "17-business.md")],
+    "撃退器を売り始める": [("company", "11-insurance.md"), ("company", "13-product-law.md"), ("company", "12-funding.md")],
+    "支所を開くか決める": [("company", "15-overseas.md")],
+    "タンザニアに支所を開く": [("company", "15-overseas.md"), ("africa", "06-tanzania.md")],
+    # カラス撃退器の中の年表
+    "写真を集めて枠を付ける": [("pico", "i-camera.md")],
+    "AI を学習する": [("pico", "i-camera.md"), ("ml", "07-evaluation.md")],
+    "ラズパイのプログラム": [("python", "01-start.md")],
+    "確かさを数字にする": [("ml", "07-evaluation.md")],
+    "試験の録画で学習し直す": [("ml", "07-evaluation.md")],
+    "AI を NPU に移す": [("pico", "i-camera.md"), ("pico", "14-ml.md")],
+    "取扱説明書": [("company", "13-product-law.md")],
+    "首振りと水の回路": [("pico", "i-camera.md"), ("pico", "07-pins.md")],
+    "試作1号（屋外の形）": [("pico", "i-camera.md"), ("company", "13-product-law.md")],
+    "回路図と基板": [("pico", "schematic.md")],
+    "量産の基板・部品": [("pico", "17-product.md")],
+    "量産前の10〜20台": [("pico", "17-product.md")],
+    "ピコへ送る中身を決める": [("pico", "i-camera.md"), ("github", "04-new-repo.md")],
+    "ピコのプログラム": [("pico", "i-camera.md"), ("pico", "11-cpp-style.md")],
+    "0号をつなぐ": [("pico", "i-camera.md")],
 }
 TEXTBOOKS = Path(__file__).resolve().parents[2] / "textbooks"   # ~/apps/textbooks
+SHORT = {"pico": "ピコ"}   # ボタンに出す本の名前（ほかは「〇〇の教科書」の〇〇）
 
 
-def book(label):
-    """(ボタンの文字, 教科書の章の URL)。章の番号は教科書の chapters.json から引くので、章が増えてもずれない"""
-    if label not in BOOKS:
-        return None
-    text, b, file = BOOKS[label]
-    files = [c["file"] for c in json.loads((TEXTBOOKS / "books" / b / "chapters.json").read_text(encoding="utf-8"))]
-    return text, f"https://yusuke1090.github.io/textbooks/?b={b}#ch={files.index(file)}"
+def books(label):
+    """[{text: "会社 3章", title: 章の名前, url}]。章の番号は教科書の chapters.json から引くので、章が増えてもずれない"""
+    out = []
+    for b, file in BOOKS.get(label, []):
+        chs = json.loads((TEXTBOOKS / "books" / b / "chapters.json").read_text(encoding="utf-8"))
+        i = [c["file"] for c in chs].index(file)
+        bk = next(x for x in json.loads((TEXTBOOKS / "books.json").read_text(encoding="utf-8")) if x["id"] == b)
+        ja = lambda t: t["ja"] if isinstance(t, dict) else t   # 日本語だけの本は、題がただの文字
+        name = SHORT.get(b) or ja(bk["title"]).split("の教科書")[0].strip()
+        title = ja(chs[i]["title"])
+        no = title.split(".")[0]
+        out.append({"text": f"{name} {no if no.startswith('付録') else no + '章'}",
+                    "title": f"{ja(bk['title'])} {title}",
+                    "url": f"https://yusuke1090.github.io/textbooks/?b={b}#ch={i}"})
+    return out
 
 
 def when(start, end):
@@ -418,17 +472,19 @@ def when(start, end):
     return f"{y0}年{m0}月〜" + (f"{m1}月" if y1 == y0 else f"{y1}年{m1}月")
 
 
+def book_md(label, indent):
+    bs = books(label)
+    return [indent + "- 📘 " + "・".join(f"[{x['title']}]({x['url']})" for x in bs)] if bs else []
+
+
 def markdown(lane):
     out = [f"### {lane}のやること（くわしく）"]
     for start, end, label, details, *sub in ITEMS[lane]:
-        bk = book(label)
-        out += ["", f"#### {label}（{when(start, end)}）"] + [f"- {d}" for d in details]
-        out += [f"- 📘 [{bk[0]}]({bk[1]})"] if bk else []
+        out += ["", f"#### {label}（{when(start, end)}）"] + [f"- {d}" for d in details] + book_md(label, "")
         for name, items in (sub[0].items() if sub else ()):
             out += ["", f"**{name}**"]
             for s, e, lb, ds in items:
-                bk = book(lb)
-                out += [f"- {lb}（{when(s, e)}）"] + [f"  - {d}" for d in ds] + ([f"  - 📘 [{bk[0]}]({bk[1]})"] if bk else [])
+                out += [f"- {lb}（{when(s, e)}）"] + [f"  - {d}" for d in ds] + book_md(lb, "  ")
     return "\n".join(out) + "\n"
 
 

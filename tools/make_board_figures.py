@@ -130,9 +130,9 @@ def roadmap_json(start, months, items):
             assert text_w(label, 13) + 20 <= months_between(s, e) * 92 - 6, f"短すぎる: {label}"
         if sub:
             it["sub"] = roadmap_json(s, months_between(s, e), sub[0])
-        bk = roadmap7.book(label)
-        if bk:   # 押すと出る説明に「📘 教科書」のボタン
-            it["book"] = {"text": bk[0], "url": bk[1]}
+        bs = roadmap7.books(label)
+        if bs:   # 押すと出る説明に「📘 教科書」のボタン
+            it["books"] = bs
         return it
     return {"start": start, "months": months,
             "lanes": [{"name": lane, "key": keys[lane], "items": [item(*it) for it in items[lane]]} for lane in keys if lane in items]}
