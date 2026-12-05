@@ -351,9 +351,9 @@
      ],
      "books": [
       {
-       "text": "ピコ 付録J",
-       "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録J. 牛の行動モニタリングセンサーを作る",
-       "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=29"
+       "text": "ピコ 付録I",
+       "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. 牛の行動モニタリングセンサーを作る",
+       "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
       },
       {
        "text": "ピコ 18章",
@@ -394,9 +394,9 @@
      ],
      "books": [
       {
-       "text": "ピコ 付録J",
-       "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録J. 牛の行動モニタリングセンサーを作る",
-       "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=29"
+       "text": "ピコ 付録I",
+       "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. 牛の行動モニタリングセンサーを作る",
+       "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
       },
       {
        "text": "牛 3章",
@@ -478,9 +478,9 @@
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            }
           ]
          },
@@ -497,9 +497,9 @@
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            },
            {
             "text": "機械学習 7章",
@@ -590,9 +590,9 @@
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            },
            {
             "text": "ピコ 16章",
@@ -632,16 +632,16 @@
           "label": "首振りと水の回路",
           "details": [
            "部品: 首振りのサーボ2つ（左右・上下）、12V のポンプとノズル、MOSFET、12V から 5V を作る降圧、スピーカー、LED",
-           "まずブレッドボードで組む（教科書のピコの付録I と同じ形）",
+           "まずブレッドボードで組む（教科書のピコの付録H と同じ形）",
            "5V はサーボ用とラズパイ用に分ける（ラズパイ 5 には 5V 5A の電源がすすめられている）。ポンプには MOSFET とダイオード",
            "確かめる: サーボが動き出すときや、ポンプを入れたときに、ピコが止まらないか",
            "**終わり**: ブレッドボードで、首振りと水が動く"
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            },
            {
             "text": "ピコ 8章",
@@ -669,9 +669,9 @@
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            },
            {
             "text": "会社 13章",
@@ -767,9 +767,9 @@
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            },
            {
             "text": "GitHub 4章",
@@ -793,9 +793,9 @@
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            },
            {
             "text": "ピコ 13章",
@@ -815,9 +815,9 @@
           ],
           "books": [
            {
-            "text": "ピコ 付録I",
-            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+            "text": "ピコ 付録H",
+            "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+            "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
            }
           ]
          },
@@ -836,9 +836,9 @@
      },
      "books": [
       {
-       "text": "ピコ 付録I",
-       "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録I. カラス撃退のシステムを作る",
-       "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=28"
+       "text": "ピコ 付録H",
+       "title": "ラズパイピコ開発ガイド（C++・VS Code） 付録H. カラス撃退のシステムを作る",
+       "url": "https://yusuke1090.github.io/textbooks/?b=pico#ch=27"
       }
      ]
     },

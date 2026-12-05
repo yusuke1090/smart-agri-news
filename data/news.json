@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:59+09:00",
+ "updated": "2026-12-05T11:13+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -54,7 +54,7 @@
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 44
+   "count": 43
   },
   {
    "name": "Google ニュース「酪農」",
@@ -129,7 +129,7 @@
   {
    "name": "Google News \"dairy tech\"",
    "ok": true,
-   "count": 74
+   "count": 75
   },
   {
    "name": "Google News \"ag events\"",
@@ -194,7 +194,7 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 44
+   "count": 40
   }
  ],
  "items": [
@@ -15859,6 +15859,21 @@
    "area": "africa"
   },
   {
+   "title": "Tanzania targets higher farm, livestock and fish output to drive jobs and industrial growth",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjh2NU9DQmZaZUJLMWo3NTRzRlhseFJXRkE2ZjhfRUpRcDVJal9WdngzekNpdExVQVhiZDV5VGoyVjMxdHltaXllbjB0bzEzZkkxQkpzeHBrYVJDWVdyOFFtbW5ERG9Ua3BfT2p4d1JzQ08zTnNPWm5vdTZXMURQcV9tQzZmQXpRcXcyMw?oc=5",
+   "publisher": "therespondents.co.tz",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-20T17:00+09:00",
+   "first_seen": "2026-12-05T11:13+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
    "title": "「犬型ロボ」がレモン自動収穫 ＡＩが高さ、個数判断 浅口・寄島で農業グループと岡山大が実験【動画あり】",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wYkxQeTF0aklFZHlpR1dIR3FTYy1IN05PTkt2cWJDVTAtU1VLRFN6WWQwSTZEWGdCSzRtU2lCQmxDbGVleEp6TENCWVNnMWVNZ2c?oc=5",
    "publisher": "山陽新聞",
@@ -20108,6 +20123,21 @@
    "area": "overseas"
   },
   {
+   "title": "Tanzania steps up fight against livestock disease after vaccinating 16.8 million goats and sheep",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQaXpiQTJzUTV4anpscGJ5dWdUeG5RaXg2UU9vRjJoVEFMX1FoX2VubjA5cXhiZ3JGQV9LSWtrRmRuVHNnd3J0b24tYnd1MnlCNjlNd09QWU9WRkFhblVEd01BLW5KQVcyeFJsaXRZeWJMOWpoTGxhejloUHZnUXY2bGw5SQ?oc=5",
+   "publisher": "therespondents.co.tz",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-17T17:00+09:00",
+   "first_seen": "2026-12-05T11:13+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
    "title": "Franschhoek Beer Co Crowned Beer of the Year at Premier Industry Awards",
    "link": "https://farmersreviewafrica.com/franschhoek-beer-co-crowned-beer-of-the-year-at-premier-industry-awards/",
    "publisher": "Farmers Review Africa",
@@ -21556,6 +21586,21 @@
    "first_seen": "2026-11-27T23:54+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Tanzania’s Vice-President Orders Action on Farmer-Livestock Conflicts in Rufiji, Warns Local Leaders",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNclczc1F5VlpCVzNPSWhsMk03WnFMdU5oTUFmVkJLZVZGYS1WTHh4QTdTeXMxSy1sVEVKYS04OGdkOUVvc1pUN3BnaUJTbGJFel9RcUlPN012dG1taUNERDQ2d0pZcGpMbXduMUp4UE05X0N5SUhkSjN3aDFOYXFqSmMxbUpFbWlNak80UQ?oc=5",
+   "publisher": "therespondents.co.tz",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-16T17:00+09:00",
+   "first_seen": "2026-12-05T11:13+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "大手乳業3社中間決算、増収も利益面で明暗",
@@ -23578,6 +23623,21 @@
    ],
    "published": "2026-11-13T17:00+09:00",
    "first_seen": "2026-11-28T21:07+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Tanzania targets wider African markets for fortified food products",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcWZxd3N6azZXZmF1UVlzdjlreVlCU1NHVkRQelFVRVpVNVdacWhHc21aMEw1NlQzNVFCd1F3OWprdEVCZF94SGkweVZLeWFMV3hjWFVscFAzTk1xWWp2NUtFdl9NRkdFbm16UVRBZ1I2X2FGelgzMXI2MGpLQ3dETThyLVlmYXRiLXZGRg?oc=5",
+   "publisher": "therespondents.co.tz",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-11-13T17:00+09:00",
+   "first_seen": "2026-12-05T11:13+09:00",
    "lang": "en",
    "area": "africa"
   },
@@ -27410,6 +27470,21 @@
    "area": "africa"
   },
   {
+   "title": "Tanzania targets improved dairy cattle to boost milk production",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLUFiSGx0RmZYemJwSGdLN3NleEcwampiVVRDaklIM0FWZDNONEx0UHAyZmM5UXdzQVV0cTktZ0ZGOEVWV2hfNFFBZVh1Q2J4NDZMbjRWaE8wVU9iTlVsdU9JeHViQkZSdFI5OEZ5UW0xejJjTzBXZkMtT2JadWVjWVREbG5TSmFKcGZaMA?oc=5",
+   "publisher": "therespondents.co.tz",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-10T23:28+09:00",
+   "first_seen": "2026-12-05T11:13+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
    "title": "Macfrut 2027 Set to Expand Its Global Presence",
    "link": "https://farmersreviewafrica.com/macfrut-2027-set-to-expand-its-global-presence/",
    "publisher": "Farmers Review Africa",
@@ -30505,6 +30580,21 @@
    "area": "africa"
   },
   {
+   "title": "Tanzania seeks private sector partnerships to transform livestock training",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVHhVaHlMMm5MNEZ6TUZMN3R6UW00d21SVWRnbXNicjJQemdScnBnMDl2NDN4Z3NqLXhtM2g2bHNxU2hlU1ZlLVB2aU5LTjZuRWtzRWJqbTZiendWelNUblVxWVN6UWVpaFpLeEw4R3piWXZ4aFRIejdTc21EOXdacw?oc=5",
+   "publisher": "https://www.therespondents.co.tz/",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-07T17:00+09:00",
+   "first_seen": "2026-12-05T11:13+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
    "title": "KALRO opposes plan to move livestock research to new body as MPs review Livestock Bill",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2V1eGhPdWt1ajFjQ2dUeE8xWmhsQnN6WDZxR0FxOG5iTzRKaW12T2E5VHlwVW4yYW5YeTJPV0FILW9ybU42dE5wa25TSEFxUmtUN200YXc5VnV0eC1nT2oxZVpCS0VWRVZGNW1kS0stUVJhWTBKM0ZiSVpEVnpoVHpFUnJodUVaT1lxSUFSRDZablkyRWZJeThZYk5uVlR6Y0pqWXNEV1VGRjhDOGVfNEp2cw?oc=5",
    "publisher": "Sacco Review",
@@ -32630,6 +32720,21 @@
    "area": "japan"
   },
   {
+   "title": "Tanzania seeks to formalise milk trade through climate-focused dairy project",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQY050Wk9wcnROd0NJSHVOcmZvanYxTXIzZGxuRWdmS2k2S0ZZVDN6MHFLZEVlZ0R2bWE1Wk1NeFJRNWVLWFotdnhqNHZZNUVJcmplRUNuN0RDUXIxTUU0dGdiVE4tWVlqcUQwWXBfd1V4Qno5cmdmQ2J3dXJjZmRLWGNmZ1BhLVJCaWd5WA?oc=5",
+   "publisher": "therespondents.co.tz",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-05T17:00+09:00",
+   "first_seen": "2026-12-05T11:13+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
    "title": "FSAI alert over undeclared egg and milk in batch of chicken sliders",
    "link": "https://www.agriland.ie/farming-news/fsai-alert-over-undeclared-egg-and-milk-in-batch-of-chicken-sliders/",
    "publisher": "Agriland",
@@ -32977,22 +33082,6 @@
    ],
    "published": "2026-11-05T11:50+09:00",
    "first_seen": "2026-11-06T10:47+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "株式会社センシフィア、11月に「アグリビジネス創出フェア2026」「北海道スマート農業SUMMIT 2026」の2つの展示会に出展",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1MVB6ZmVEZ2ZCRmFpNDZ2RjNacmxIMXRZTVNVTE5yUHFOSmYxMkk3b2RfNlplYk56OGliekdWZnktb3VabkUteHloX3ZLS3I4d2Y1WEVNbVc5aC15Ym1Ha29fSzJEMl93REE?oc=5",
-   "publisher": "PR TIMES",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "event"
-   ],
-   "published": "2026-11-05T11:00+09:00",
-   "first_seen": "2026-11-08T09:54+09:00",
    "lang": "ja",
    "area": "japan"
   }
