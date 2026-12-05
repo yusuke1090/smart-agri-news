@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:20+09:00",
+ "updated": "2026-12-05T11:41+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -53,8 +53,8 @@
   },
   {
    "name": "Google ニュース「スマート畜産」",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 43
   },
   {
    "name": "Google ニュース「酪農」",
@@ -68,8 +68,8 @@
   },
   {
    "name": "Google ニュース「農業 IoT」",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 100
   },
   {
    "name": "Google ニュース「農業 AI」",
