@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:51+09:00",
+ "updated": "2026-12-05T10:54+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -59,7 +59,7 @@
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 102
+   "count": 100
   },
   {
    "name": "Google ニュース「畜産 IoT」",
@@ -474,6 +474,21 @@
    "area": "overseas"
   },
   {
+   "title": "Kenya Meteorological Department warns of strong winds in two counties",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbFBBQnhwMF9Uc3NpRU9NVlhJNWtHZWJaLW8tMk9nRUV1bk1tcGN2Sk9YemFuaXg5MzZfSmkza1ZzTThBOV9WUmh2UnlGN2FUbUd6aHpoSnBkdUlFbVlnOUdhRjdaRWFRdVB5M2l2bVYzRlJ6bWdmT0Z5UDlsck5vQVNnSDdnVGl5OVV3NzRwTFllY0oyc2ozLUZ3VlRXWk9YV0JLNg?oc=5",
+   "publisher": "People Daily",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-05T00:59+09:00",
+   "first_seen": "2026-12-05T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
    "title": "Africa’s agricultural resilience depends on connecting the dots",
    "link": "https://farmersreviewafrica.com/africas-agricultural-resilience-depends-on-connecting-the-dots/",
    "publisher": "Farmers Review Africa",
@@ -787,6 +802,21 @@
    ],
    "published": "2026-12-04T18:14+09:00",
    "first_seen": "2026-12-05T10:49+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Police recover 306 stolen livestock, 35 phones in separate crackdowns",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcTBqcjV4ZGJuZEdVM2xxUzV5eDk3NHNNaTBrR1B0QTEwQjZXeEFqWUp0YUlGV0lvcFNDNG5RaVZydzZHc0twMXZGWHI0STIzeWszUjN0MHM2WThRcERaQU1xSm00eVpFdnVxeHk2MWs1MG9udU1yOUhoN29Wd3ZWOXBGU0hxUWdubVlNTm5rcGhvVTluQVhjS2k0WDVpcUJfNmZv?oc=5",
+   "publisher": "People Daily",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-04T17:54+09:00",
+   "first_seen": "2026-12-05T10:54+09:00",
    "lang": "en",
    "area": "africa"
   },
@@ -1799,6 +1829,21 @@
    "first_seen": "2026-12-04T06:10+09:00",
    "lang": "en",
    "area": "overseas"
+  },
+  {
+   "title": "Kenya on alert as record-breaking El Niño threatens floods and drought in 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRFJLdEJZU0lhV0FRZWNFVU9BQzhhYWNxdzlpQUlBM0ZlWUtlT2phQm0zLTdvX1F6WEY2VEdwekJCNW9sTVk5eVRzYzEwYXkzR2JzZWxMY0ZpZndpYlFJMTkxRm1yZ3B6UUlPRldaSEhGZU55R25wNF84QlhtVjFjT3B3d0dLTndITUo0SG1LVXNJXzBFU3ZvekhyVEtCb3RDUXUwaTBmeGhMYnlrQmk4UA?oc=5",
+   "publisher": "People Daily",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-03T19:56+09:00",
+   "first_seen": "2026-12-05T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "A Day in the Life: Preparing Angus for the Christmas market in west Cork",
