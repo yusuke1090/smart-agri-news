@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:49+09:00",
+ "updated": "2026-12-05T10:51+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -54,12 +54,12 @@
   {
    "name": "Google ニュース「スマート畜産」",
    "ok": true,
-   "count": 44
+   "count": 43
   },
   {
    "name": "Google ニュース「酪農」",
    "ok": true,
-   "count": 100
+   "count": 102
   },
   {
    "name": "Google ニュース「畜産 IoT」",
@@ -189,7 +189,7 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 75
+   "count": 76
   },
   {
    "name": "Google News Africa agritech",
@@ -32568,6 +32568,21 @@
    "first_seen": "2026-12-01T19:10+09:00",
    "lang": "en",
    "area": "africa"
+  },
+  {
+   "title": "農家の経験を、みんなの知恵に。農業AIアプリ「KAKUICHI Familia」、βテスト参加者を募集",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE55T1dPc3hpWXk0YkRCZGgyNlJUZ1k5ck9ZNlYyLXdUUjFoRWdpWWg4UkRkblJlYk0zakN5SjBCV3ZVTlFGVnRBTEQzb01JM0hyZUwxbWFuSlZ3TUtqV3laOWk0cw?oc=5",
+   "publisher": "信濃毎日新聞デジタル",
+   "via": "Google ニュース「農業 AI」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-11-05T17:00+09:00",
+   "first_seen": "2026-12-05T10:51+09:00",
+   "lang": "ja",
+   "area": "japan"
   },
   {
    "title": "FSAI alert over undeclared egg and milk in batch of chicken sliders",
