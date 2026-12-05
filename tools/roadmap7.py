@@ -7,7 +7,9 @@
 end が None・"TRIP"・"GOAL" のものは、その月の出来事（TRIP は渡航、GOAL は節目）。
 5つ目に {"僕": [...], "A": [...], "2人": [...]} があれば、伝言板でその棒を押すと、中にその年表が開く（CROW）。
 """
+import json
 import sys
+from pathlib import Path
 
 # 「カラス撃退器の作成」の棒を押すと開く年表（僕・A・2人がいつ何をするか）
 CROW = {
@@ -388,6 +390,26 @@ ITEMS = {
     ],
 }
 
+# 伝言板で棒を押すと、説明の日付の横に「📘 教科書」のボタンが出る（棒の名前 → ボタンの文字・本・章のファイル）
+BOOKS = {
+    "カラス撃退器の作成": ("ピコの教科書 付録I", "pico", "i-camera.md"),
+    "首振りと水の回路": ("ピコの教科書 付録I", "pico", "i-camera.md"),
+    "ピコのプログラム": ("ピコの教科書 付録I", "pico", "i-camera.md"),
+    "首輪0号（IMU記録）": ("ピコの教科書 付録J", "pico", "j-collar.md"),
+    "首輪を10頭に付ける": ("ピコの教科書 付録J", "pico", "j-collar.md"),
+}
+TEXTBOOKS = Path(__file__).resolve().parents[2] / "textbooks"   # ~/apps/textbooks
+
+
+def book(label):
+    """(ボタンの文字, 教科書の章の URL)。章の番号は教科書の chapters.json から引くので、章が増えてもずれない"""
+    if label not in BOOKS:
+        return None
+    text, b, file = BOOKS[label]
+    files = [c["file"] for c in json.loads((TEXTBOOKS / "books" / b / "chapters.json").read_text(encoding="utf-8"))]
+    return text, f"https://yusuke1090.github.io/textbooks/?b={b}#ch={files.index(file)}"
+
+
 def when(start, end):
     y0, m0 = map(int, start.split("-"))
     if end in (None, "TRIP", "GOAL"):
@@ -399,11 +421,14 @@ def when(start, end):
 def markdown(lane):
     out = [f"### {lane}のやること（くわしく）"]
     for start, end, label, details, *sub in ITEMS[lane]:
+        bk = book(label)
         out += ["", f"#### {label}（{when(start, end)}）"] + [f"- {d}" for d in details]
+        out += [f"- 📘 [{bk[0]}]({bk[1]})"] if bk else []
         for name, items in (sub[0].items() if sub else ()):
             out += ["", f"**{name}**"]
             for s, e, lb, ds in items:
-                out += [f"- {lb}（{when(s, e)}）"] + [f"  - {d}" for d in ds]
+                bk = book(lb)
+                out += [f"- {lb}（{when(s, e)}）"] + [f"  - {d}" for d in ds] + ([f"  - 📘 [{bk[0]}]({bk[1]})"] if bk else [])
     return "\n".join(out) + "\n"
 
 
