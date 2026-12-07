@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:52+09:00",
+ "updated": "2026-12-07T13:06+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -194,10 +194,87 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 38
+   "count": 37
   }
  ],
  "items": [
+  {
+   "title": "Reading avocado flowers and pollen alongside orchard weather",
+   "link": "https://farmersreviewafrica.com/reading-avocado-flowers-and-pollen-alongside-orchard-weather/",
+   "publisher": "Farmers Review Africa",
+   "via": "Farmers Review Africa",
+   "region": "africa",
+   "snippet": "Abdul Khan, Jaimee Harris and Michiel Bruggeman ,Bee-Tech Group A morning walk through an avocado orchard can reveal flowers behaving differently from the familiar Type A timetable. A pollen test can also produce a different result from an earlier sample. Two South African studies suggest that recor…",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-07T13:02+09:00",
+   "first_seen": "2026-12-07T13:06+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "持続可能な畜産を発展させるために、技術を応用する。",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fcTRWMnFIdFlVa2FCU1FOZ1N1T0tFRGNmZGpqUzJaU0I3c0hHZ2RJUk1zOVBQVF9WNTdHU0pETHlyZWZzV3lVUEY3SlJMQllUNUlSNzRHT1VQQy03aDNvb3FFZWRSLWxvb1E1dkFkU0JfUjM2b2Nja3ZQNU43UnM?oc=5",
+   "publisher": "Vietnam.vn",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-07T12:43+09:00",
+   "first_seen": "2026-12-07T13:06+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "JAグループ北海道などから酪農・畜産の要望を受け、年末の価格決定へ",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YbFQ0b1hlTHpqS1RWLVNJa1lMdWxTSGlMUHFNeGNIcFVESHdFYy1WWThyb1psS05PVWJhZmZWM0MxcWMtLUltTzN4SUVqdGhsU1hES2Q1QzJCQTNSeGw4?oc=5",
+   "publisher": "選挙ドットコム",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy",
+    "policy"
+   ],
+   "published": "2026-12-07T12:23+09:00",
+   "first_seen": "2026-12-07T13:06+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "East Africa: Sudan Dispatches Meat Shipment to Kuwait, With Additional 20 Tonnes Set for Export Next Week",
+   "link": "https://allafrica.com/stories/202612070022.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[SNA] - Minister of Animal Resources and Fisheries, Prof. Ahmed Al-Tijani Al-Mansouri, on Saturday inaugurated the dispatch of a new shipment of slaughtered meat destined for Kuwait at Karari National Abattoir. The shipment totalled 10 tonnes, comprising six tonnes of mutton and four tonnes of beef,…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-07T12:20+09:00",
+   "first_seen": "2026-12-07T13:06+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Sudan: Livestock Minister, Digital Transformation Minister Discuss Developing E-Services and Digitizing the Sector",
+   "link": "https://allafrica.com/stories/202612070024.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[SNA] Khartoum, (SUNA) - Minister of Animal Resources and Fisheries, Prof. Ahmed Al-Tijani Al-Mansouri, met with Minister of Digital Transformation and Communications, Engineer Ahmed Al-Dirdiri Gandour, to discuss ways to strengthen cooperation and coordination between the two ministries in digital…",
+   "cats": [
+    "dairy",
+    "smart"
+   ],
+   "published": "2026-12-07T12:20+09:00",
+   "first_seen": "2026-12-07T13:06+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
   {
    "title": "Daedong、スマート農業を果樹分野に拡大 ロボット・ドローン活用を実証",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMEk1c28tVlFpV3RVRC1TdWx2czhTRjdIaWRxNWJBWUd6NTh3aXl0eERSTE9RQnZjMWUxS0tFRVZTOFVhN0dUeEVIX3ZTRDg1UlNpcVVYbkpCUldjSDltSVRneC1KT2ZiZEd0T3pCX3hERTJlbDJXVWZYX1Z5SFpoSGhiNUpvekV6SkMxVm9iUDlnckJ0bmZpcWJUbFZHWVRiUmVvbWFvRGdyQVVScFdEczU2VXJWOW10NWdhOFhNY182M3REQjJ0a1ZXc1dVdw?oc=5",
@@ -7049,6 +7126,23 @@
    "first_seen": "2026-11-30T19:56+09:00",
    "lang": "en",
    "area": "africa"
+  },
+  {
+   "title": "「農業の生産性の向上のためのスマート農業技術の活用の促進に関する法律」に基づき開発供給実施計画を認定しました",
+   "link": "https://www.affrc.maff.go.jp/docs/press/261130.html",
+   "publisher": "農林水産省 報道発表",
+   "via": "農林水産省 報道発表",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart",
+    "policy"
+   ],
+   "published": "2026-11-30T14:00+09:00",
+   "first_seen": "2026-12-07T13:06+09:00",
+   "lang": "ja",
+   "area": "japan",
+   "desc_checked": true
   },
   {
    "title": "米やコーヒー農家向けに、農業技術に関する技術的なアドバイスを提供するAIアシスタントを開発する。",
@@ -27297,6 +27391,21 @@
    ],
    "published": "2026-11-11T17:00+09:00",
    "first_seen": "2026-12-06T11:44+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "酪農業「岡田牧場」が破産開始決定 負債3億2000万円 飼料高騰や設備負担重く 東京商工リサーチ",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kcmNiYnZqT09BSnF3U3VhT3VGQXVGZkI1dmRHVDkxTjkweEZGOS1hMU41NVBfTmJfSE9qMjNxUENsUmowc25nT1BURDBjTkN2UHBmRElqVlBaYklxSnhnUXdLenp6MTRydTdSOU1lOUJkZnBleXRnQ0NHOFlUT28?oc=5",
+   "publisher": "Yahoo!ニュース",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-11T17:00+09:00",
+   "first_seen": "2026-12-07T13:06+09:00",
    "lang": "ja",
    "area": "japan"
   },
