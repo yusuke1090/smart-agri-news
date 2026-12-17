@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:54+09:00",
+ "updated": "2026-12-17T13:08+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -64,7 +64,7 @@
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 47
+   "count": 48
   },
   {
    "name": "Google ニュース「農業 IoT」",
@@ -118,8 +118,8 @@
   },
   {
    "name": "FeedNavigator",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Google News \"smart farming\"",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Kilimo News（ケニア）",
-   "ok": true,
-   "count": 30
+   "ok": false,
+   "count": 0
   },
   {
    "name": "Smart Farmer Kenya",
@@ -194,10 +194,40 @@
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 43
+   "count": 39
   }
  ],
  "items": [
+  {
+   "title": "｢牛さんやっほー！｣垂水市で和牛の食育活動 こども園の園児が牛舎を見学 命に感謝し給食味わう",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQc1cyaHlXOTJKSjJ0eDczWlNaTEc3UzVFRVhsRHlac3BVWUU4V3BTdlZBZUpGNmNISUFkQkcycDBwemdkbnFYeHFROFRKVi1keUlPcnUxU1ZEd0UtTmJibzd0VTRyandDbTQ5RU1hcHZ3VVA1YVV1ejA5SkQtRmRZWm5nblViblk?oc=5",
+   "publisher": "日テレNEWS NNN",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T11:56+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "CRDB and IFAD Launch USD 21 Million Tanzania Farmer Financing Programme",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdEJYdG5SS3FBRE45YWhaV3hIei0wN0xjOTRUckNZbllINm02MlZTck9Mc01kbzhtV3NjTjc1U0tydlNqVGdaNXV0a05tSUZZemdhNVN2UmcxMDZCTGFHSXQyN1ZuLXJXSG1JUGlpT0Z0SEFjNkZnaF96Q2Q4VXlOUnVoVWdBUWc?oc=5",
+   "publisher": "TanzaniaInvest",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T11:03+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
   {
    "title": "Anthrax From Hippo Meat Kills 5 and Puts Dozens in Hospital in Kenya’s Kilifi County",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbG80bmlkek9EQUlWMDhyMndEZDByRjYxdnRLNVVKeFZXN3ZiY2lQVmo5OERzMzR2OW5idjFEYUJfaHBGcEpzR3M1UWhWM1Z2OU1sZkZrdFNnN25sSVR1ak1RN2pJTjNDSmtYMjMzS3ctOEhUalRxSGhSMVB3bzZUc1p1MkFOcDhCV0xPWWFoSGZqUWl3N0poU0JkMUtWZW5kQlgxMlg3LUtJYXgxUUU0NXpLdWhEWlJjTERjb1MtdGVKaFEyWUdZ?oc=5",
@@ -275,6 +305,21 @@
    "area": "japan"
   },
   {
+   "title": "進む牛乳離れ…牛乳配達の中心は「ヨーグルト」に 「エサ代月500万円」生産者は悲鳴 出荷量2.4倍・おなかにやさしい「A2」牛乳に注目集まる",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PNzRPaTh6V2JoQUpXb19CdHpEbGJyMzlkNTcwRG1yM1RGNkk3VVZwcllCVzhmM2tiYWtwcWs0ZWczb3NLZkRJRzVXaDR0SUMtdkFENnU5OEI2MDNoWXg3eVFXeEI0ZGhMRzlwY0hR?oc=5",
+   "publisher": "au Webポータル",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T06:05+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "In Türkiye, Cargill and Doktar put farmer livelihoods ahead of technology",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNczhIUEVqajZzSTlZTW85ZTZEZk5sSG14ck1DcmdidW9weklYdUtHcm9mRmY0dkdUTkN4VjgxX3dQbGdNalB3YmRVbmZQaUNINkpIVnVWNHdBSmxGT0VnS3VLX0VDZHRsWUYtcEprNGJkc2RQZXdOQ2lfQzcyVG12NmZ1cEJidzE0U05ta0kzWUEtdjRjd3NSM0d0djM3UQ?oc=5",
    "publisher": "AgFunderNews",
@@ -318,6 +363,21 @@
    "first_seen": "2026-12-17T10:54+09:00",
    "lang": "en",
    "area": "africa"
+  },
+  {
+   "title": "肉用牛繁殖基盤を強化 増頭や暑熱対策拡充 政府・自民",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11dC1RcGUzTTdIVmZVWC1ESEpDN0poc1BLZDA5YlZjSFRoamNRMEdueS0xTVZLRVFEN3VVTFQ3M0s5UUY1ZGtVempLM0FoZnAtdmFpWjN4bw?oc=5",
+   "publisher": "日本農業新聞",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T05:05+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "ja",
+   "area": "japan"
   },
   {
    "title": "5 dead, 23 infected after eating anthrax-contaminated hippo meat in Kenya",
@@ -365,6 +425,21 @@
    "lang": "ja",
    "area": "japan",
    "desc_checked": true
+  },
+  {
+   "title": "手作りバターや牧場の音クイズに大歓声 ＪＡ全農とコラボ「ファミマこども食堂」開催",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0MEhGQy1pWF9xZThnQVQzeVkxR01xSms5QWlpVURienBjVW9HUUVCZC1EUUh1MjJEUHhnM2FVUHBMWnRkeThEb09hTmtZMzQ3a0MwR19FS3VKYWt1VjVsUlBpZTc?oc=5",
+   "publisher": "JAcom 農業協同組合新聞",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T04:00+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "ja",
+   "area": "japan"
   },
   {
    "title": "Photo contest captures benefits of trees for livestock and waterways",
@@ -18338,6 +18413,21 @@
    "area": "overseas"
   },
   {
+   "title": "「ニッポンエール酪農応援プロジェクト」 ～共同開発商品を順次発売～ | お知らせ一覧 | ニッポンエール",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ealp6SEQtLXFCM2NaUVFLd1dOQUJJTnk1aWh4T2QtS3NOcXB3NHhXR1lLTWZWelhXQ1R6LTFYaGVzZld3OUJLZndkSjZ6YXJhTVYwZHExZy1FenplNHZsU2ZFeExxRVZCb01zZg?oc=5",
+   "publisher": "全農",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-11-30T17:00+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "Coffee regulations public participation starts in four towns",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUNIbUpMNXhIM1R6dUdGVkhzTTZrSFBDTkFmdmE2X0J6UXZWUnJTcGpqRXpETWlFbEl6MkNMSmM5S1czUHgwZlZPaUtpSW4zRldVUS1rOG9nVmw2VDRRdDdfc0xfMHNNTHRKUDlHSlVkUHZORVM2d1F6bU00MW9Dd2FrbUdOMjVkd1lVSmpYMHE?oc=5",
    "publisher": "Sacco Review",
@@ -32584,6 +32674,38 @@
    "area": "japan"
   },
   {
+   "title": "「農業AI通信」、5つの生成AIを使い分けみかんの栽培や販売に活用する農家へのインタビュー記事を公開",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6RHlpa1VsWFFUVzN4V2VtQUtFV3RXaW5kX0J2SkNwN2lnbXp2bnk5WVR6c010OVVkVmRGRnFVWERiNmdrdXl3dm0yalJLY18wY1VpRXFMdw?oc=5",
+   "publisher": "ICT教育ニュース",
+   "via": "Google ニュース「農業 AI」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart",
+    "iot"
+   ],
+   "published": "2026-11-17T17:00+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "農情人、地域の農業課題と予算に合わせた「地域農業の生成AI研修」提供開始",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMDhYSnpKbXptc2N1b0dza0c3RGNZcE96V0Q3UzFxekRVQl90QXA5cWlzQm5kbjRXY0hCZDRlczNhbngxZEtkRmxuRUFVaFJxaXlNSA?oc=5",
+   "publisher": "ICT教育ニュース",
+   "via": "Google ニュース「農業 AI」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart",
+    "policy"
+   ],
+   "published": "2026-11-17T17:00+09:00",
+   "first_seen": "2026-12-17T13:08+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "Franschhoek Beer Co Crowned Beer of the Year at Premier Industry Awards",
    "link": "https://farmersreviewafrica.com/franschhoek-beer-co-crowned-beer-of-the-year-at-premier-industry-awards/",
    "publisher": "Farmers Review Africa",
@@ -32946,158 +33068,6 @@
    ],
    "published": "2026-11-17T13:16+09:00",
    "first_seen": "2026-11-18T12:07+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "RLF AgTech (ASX:RLF) Shares Rise As Margins Improve And Cash Remains In Focus",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUVNGOTdlSW5Md1lGTnVpR0RVaHNSMm92SlBDVW9LUDJwaWdnWWFYT0VoaWdMamVOWDVDSzZySHR2ektJYjB3T3hZZWZRNDNkR1BrQjc4Q3lYNGM5SEJGdzhfUG8tSmxiRkk5aXRBczFSYkVGUnlhUkR5Sk95Ylp6WHRVd0ZGWnkzY3FUeGFsSWxRZjRDcWJ3TGpCWmhZaUhYLUp4TG1wajBIdHlaaXBXWkRRTmE1Zw?oc=5",
-   "publisher": "Kalkine",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-17T13:02+09:00",
-   "first_seen": "2026-11-20T11:35+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Ruto Declares Kenya Is Africa’s Top Milk Producer",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04SVVMeHMtbjZTMTFHZkZhMjkycmhGLUdsajl0NnpFVkFMTExpWVN1S1ljckFIN1dSbGJYRVdRU2NOUVMzRTRVTFpwUjl6bmdGQzFVT3NhZENqRmhveFFQaWd3cnozelc5YVBzQ3psVFhNeEhJMkx0cGFRNlh1R28?oc=5",
-   "publisher": "Ghafla!",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T12:46+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "岩見沢でも広がる生成ＡＩ活用 建設や農業で導入 セミナー開催も",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VZDk0cENwbWZZRzE0cGxDWlBkVm0tUVotdWswamdQekhNR2VNVUFQYm5hYXV2amc2UUZrNXl4aFFpSFZUSklmUHVjLTJnUENXOWJSaWxXZDNPZw?oc=5",
-   "publisher": "北海道新聞デジタル",
-   "via": "Google ニュース「農業 AI」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "event"
-   ],
-   "published": "2026-11-17T12:38+09:00",
-   "first_seen": "2026-11-18T12:07+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "北海道・中標津の酪農家がつくるチーズ3品が「ジャパンチーズアワード2026」で銀賞・銅賞 初めての出品で受賞",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1RcUlsd0pSUEZoOHotdGd5Z1NWeFl6YkY5ZTlYa3VyZnJZOXo4cV8yWlM2Z3d0Y3k2a2lnQWg5UUgwUEpkdVNQWWRDeWg1U3RTZmQ3Wkl4bXY0MklyczNiSVRYR2N6QVIzRk1wVmp5c0VDdw?oc=5",
-   "publisher": "クレアウェブ",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T12:24+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "長崎でスマート農業普及へ 離島振興協、トプコンなどと支援チーム",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CcFFCWDM4cEdZY2lRSlJudmVfcHFhYlMwS0kxclJ5RzkwYmJ1bjZsd0VPcVI1WHdaci1OZ19jTkFzY0pYOXU0NWNHVE93MWN0XzhVVmJfUnVuLUFaT2xadWQ3Q0RNbmQ4Y1ZrZA?oc=5",
-   "publisher": "日本経済新聞",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-17T12:20+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "農作業発注プラットフォーム「アグリポン」を、スマート農業サービスECサイト「Agri Buddy Store」へ刷新",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mQVpPb2RBTGk1RVFMTnRfeXlkeHdaZkVBTUlCNTl5aXg1Szhrd19nZ1lxMmx2cDZ0em1ENDd3S1hHT050cVhVVFl0Q2VTcUl0Ni1uTUNkMjNrYW5nbzFUcU5TNzBUWG42THlJ?oc=5",
-   "publisher": "時事ドットコム",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-17T12:16+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Kenya bets on increased rice seed production to end imports",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTkFFbkpsbWNZNjAxWWRrVmkxWUlxdHVnR2o0M0FXUDVYUnVmajBmR2hLSG91M0lBYlllTXdEVW40S3VWb1VaUDNwU0RuLVE5YmJuSVJHQW5ydlgzNTUwRFRRaGVMekFCYm1scDdGNVN2a1hPNkdUUEpLUlpWYTRhVWo0MVR1V3RHSE82LTdpUmRzLVJlSzZITFdBNloxam9hbXd3czlqc1hXWlBYQ0JwSC1OU1E0STZVeVVZQ0tVYkZjUm1NbWRGZFJKVW9FcVZLWG9ncG5NTEFTbVZWZWc3TTRxV3l5MFlMejhyclBvTQ?oc=5",
-   "publisher": "The Star, Kenya",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-17T11:08+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Uganda: Buganda Parliament Committee Visits 100-Acre Coffee Farm in Bulemeezi",
-   "link": "https://allafrica.com/stories/202611170023.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Nile Post] The Buganda Parliament Committee on Land, Agriculture, Livestock, Cooperatives and Markets has visited a 100-acre coffee farm owned by farmer Latima Kagimu Mukasa in Bulemeezi County to assess agricultural practices and identify ways of improving farmers' livelihoods.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T11:01+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Uganda: Fawn's Yogurt Enters Uganda's Dairy Market",
-   "link": "https://allafrica.com/stories/202611170014.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Nile Post] A new locally manufactured yogurt brand, Fawn's Yogurt, has entered Uganda's competitive dairy market, with its manufacturer calling for increased government investment in dairy farming to improve milk production, support farmers and strengthen local food processing industries.",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-11-17T11:01+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "AfDB Signs USD 997,000 Grant for ACRE Africa to Expand Agricultural Insurance in Tanzania",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNN2Q2Z1NIY3RZMnFtdVdFNnc4ejJ0eGU3Y1hZUGxMaHluS2FyakhtVVpMUGxUUVlkSUN6dnJWNy1Db21RVXlWSVRvb2x5cnZrYzVwX1QzYXV1YU9BTl9rZS1INmJNSG1WQjRnODRQSnNDX2ZlbExWT1pna3NWTUpWc3pZSjRSS3pJaXV5cTZVWVpRaWc?oc=5",
-   "publisher": "TanzaniaInvest",
-   "via": "Google News Tanzania",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-17T11:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
    "lang": "en",
    "area": "africa"
   }
