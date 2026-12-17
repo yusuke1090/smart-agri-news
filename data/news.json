@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:37+09:00",
+ "updated": "2026-12-17T10:54+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -39,7 +39,7 @@
   {
    "name": "ITmedia",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "日刊工業新聞",
@@ -64,7 +64,7 @@
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 50
+   "count": 47
   },
   {
    "name": "Google ニュース「農業 IoT」",
@@ -109,17 +109,17 @@
   {
    "name": "Farm Progress",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "name": "Agriland",
    "ok": true,
-   "count": 39
+   "count": 36
   },
   {
    "name": "FeedNavigator",
    "ok": true,
-   "count": 6
+   "count": 4
   },
   {
    "name": "Google News \"smart farming\"",
@@ -128,8 +128,8 @@
   },
   {
    "name": "Google News \"dairy tech\"",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 73
   },
   {
    "name": "Google News \"ag events\"",
@@ -148,8 +148,8 @@
   },
   {
    "name": "Kilimo News（ケニア）",
-   "ok": false,
-   "count": 0
+   "ok": true,
+   "count": 30
   },
   {
    "name": "Smart Farmer Kenya",
@@ -189,15 +189,710 @@
   {
    "name": "Google News Africa ag events",
    "ok": true,
-   "count": 70
+   "count": 74
   },
   {
    "name": "Google News Africa agritech",
    "ok": true,
-   "count": 36
+   "count": 43
   }
  ],
  "items": [
+  {
+   "title": "Anthrax From Hippo Meat Kills 5 and Puts Dozens in Hospital in Kenya’s Kilifi County",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbG80bmlkek9EQUlWMDhyMndEZDByRjYxdnRLNVVKeFZXN3ZiY2lQVmo5OERzMzR2OW5idjFEYUJfaHBGcEpzR3M1UWhWM1Z2OU1sZkZrdFNnN25sSVR1ak1RN2pJTjNDSmtYMjMzS3ctOEhUalRxSGhSMVB3bzZUc1p1MkFOcDhCV0xPWWFoSGZqUWl3N0poU0JkMUtWZW5kQlgxMlg3LUtJYXgxUUU0NXpLdWhEWlJjTERjb1MtdGVKaFEyWUdZ?oc=5",
+   "publisher": "Nature World News",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T10:15+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "帯広で半導体セミナー、AI活用探る スマート農業への活用も",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqSXBqWmQ4OTVKbDd1LVpLRTRCTVJUVExSMXhNdXVEV2JkM2ZoUllBY3llaHNJMUE5azFJbVM2cDBUWHJNR1UzRGh2SQ?oc=5",
+   "publisher": "47NEWS",
+   "via": "Google ニュース「スマート農業」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart",
+    "event"
+   ],
+   "published": "2026-12-17T10:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "Five die, 23 hospitalised in Kenya after eating anthrax-infected hippo meat",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVFBdGlzVW1ZOUJNeWJhSnpaRGNoeTNjcHBwdDlVRnZJSTJvMGM1Rk5HQ055ZnB4OVl3ekJsZTFoT3duajRtZnlGTW5oZXpvYTNfcDlIS1hGZElRNGVfOTV5c3pjU0dSSTRUSnh3UHVUVV9xeXpTQk9kdFhoTS1qdFVVYlRYR0ZhaDV1TWgtXzdnWXhUbURaampWWkV6RUlnVjh5YjhRbmlmM25kSEE?oc=5",
+   "publisher": "The Straits Times",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T08:56+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Five dead after Kilifi residents eat anthrax-infected hippo",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IelJjQnhzcFd2Q2J3TUJVTEFjX3pHaU45UEZWLWJ4cnhIaGdoNmlPNGg4cjZQNGdTUmtsSHY2eHZ5N0F1SXJWOVVtaVpuclE4QTNhWGpBal82R2lTX2t6d21Vb0UyMWZsUTJYT013?oc=5",
+   "publisher": "5050 Markets Kenya",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T06:18+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "進む牛乳離れ…牛乳配達の中心は「ヨーグルト」に 「エサ代月500万円」“牛乳離れ”で生産者は悲鳴 おなかにやさしい「A2」牛乳は出荷2.4倍",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PNzRPaTh6V2JoQUpXb19CdHpEbGJyMzlkNTcwRG1yM1RGNkk3VVZwcllCVzhmM2tiYWtwcWs0ZWczb3NLZkRJRzVXaDR0SUMtdkFENnU5OEI2MDNoWXg3eVFXeEI0ZGhMRzlwY0hR?oc=5",
+   "publisher": "au Webポータル",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T06:05+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "In Türkiye, Cargill and Doktar put farmer livelihoods ahead of technology",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNczhIUEVqajZzSTlZTW85ZTZEZk5sSG14ck1DcmdidW9weklYdUtHcm9mRmY0dkdUTkN4VjgxX3dQbGdNalB3YmRVbmZQaUNINkpIVnVWNHdBSmxGT0VnS3VLX0VDZHRsWUYtcEprNGJkc2RQZXdOQ2lfQzcyVG12NmZ1cEJidzE0U05ta0kzWUEtdjRjd3NSM0d0djM3UQ?oc=5",
+   "publisher": "AgFunderNews",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-17T06:01+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Harvest to Market: Govt bets on value addition to put more money in farmers’ pockets",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT2RhQ214Q01hQzdCaWRET2hhd3FJQ3FDN1AxN2JYV3J1ZzBGUFd0RmRMRWxlazdiVXh1TWpmVkNfTHNEVC1ZSlVEZUx5UHdvZzRnc3RPb1NFQnB3ZUhsN2hVYklrZ1lLcU9vN0hudnp1LUFMakN1b3RKNUxRTExJZGJEbEJ2eEg1MnI5c1VTVTN6ZjRrbHZkWnZ0MXFqU2RvMzNMRkl2Wks?oc=5",
+   "publisher": "KBC Digital",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T05:53+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Anthrax-Infected Hippo Meat Kills 5 In Kenya, 23 Hospitalized",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRzFIN0hUWmtDeDBwZjhuZmhOUGRocklISDZ4S05KSDFNNDJNXzM3T3A3TnVFWDVlMHRYTTMzVXVDdVo0YWdjZ3pSZ19reTVjU2oza01XaXh1TE1kNnpsOVVqTlV1aEpVT3B3NWFwckhQbHNVNTZZNW4yakh2VFR4OEcyOHJHbTJxaGJPM1pWbWhYVzBk?oc=5",
+   "publisher": "tovima.com",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T05:39+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "5 dead, 23 infected after eating anthrax-contaminated hippo meat in Kenya",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uckhRZG9CRXNVMUFkWnYwV2NKOEY0TFIyRU5SbWc3Rm12a1pHTnoxcHF3Q2t3X2xfSWdLZ0lxMGdFSFNMem84MGZUUGlzQno1b2FPOVp0MnlwcEtwa01ka29WTl8wT2JnckFVX3Y0LVJZVldtZ1RPanlwWWdlTlU?oc=5",
+   "publisher": "Global News",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T05:02+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "井関農機、歩行型野菜移植機 9－12cmの大苗対応",
+   "link": "https://www.nikkan.co.jp/articles/view/799829",
+   "publisher": "日刊工業新聞",
+   "via": "日刊工業新聞",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "iot"
+   ],
+   "published": "2026-12-17T05:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "ja",
+   "area": "japan",
+   "desc_checked": true
+  },
+  {
+   "title": "日本農薬、最適な営農情報配信 AI病害虫雑草診断に新機能",
+   "link": "https://www.nikkan.co.jp/articles/view/799844",
+   "publisher": "日刊工業新聞",
+   "via": "日刊工業新聞",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-17T05:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "ja",
+   "area": "japan",
+   "desc_checked": true
+  },
+  {
+   "title": "Photo contest captures benefits of trees for livestock and waterways",
+   "link": "https://www.agriland.ie/farming-news/photo-contest-captures-benefits-of-trees-for-livestock-and-waterways/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "A photo depicting how trees can provide shelter for livestock has been selected as the overall winner of the adult category in the Teagasc/Department of Agriculture, Food and the Marine (DAFM) forest photo competition for 2026. David Walsh Kemmis from Co. Laois was the winner of the ‘Letting trees w…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T03:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "5 Dead After Eating Hippo Carcass Infected With Anthrax in Kenya",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96QllBRlJqVTM5VDVHMVlDaTk4SEtwVWw1Y0ZBZXVhTnB2MGJOQnFfUm9IaHBWTC1rOW5FbzJlU3pMYzRUem5JMjRpS2ExbTF1V3ZKelFLZjNweDNCUUNUdzFYS3VpWFM3WG40ekdB?oc=5",
+   "publisher": "TMZ",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T02:31+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Finding the Missing Link in Kenya’s Dairy Goat Industry",
+   "link": "https://kilimonews.co.ke/agribusiness/finding-the-missing-link-in-kenyas-dairy-goat-industry/",
+   "publisher": "Kilimo News（ケニア）",
+   "via": "Kilimo News（ケニア）",
+   "region": "africa",
+   "snippet": "By Kimuri Mwangi Kenya’s dairy goat industry is gaining popularity, with farmers increasingly attracted by the promise of high returns from goat milk production. However, behind the growing enthusiasm lies a persistent market challenge: despite the milk’s reputation as a premium and highly priced pr…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T02:22+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "5 die in Kenya after eating anthrax-infected hippo meat",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSktRaXAySFRRcUFKOU1zZWxDb3Fxc1RKRkFKY0Q0alVQZmctcm11VFNlSjZNYkRSUnNrZmZqLU10Q3RtOExlTmc4WWgxZnBaMTQtZ29GanhhMFBMNC1DUFJhdklkd2RZaGNFeEJrTUlKZVBBajk2YjU3eVVSVHZRaHZXbGZhVmtQdXkxYUtxR29ZV2FSU2hiS01PMkpiZ3BoV21wLWJaSWpGMDDSAasBQVVfeXFMTmc0dkNySU0xQmRLOGEtLWZxdHhoNUJwZ19QUkhnbzZpS0IwakxhbHF5UFV5NEZwZmpqcXBpengyZE9NNzJITENSUFNYZWdiX0pDb3FqczlEaUlRT056M0U5SXdJX0Y2Y2RvYklFcWNnbE9pUWxDSlFDN2R3dURPMTlqRC1Hc29rYlFteF94bnBrWWZxR2w5Nk1uNC1SLXNHRW1yTlVsMmdadDRZ?oc=5",
+   "publisher": "SCMP",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T02:16+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "How Climate-Smart Farming Helped One Couple Build a More Secure Future",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQnlKejk2TV8xZ2l2aDlXMG9oQ2RZZFQ4OTRVdEd4RXV2aHJIRlFMMzZlWEtFZWVzaGw1Z1VIbVNIbnpMTllDWUo0aVcybEpmcEJQWkQ1c19NUnhVMEVCLVBpeDhWQXp4ckVNS1dqR2xBX05ldkp0RmJicmh3eURlNHRn?oc=5",
+   "publisher": "Action Against Hunger",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-17T02:06+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "5 People Have Died After Eating Anthrax-Infected Hippo Meat In Kenya And Over 1,000 People Believed To Be Affected",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPclJUdXBWSHFWYVRuZWI4ckswV2k2bm1ubmIzbVZFUU93TmVQWXZjWUtoeGxuSVdWNVlYUkxUVHl6WWxPQmw5UUhJRlJXU2NoVy1RNGhNd1B1VWpOa0tzYzFkLUxVRlhfSUhSZlp1R0IzUGd1bFRha1NMNlJCLUtyVmVGcF8xb0R4cHJXUTdB?oc=5",
+   "publisher": "BroBible",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T01:40+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "In Kenya, five people died after eating a dead hippo",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40UzR5UTZ6TTM1MmpDS1JUT2puUFFFOTJ0SXhjZ1pXZWRJZ1NfdFBObXhzNGNTaTRmQ00wLUVNOUxuZGlEeFHSAUtBVV95cUxNaUNvejJZTWVXY0FMS2JlTHp2WUhBOHFrSVRibF9iY0pyRlpWUG4wLVNwODY1Wml5djZualNuYS1WbWx4bjdRcy0xSkk?oc=5",
+   "publisher": "Наша Ніва",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T01:39+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "At least four dead after eating anthrax-infected hippopotamus meat in Kenya",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50ZmpxSnVJQk9ZaGRPT3ZtNmRmUEhYc3J6RnB4cWJCMnp5czJXR0JMU0ZrUkVjcHRCVWJBb0FkYklWdkNQOGw0M0FYaGpGZnA0Znd3ckJoWkFhZGRhalFzRVJLNlkwY05JYThPSXpTdnR2YXMzRnRKc0NCREjSAYIBQVVfeXFMT1YzTG5lZjU1TUZCVTdIdmVFdS1EMl9zLW9OOGpoZG14WE96S3dJNjNmU0hlbWRmNnhFaUFWZ0F0RzN2VWdnSjRyNlFMTWlpdlVSc3h3OWdhWXR5YnJRTzUwd014SDUxWjMzZGsxMEowLWxGYXNaSHNvTnE5YmNDQTUxdw?oc=5",
+   "publisher": "Tribune Online",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T01:36+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "From waste dairy protein to designer fibers: Grouse Fibre targets photonics",
+   "link": "https://agfundernews.com/from-waste-dairy-protein-to-designer-fibers-grouse-fibre-targets-photonics",
+   "publisher": "AgFunderNews",
+   "via": "AgFunderNews",
+   "region": "world",
+   "snippet": "Grouse Fibre is converting casein into high-performance fibers that could work in everything from data centers to industrial lasers.",
+   "cats": [
+    "dairy",
+    "smart"
+   ],
+   "published": "2026-12-17T01:29+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Kenya: Anthrax-Infected Hippo Meat Kills 5, Infects Dozens",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUnF0bWtITE8wQnotNmw3cmtqc2hMZHpQNGF3bGp4ZlZMUUF5VVIzYWp5MnpUYjVxdEdfbHk1NTVEMmN2VVBZNzBVMFRyR0Q4eUJoQ21pTHB5ZU5nckFqLTE0UXE3cHBUdG1JMEdMNnlqMXZLRTZNWkNkbURidHN6N3owQVExX2ROamRINFBLTzgwMjQ?oc=5",
+   "publisher": "Tempo.co English",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-17T00:22+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "New TB protocols contained in revised Farmers’ Charter",
+   "link": "https://www.agriland.ie/farming-news/new-tb-protocols-contained-in-revised-farmers-charter/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "Farmers will only pay for one full herd test for bovine tuberculosis (TB) in any calendar year, once the tests are a minimum of 10 months apart and all testing requirements are met, according to updates to the Farmers’ Charter. Following the finalisation of a mid-term review by the Department of Agr…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-17T00:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Tirlán increases ‘floor milk price’ for January and February",
+   "link": "https://www.agriland.ie/farming-news/tirlan-increases-floor-milk-price-for-january-and-february/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "Tirlán has today (Wednesday, December 16) announced a 0.75c/L increase in its January and February “floor milk price”. The move will bring the price to 40.83c/L, including VAT and the 0.5 cpl Sustainability Action Payment. The Tirlán board previously announced a floor milk price of 40.08 c/L for the…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-16T23:30+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Kenya and India complete formalities for Indian milk buffalo imports",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTzB2VGFJVk9TaXQ4MllFcDBUQUpxLTRrc21uSWxFZjk1b1liZ2pwb0NfUGl5U2dadmRUZThVdW9WQklYNG4yZVlTU003d1J6dDUtU3B4RU42SUg2WXlYdnZ6SFhUZDQwRU9TSFFuVXdhdzk4Rk9sZllBSFpTaWNxWk1ocWVpTGlEMU11cWt6ZGxDU0VKWW9kWWpGU041M3dhcUpnZ2Z5NzRFWWw1c2NuMA?oc=5",
+   "publisher": "The Star, Kenya",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-16T23:27+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Anthrax-Infected Hippo Meat Kills Five in Kenya: 39 outlets compared",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORDFsZHZDbHByVERKOUFoWmhlVFpsQjRkWS1Uc3c2TVV6QzRNZC1MWWlDV0pRdUhuckRIVVNWN2ktckJuTWdzTmU1OG9vOWs3YmFaYzdGQzhDMkNmU0VZQWlxSXptVmZmdzVGRDA0Zlo3WFhlTWFqTkxIc2hGdVpVcUoxU21BOVNYWDlSWXRWSDAxbHFmSUw3SXJTREJIbXUxUG92LU5MN0pJaFZ4SEQwd3owYjNoYTBtenkxZ0ttSXJnQk0wYkpFNGh5UUk2WF9OTy14VTlEaHk?oc=5",
+   "publisher": "NewsCord",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T23:23+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Five dead, including 12-year-old girl, after eating hippo meat infected with anthrax in Kenya",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkQ1a2x4YTd1ZklFb25EQy1pZWEwVFRGcktOUS03RTNPOVVROHNqREZVVTN1bjRjV3FjSkFKa0V6MnFtSFBrQ3lweFZqeENncTZTTGJOQ2hTbzU5TkxiVjJfa2l3Rm5WU25VY0dWalJfWkJHNEJKX1gyc3BwbXp5SFFRclZKWXJJSUFnUm0xWkpSWXZLT1hsVzNDWQ?oc=5",
+   "publisher": "The Independent",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T23:10+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "How fish farmers can turn waste into a valuable resource",
+   "link": "https://smartfarmerkenya.com/new-study-finds-strong-support-for-sustainable-fish-farming-among-farmers-and-consumers-in-kenya/",
+   "publisher": "Smart Farmer Kenya",
+   "via": "Smart Farmer Kenya",
+   "region": "africa",
+   "snippet": "A fish farming system that turns waste from one aquatic species into a resource for another is winning support among Kenyan farmers, while consumers say they would pay more for fish produced this way.",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T23:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "5 dead, 23 hospitalized after eating anthrax-infected hippo meat in Kenya",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSldFalFqSDZNcFNUSnVMb2N3MUVpX3lGZ1hsOUlnbGNYcU9xa19MMXdRV2JpUTRtV3o2Rm5lSldKSEFnb2ZVSVBLa1J2T1RFaVpiSEhnWm5jbTlTckdSVG9oVnVGeE04aTRRdkJGVkgzd2tpTjNsc2FTaVNMQlo2WmFlcVpBU3Ewck1OTElPdXQzdG1Xa0VLU3pPZ2hMRlZTdnhRRndGSG5MVFlzV2lHdC1n?oc=5",
+   "publisher": "Anadolu Ajansı",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T22:41+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Three out of four Irish adults feel ‘proud’ of the dairy sector",
+   "link": "https://www.agriland.ie/farming-news/three-out-of-four-irish-adults-feel-proud-of-the-dairy-sector/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "More than three in four Irish adults (77%) say they feel proud of the Irish dairy sector. This is up from 74% in May of this year, according to new research commissioned by the National Dairy Council (NDC). Confidence in the quality of Irish dairy has also increased, with 77% of adults believing its…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-16T22:15+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "State confirms five deaths in suspected Kilifi anthrax outbreak",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY3JNZHJBRk9rY3NHOVpBaXFfZWZUdVN0ZzEyTXBWY2ZoMDh3UHJ1UkR4MldQNFBocF9fZ2JyQnR5OWdjMEZXQXg5X2Fhbl9BNVhsVU9nNW9mUTQxek9lc0tfanVKNy0yUDlpWUNYR21jS0k3cTkyMzk4eU5SaHpOY0NMT0dkek91eDZLOXpKbFlJdDN3WkgyX3pNalJoOWRnQjdCdWdkMnRJMlJHWURXUGhfYkVhbUk?oc=5",
+   "publisher": "Daily Nation",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T21:52+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Kinisla confirms milk price for November supplies",
+   "link": "https://www.agriland.ie/farming-news/kinisla-confirms-milk-price-for-november-supplies/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "Kinisla has today (Wednesday, December 16) confirmed the price it will pay its suppliers for milk collected in November. The dairy processor said the milk price for November supplies is 41.35c/L, inclusive of VAT inclusive and including quality and sustainability bonuses. This marks a 1c/L increase…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-16T21:46+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "How did hippo meat kill 5 people in Kenya? Officials link deaths to anthrax, with 1,000 at risk",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYzRsckFkZVRObFQ1Zm82cFREWTU2SDFiOWVSb0pROThVbVNCb1FMNWhNX2FPcktVSUs2clZNeWtBY0pZY1ptNk40WTBnWmEtUGVPcTFBQUluc01aNTlJQ1ktbW9iMUEyWTEyVWlEZ1RrVERiS0MyTUg5UFMzVG03RG93Q3RwUUhlblJEbnEtckhzR0J1UktnQWNJdG9fMV9ieHAySkZkdTZMZDZZeUticA?oc=5",
+   "publisher": "Nacionale",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T21:36+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "5 dead after eating hippo meat contaminated with anthrax in Kenya",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuLThXRmFZNUtETmxnRHMta1pDTWJfYnFaMTZ2ZmJEc1d2QVU0WktpMmRmSEZHZXEtY2l6Sjh1ME1adWVBTEdMMzBPRVI3WUhrUWZoLU00bGptLXo2QnVxaFpvRXZlSHRteFdfMlM4dVZzYnI4UUE?oc=5",
+   "publisher": "CBS News",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T20:49+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "農業・環境分野の職員を対象とした、AIアプリケーションに関する研修。",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1AzNmJBcDR2cWJCaXFKcFAyMTdIY1JIWjlaV08xUTZLRTRTVUlPZ0xkNXV2b3NYTmM0Vk9udzE3NjAtUUJsSm91Q3J3empXYzllaEVGTC1xbGc5RTU4R1NpUXMtNU5wb2FLRkNGVk1qX3dzQlBSWmtuS0pqdDdXWEJ5azdkWndDSE5XdWRxS3BTbUk?oc=5",
+   "publisher": "Vietnam.vn",
+   "via": "Google ニュース「農業 AI」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-16T20:34+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "CSO: Cattle, pig and milk prices fell while input costs rose by 10%",
+   "link": "https://www.agriland.ie/farming-news/cso-cattle-pig-and-milk-prices-fell-while-input-costs-rose-by-10/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "The Agricultural Input Price Index for October 2026 was 10.1% higher than in October 2025, according to the latest data from the Central Statistics Office (CSO). The CSO today (Wednesday, December 16) published Agricultural Price Indices October 2026. The Agricultural Output Price Index for October…",
+   "cats": [
+    "dairy",
+    "smart"
+   ],
+   "published": "2026-12-16T20:33+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Four die in Kenya after eating anthrax-infected hippopotamus",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0FNV29rYWN3TmRJZGFOODJtOHhrLUZEWUM4SndvZ1N3MmJVN004UkFqekVXVXR0LVRvSHdxR3hESjctZTVlRGsyX3ZHYV9uTi1maUtKd3dZZ18tR01OeW5mUUNEZGdia1JCUXNxb3JPSmN5QklvVjlzNGExUGY5MTJjRlRCU1NIOE9keHV1bTNISURNb3R5YS11QU9YLVk?oc=5",
+   "publisher": "The Copenhagen Post",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T20:25+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdGtjRlpmNXdzTUhNTGl4dmMwQzcyTUY0T1h1QlhyOVIwc1hnTUJzaklCandtajlvTWI5Z3A5U0RtNnZqX0pXTno5WXRiX21TVy11X1VUMHpQeF9xQWhSR3pGbkZfNGRzd1Z4VTBnMVhjSDgzX0lqX0NXaFdNZGtaSUFpS1FoUElGN250S3hjYTJLdHfSAZMBQVVfeXFMTy1rUFNNdVl6SGNwcEhISHA1WXl3Z2tYS2tZa09JM1pwVS1zYy1yV0pLd0V4TXZGalJwbG5FTG9KemM4aTZBUnVtdm1GWS1WUlJMSEpIaDAyelRGVUh5M2JkNk9QZ0hnTUZGZk5KRHRUV0R0ekp5TWlEcHFiZGdMenQ2YjBWb2E3VEp3TUtZaEh3Q2NN?oc=5",
+   "publisher": "DW.com",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T20:21+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Africa news today: Somalia election law vote, Kenya anthrax curbs",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5kNzZGM1ZRYV9UeE9TZjVhcGFsYklxRHRoUkdoVXc2aGF5TjZ4LWNpUmx4NmpLWGUzUGFUa2tqemR4Ujd1emUxYzlJMUxMdEM0U0tzdW0zY1Rrek5Bdm84U2hQSWpUSnNYV0ozZUZKazdhNmpqWGc?oc=5",
+   "publisher": "DNE Africa",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T19:52+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "From Scarecrows to Smart Sensors: The Urgent Need for IoT in Rice Farming",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSGxzTGNycWMtRnR5MHFrd2VVTHVNRGRTNE9ELXlSeDdKN1lwOXU1dld4QUxhSWNLYlFEd3FHQzZiWUNQd0F1bDN3a0tTay1LYUk3ZVVwM00zOW1JMDFES3pRaHRNaDlmamloOVdNdjZ5eHlYQ09qdGJfQl92WTJfQzlDNXFUQ3hLUEdLTVB5QmFVT0hxRHVXUU1QMGNqR3EzQkNTVzROT1Fkdw?oc=5",
+   "publisher": "JurnalPost",
+   "via": "Google News \"farm IoT\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "iot"
+   ],
+   "published": "2026-12-16T19:39+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "At least 4 dead in Kenya after eating anthrax-infected hippo",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYURMdThmZ3FxZXRiT0xLYTFmcTNhMVpCem1SNDBuYVVPNllVRUlQSmNsM1FhWDUxZXdyZWpfbkpXMFZJVUhnUDV4bU5yM3paZVhyNUgySzA3V0stMWk2ZlMtWHRnNW9POGhJdF9KOFBXY2xpdmZYMW54cFB5VXJQLTVyU0dNNFVzOXYtV21tQTJxcm5qMW1EdHlvVG0?oc=5",
+   "publisher": "NBC News",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T19:37+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Anthrax outbreak: How five pipo kpai and ova 20 land for hospital afta dem chop hippopotamus meat for Kenya",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwb3RIYUZQeUdEd3AzQTFwaFRsRUMtakxiZFE3T3pLV1pZSDAtSDZCZVZ4UzZ5Z1Y1Zk9uU2lJZHEyUHFKeTA0NFRfSWJWWG84Y3BhSGF0X3o0UExWWXfSAWNBVV95cUxQX3Z4YUVhU1BUWWRHN1ZxcVlFTTczMU1XVDFfTDV5R19BWUNJa0FaWWdkc0U4U1AtMVlzN2lSN015TFFmQkg5R00teWk2NDNTM2JIcVM1YXkzb21LY3h3NUtsa00?oc=5",
+   "publisher": "BBC",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T19:24+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "What We Know About the Kenya Anthrax Outbreak Linked to Hippo Meat",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMWJWV3JCSHlWWEQwdmx0UFhRZE5yNHhpY2pqQVQyanZTdlEzNV9ZcTJVb0tfbXR3UFpybUw5S1ZRVTBROWh5eElVb2JXRm1ScE9jVDI5dm0wdUNXVDVBOS0wMnhRTGZBbnliLVY5ZXhCWk1qOWhyUThkUjZxZWc4ODJ3eDV6OUVOMTBNdzYzS1kzNmk1SlZfcml2ZDRvTHVOTTJwMmNDTQ?oc=5",
+   "publisher": "Around Prague",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T19:22+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Liberia: World Bank Urges Liberia to Boost Food Production, Cut Imports",
+   "link": "https://allafrica.com/stories/202612160291.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[New Dawn] MONROVIA -- World Bank Country Manager for Liberia, Georgia Wallen, has called for increased investment in the country's agricultural sector to boost domestic food production, reduce dependence on imports, create jobs and strengthen food security.",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T19:09+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "年間来場者数約6万人、年商3億5000万円。幾多の経営危機を乗り越え、山形県最大級の観光農園へ",
+   "link": "https://agri.mynavi.jp/2026_12_16_633262/",
+   "publisher": "マイナビ農業",
+   "via": "マイナビ農業",
+   "region": "jp",
+   "snippet": "2011年の東日本大震災、そして2020年のコロナウイルス。日本に激震が走った二つの出来事で多くのサービス業が打撃を受けました。山形県で最大級の観光農園を営むやまがたさくらんぼファームも例外ではなく、経営危機に直面したと言います。そこからいかにして立て直し、年間来場者数6万人、年商3億5000万円を誇る観光農園へと成長したのでしょうか。2026年4月に新代表となった矢萩洋美（やはぎ・ひろみ）さんに話を聞きました。",
+   "cats": [
+    "event"
+   ],
+   "published": "2026-12-16T19:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "When dreams come true, they smell of coffee",
+   "link": "https://smartfarmerkenya.com/when-dreams-come-true-they-smell-of-coffee/",
+   "publisher": "Smart Farmer Kenya",
+   "via": "Smart Farmer Kenya",
+   "region": "africa",
+   "snippet": "Ten years after Mbula Musau set up Utake Coffee, the people who watched her start out gathered in Nairobi to walk through a dream they remembered when it was still an idea.",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T19:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Anthrax outbreak in Kenya following consumption of hippo meat",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMHhFZmloelhDVGFGZlFDQlV6S2hhNmpaTi1sNm56Z3RQT1ZjX0lSa0sxZXdDWl9kV2VITGN1S3Azd1BPNXpqN1lRZ1dSWUtaazlDREsxQTdGOHQ1OGtXamd3WHFYczJVVzFCdXJTWTlmOFZLT3A2TG56U3JxVTZScTFwQ3pMRmpJOW5kNFhJT2g1Yk9MeEp2NlZNb00?oc=5",
+   "publisher": "Baltic News Network",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T18:56+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
   {
    "title": "Powering the future farm: Safe planning for farm electrification in 2027",
    "link": "https://www.agriland.ie/farming-news/powering-the-future-farm-safe-planning-for-farm-electrification-in-2027/",
@@ -213,6 +908,21 @@
    "first_seen": "2026-12-16T18:37+09:00",
    "lang": "en",
    "area": "overseas"
+  },
+  {
+   "title": "At least five die in Kenya after eating anthrax-infected hippo meat",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbXdjbWFFV1hvMU80T053WHVwNmV4b2JGRG5fTDVvS1R2WERRdlV6cm9MOEZMZHBlZVJPNGhXRTVFaTk0WVNscGpCWFROelQtUlZRZkZmTThuOGVGT1VtUFRiVDdSaEdHdmhSdmEtUkxCVE5TTWxKSUtGRG1kU2RneVRjUzdJemVIdjM3UnNzd01kM21ZZWRnd0I4Y2pGM2VObUEtd1gtQWhfb0Y1Wm9YVkhFUTI5QQ?oc=5",
+   "publisher": "Euronews.com",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T18:26+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "Ghana: Fungal Disease Outbreak Threatens Cashew Farmers in Bono Regions",
@@ -256,6 +966,22 @@
    ],
    "published": "2026-12-16T18:16+09:00",
    "first_seen": "2026-12-16T18:37+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Africa Dairy Innovations Summit (AFDIS) 2026: Shaping the future of dairy in Africa",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRVlnZVBSUDlYcWw1SzI5QmZtdTQzWUc4NzF4bmZJYUM3cHphUlc0V1l1V3kxWkExY2hUNlpSUmh6SnE1SnF2TEFURGJjYXRoU2x6bjVsSFA0VU5OMDVsSWJFc29xeG1LTmJzaFlOVmlJY2NmNF9hcUxSRDNqN01GSXpINC1mellTcE85TUItOURzcWRsR3VKYUJiUkNXUzhrYnFLWG1sVkVUZXcyUmlOOS01dw?oc=5",
+   "publisher": "Food Business Middle East & Africa",
+   "via": "Google News Africa ag events",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy",
+    "event"
+   ],
+   "published": "2026-12-16T18:09+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
    "lang": "en",
    "area": "africa"
   },
@@ -376,6 +1102,21 @@
    ],
    "published": "2026-12-16T17:44+09:00",
    "first_seen": "2026-12-16T18:37+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "需給調整への関与検討を「評価」・臼井酪政連委員長",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ZVm1nUk9pdjhCQ1NYdER4cVNZSWVqU3U2NFFHR2U5dW41dnZSZE11T1JGYlUyYXZVTE9IQlRtWDQxRkRQSERkeloxbzQ?oc=5",
+   "publisher": "酪農乳業速報",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-16T17:44+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
    "lang": "ja",
    "area": "japan"
   },
@@ -649,6 +1390,66 @@
    ],
    "published": "2026-12-16T16:00+09:00",
    "first_seen": "2026-12-16T18:37+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "11月の用途別生乳販売実績・中央酪農会議",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE45b01KNnBEdnFTU2o5anM5UEVDMkx5MHNISFdrX2pOSHhWNlJuaGRjTHZLQ05PbnE3SzMtVHY1QnNqQjRJQm1RbjlUdjc?oc=5",
+   "publisher": "酪農乳業速報",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-16T16:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "Governors’ Agriculture Caucus Elects New Leadership to Drive Food Security Agenda",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVNnemhHYjd5X1VmUWtITkJTeU9OZ0Q0YTRRdzlsX2N1d3l5NHc0RHZpaVlXeDM1MVBwRk83RU9YLUlkMUlqVEZlRnRYXzNRQkhQUHBmSFB2bnQyTmp2b3h3QTRKWUZqR1pKSmZJeDAzOXFURUpwakN2Wm9xZTlCQS1EajY1SGoyRi01SkJPT0FTZnFockptdzdFNTBmWTB1NG5MUmtlWjNUUQ?oc=5",
+   "publisher": "Capital FM Africa",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T15:42+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Kenya anthrax outbreak: Five dead, over 150 show symptoms after eating infected hippo meat",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcnVnS2FvTzhidlBUc3F5dWFhSjNrVWZHZ244UjlVejVvczRRaVBFLWNhNlJ4R1ltaldCdWJMMHdMaDIxdmZTNk0yQVowX2F2MjlBVEk1aDFuZGZ2WFhIQzVCQ0NoeXpZZEpXUExYSXJhX1ZURXZTVzI3Y3JCaHNiVHB4M1lYUTdJeWVIX2k1RTRKS0gzRFp0QnlVZEFDeXlUd0VKc1czR2V2M3MtVjhmUEV1WUpoaC13ZHZpOXZ0cVNrZEhRSFNja3dGV2g5azDSAdQBQVVfeXFMUC1zRXNweUp1TjNyYmg4MW41ck9xaVVuSEtRcGpWSDJHdXVONFdSRWZlQzBmWmdOVDRmZmdJbVp6cjRka19FcTNWQ0xsaUl6eEt4eXZZdTVEemlNQ3BBNGxkWVN1NE9nYVdRQndPVm0yQjVxUnpHWjZpOFU5Wk1TZC15VmtyR3N6LVV4ZU40X0UwcDdYaTM1eEVUaUxjV1RhVDNCMWJxR2ZfR051dlAzY2V1cjB4cVBmVmZjVEFWc3piemJZQ3oySEJKR1VaYVBUM3d1YjI?oc=5",
+   "publisher": "Firstpost",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-16T15:35+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "【畜産コース】視察研修に行ってきました！",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pc2xWY0s5eVV6NHBaNGtqc3d1XzZQV0drN0VzWUJ1UGQ3dGZCV0VuaFZ0UUZTX01RQ0ozbTdWSXpUX1ExN1JuaGRaN05MYmlwUHVDdWpxNE5JbEE?oc=5",
+   "publisher": "とりネット／鳥取県公式サイト",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-16T15:34+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
    "lang": "ja",
    "area": "japan"
   },
@@ -1046,6 +1847,21 @@
    "area": "japan"
   },
   {
+   "title": "MycoTechnology’s sweet protein clears US regulatory hurdle, CEO calls for ‘rational’ approach to UPFs",
+   "link": "https://agfundernews.com/mycotechnologys-sweet-protein-clears-us-regulatory-hurdle-ceo-calls-for-rational-approach-to-upfs",
+   "publisher": "AgFunderNews",
+   "via": "AgFunderNews",
+   "region": "world",
+   "snippet": "If the final UPF definition is not more consistent, warns CEO Jordi Ferre, “All we will end up doing is confusing the consumer.”",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-16T07:08+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
    "title": "Malawi: CFTC Cracks Down On Agro-Dealers Over Expired Seeds and Chemicals",
    "link": "https://allafrica.com/stories/202612150691.html",
    "publisher": "AllAfrica Agriculture",
@@ -1201,6 +2017,22 @@
    "first_seen": "2026-12-16T18:37+09:00",
    "lang": "en",
    "area": "overseas"
+  },
+  {
+   "title": "Mzuzu Dairy recognised as Company of the Year – Emerging Dairy Company at the Africa Dairy Industry Awards 2026",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMzA0V2dIOXJ3NXFLUzhidnNJcEpjd3g1MUtPMUx4RFYtSVZFTVl0Y21lQVZSR3FWb283VFhxNWhCeFhNaUJTX0ItRmVmVWVWU0RMU2tEay1ETS1zVDdEM3d1Q2h3aHUtZmZodW5SOHZCd29JODA4dFB5ZDhsZ2FLaUV1REJqRkZybS1fX0haS1ExejNjOGU2bmI4Unh0NktteU10cXNmZE1XdlQxek92TlIyeWd2MWxmWXJHZjAyMUlWcWRmRW9HaWVTc1FjWjFHdXpzRTdlX3NDdw?oc=5",
+   "publisher": "Food Business Middle East & Africa",
+   "via": "Google News Africa ag events",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy",
+    "event"
+   ],
+   "published": "2026-12-16T03:07+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "Share of viable cattle and sheep farms hits record levels",
@@ -1670,6 +2502,21 @@
    "first_seen": "2026-12-16T00:41+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Hong Kong Gold Exchange adds Ant Bank Macau chairman ahead of platform roll-out",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOW9hYkV1ZXV0N25KZm1EZTBTcUY5UEk5c0tDNTIwY3VWODhHTGdiY0hOcU8xTEE1UkZQRE84dndRYTdRZk1PRXR5Q1cwcnF3U1J5YWEtZHRMa3d3R182VlZXSTVVQ2RLbjFJWE81U1N4MWhEMTBCb3NWN2VWbHp3V1hrSTBDUzVSYXltOEZLazVjbGpvRXpQN0hld0F2WUdkWkFoeHRwSUY2R0ItMk9JNk1wLTVPWVVMREtvbUQ2YW1SLTE0VDM0Yi1RUnluYnJiRjlOVmwwMXNVQm5vZUHSAd4BQVVfeXFMTjVlU1pyMnh6SG5PZkhRU1hhZEFWRXZiZlJEUmdwMDdGUXFFNThhUG0yYl9rZURNbWRrY2RTVkRQU0xoM2gyc2Z5R3VLVUg0Z2h2b01wLXZXQkhLVXZVQ0Y3c1lhOGZmRjE5RmxSRzQwb01Yb1BBZ2FrVk1PdTl3MU81dUstNXRvcmliams5X1VzM19iekZUT0owUHVnckV1VXNrOU5LLVR4akZlNlpYNEdVOVdaNXZJYmU4NENBOWZXS01mVEZLU1RuOTJ1YzB0RnhGZDRnajFyU2VDcHlB?oc=5",
+   "publisher": "SCMP",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-15T18:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "飼料高騰も直撃し「廃業が止まらない」 酪農家から悲痛な声 冬休みで給食も休止 余った生乳の運搬にもコストが（CBCテレビ）",
@@ -2904,6 +3751,21 @@
    ],
    "published": "2026-12-14T17:00+09:00",
    "first_seen": "2026-12-14T18:41+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Alberta agtech innovations take centre stage",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEVNcGtQMUVkWUlVaEozWXE2eF90UURtUTJvREJNTnl5c3B2RVN6WEJ1SzB1MVVfU2VpWVVaN0JkdEw5UHp0TUNVMlEwcDRXaVFTdkVodlVOMy1oUVdqREVVWThjRXpodFFGRTZYMExQSjhpdmZzc3oxbWhQemhnZlZUdzlkdGNzSFd1QTFPaDQ?oc=5",
+   "publisher": "ABP Daily",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-14T17:00+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
    "lang": "en",
    "area": "overseas"
   },
@@ -7380,6 +8242,21 @@
    "first_seen": "2026-12-10T18:57+09:00",
    "lang": "en",
    "area": "overseas"
+  },
+  {
+   "title": "Rift Valley Fever Early Warning Decision Support Tool (RVF DST) | Tanzania",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWS1odXFORmYzckxvVWoxeG9DUkRRdlNEM0VVNGgtTUkyQnpZZjYweFFzNDBobG0wSkpwZ25acTRyeFZvRGpRaWxlVFVMZkp0QmhCbFZpRGxsbHVwem9zY3RXTWZfcWNHWWNLTEZpVS0zU2RUa2ZrWFRpOUJLLTBxalJ5aTBEWGxCSEVxUlJzd3h0dGVxS3BhaE0wX05pZXpRbVpjbGVGV2hrbno2Smg3cFBuQWxwa3ZFNWRtRmpmQ0lVeFU5TTFiQnpGMmdWRG5m?oc=5",
+   "publisher": "Food and Agriculture Organization",
+   "via": "Google News Tanzania",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-09T22:51+09:00",
+   "first_seen": "2026-12-17T10:54+09:00",
+   "lang": "en",
+   "area": "africa"
   },
   {
    "title": "Hexafarms launches sensors as it doubles down on AI-powered harvest forecasting",
@@ -32221,740 +33098,6 @@
    ],
    "published": "2026-11-17T11:00+09:00",
    "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "発達支援つむぎ 府中「みんなで酪農体験」",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faEJqY0hCQTlaVUw4MGpJVW44RnRYbkRsWEJtSkVYVl9QVzg0WW9QYzZVN1dETGQtT2tiZXItcUxBcElaVDhQbVVrN0h0RHlablk0eXowZWpnbVNTVXVQSg?oc=5",
-   "publisher": "どろんこ会ホームページ",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T10:36+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "オプティム[3694]：農作業発注プラットフォーム「アグリポン」をスマート農業サービスECサイト「Agri Buddy Store」へ刷新 2026年11月17日(適時開示) ：日経会社情報DIGITAL",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNUJFWDBZd052Q0dQaldLY3I2cExIeGFtUXFJUFZvVnd6cGYyb1VPWkt4LVlJMFVNYmNMQTE4ZnI5bkpKanJjSjRheFVLNGgxQzZRNG5qRkRJNnk0WW43N01SMXlUNEx0UlR2NVNGZ3BWd0hvWnVaai1PSFRnekdobGc2RVpfbzZXYklNZGdHdk40aHJCUUJrUDA3MmZudGQ4YWVGa1BsRlhkUnRzRXNxU3dfbG1QSFhNbVN4UDI2am95TzZwU0RPZU1NdXQ?oc=5",
-   "publisher": "日本経済新聞",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-17T10:30+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "農情人、地域の農業課題と予算に合わせた「地域農業の生成AI研修」提供開始",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5FMDhYSnpKbXptc2N1b0dza0c3RGNZcE96V0Q3UzFxekRVQl90QXA5cWlzQm5kbjRXY0hCZDRlczNhbngxZEtkRmxuRUFVaFJxaXlNSA?oc=5",
-   "publisher": "ICT教育ニュース",
-   "via": "Google ニュース「農業 AI」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "policy"
-   ],
-   "published": "2026-11-17T10:08+09:00",
-   "first_seen": "2026-11-18T12:07+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "「農業AI通信」、5つの生成AIを使い分けみかんの栽培や販売に活用する農家へのインタビュー記事を公開",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6RHlpa1VsWFFUVzN4V2VtQUtFV3RXaW5kX0J2SkNwN2lnbXp2bnk5WVR6c010OVVkVmRGRnFVWERiNmdrdXl3dm0yalJLY18wY1VpRXFMdw?oc=5",
-   "publisher": "ICT教育ニュース",
-   "via": "Google ニュース「農業 AI」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "iot"
-   ],
-   "published": "2026-11-17T10:03+09:00",
-   "first_seen": "2026-11-18T12:07+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Uganda: Wakiso to Introduce Annual Agricultural Exhibition, Reward Top Farmer With New Vehicle",
-   "link": "https://allafrica.com/stories/202611170009.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Nile Post] Wakiso District LC5 Chairperson Eng. Ian Kyeyune Ssengonzi has announced plans to establish an annual agricultural, livestock and trade exhibition, pledging to award a brand-new vehicle to the best-performing farmer or livestock keeper as part of efforts to promote agricultural productiv…",
-   "cats": [
-    "dairy",
-    "event"
-   ],
-   "published": "2026-11-17T10:02+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Uganda: Abi Finance Calls for Increased Investment in Green, Inclusive Agricultural Financing",
-   "link": "https://allafrica.com/stories/202611170003.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Nile Post] aBi Finance has called on financial institutions to increase investment in green and inclusive agricultural financing, warning that limited access to affordable capital continues to constrain smallholder farmers and agribusinesses despite growing demand for climate-resilient investments.",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-17T10:02+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "民間宇宙旅行時代到来！ASTRAX代表TAICHIが北海道中頓別町の澤里牧場で酪農を体験！ふれあい民泊の澤里御一家と交流！「宇宙大使・宇宙酪農家」誕生！？",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wWFBKd09tLUJFOEowMG9aa3A0Smtnb3RTLXpjbUxMUno4Wm1CWUtsOUNFdFBWcU5KSHRXa05iT2tBbFloV0xmcUZEYkdKU2c3SnExVUhOUXVfaERaeVdhOTJ4X0d6cDBGT1E?oc=5",
-   "publisher": "Excite エキサイト",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "smart"
-   ],
-   "published": "2026-11-17T10:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "マゼックス、日本の農業現場にちょうどいい農業用ドローン「飛助J10」を新発売",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5pWE5uckFaT3BtTEsxWUw5dVNpd0doT0tRZVFaaEhQMV9UUWZSMllJaHBoUGFCb0E0YjdfblItS1RCd2tmZEZkZUd1dw?oc=5",
-   "publisher": "農業とITの未来メディア",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-17T08:03+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "[ITmedia Mobile] 空港ラウンジは待つ場所から“過ごす場所”に 刷新したJAL羽田国内線ラウンジを見てきた 個室ワークスペースや焼きカレーパンも",
-   "link": "https://www.itmedia.co.jp/mobile/articles/2611/17/news033.html",
-   "publisher": "ITmedia",
-   "via": "ITmedia",
-   "region": "jp",
-   "snippet": "羽田空港第1ターミナル北ウイングのJAL国内線ラウンジが10月8日にリニューアルオープンした。ファーストクラスラウンジにはWeb会議に使える完全個室を新設し、サクララウンジにはボーネルンドがプロデュースするキッズルームを設けた。内覧会で見どころをチェックした。",
-   "cats": [
-    "iot"
-   ],
-   "published": "2026-11-17T08:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "消費減税の対策講じて 中野政調会長が酪農家の要望聴取 山形・高畠町 2026.11.17付",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wZWs2d1pUaTNUc2F3WXFLclFkb3dLZ1pocnJpN28tWDItdEZVbkt2UU1YemRnT0Rtc1czMEY0WVNOdWwxcko0ZGhEelZGeFpUUHFWNkVGUUxTSUdvSVJPYTRybjJ1Q20yd2lYdC1B?oc=5",
-   "publisher": "公明新聞電子版プラス",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T07:09+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "「回答するAI」から「現実の課題を解決するAI」へ、ダッソーが掲げる産業AI戦略",
-   "link": "https://monoist.itmedia.co.jp/mn/articles/2611/17/news025.html",
-   "publisher": "MONOist",
-   "via": "MONOist",
-   "region": "jp",
-   "snippet": "ダッソー・システムズは、年次カンファレンス「3DEXPERIENCE CONFERENCE JAPAN 2026」の開催に併せてプレスブリーフィングを実施した。同社 CEOのパスカル・ダロズ氏が、AIと科学、人間の専門性を融合させた産業AI戦略について説明。バーチャルツインを中核に、物理世界の仕組みを理解し、現実世界の課題解決を支援するAIの実現を目指す。",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-17T06:30+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "【「危険水域」生乳需給】指定団体相次ぎ「減産」 関東は緊急呼びかけ",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Cc3ktN2ZDNW95U05hZld2U1JqUW51U0NmTHR5d1R6d0FPZWNLVmxrdldpb296aU1GUE9oLTg3V2xOVThiX1RveEtHUWxZa0FmLV9yZmVQOXkzM0tMbFBaTENDN24?oc=5",
-   "publisher": "JAcom 農業協同組合新聞",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T06:00+09:00",
-   "first_seen": "2026-11-18T12:07+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Kenyan Smallholder Farmers Classify Diverse Pasture Species for Sustainable Dairy Production",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQN1k2V0oxOW9STVJCZGY0dy01RlZOT0J6WHp0b21hSXUzQ3FvYzZnRkFhYXFLMFM3enFMYmxNVU93VmRRcTBVakNtaGp1T1lSRnBWd3htSnJkZUxuVkt1UmxVTXB3Z3RUTTJMOHVyaWx5eW5UVXFXZHVSTnE4eDIzX052a0xvQ2t5cGNVRDZQd3F0Um9nUThtT29rT2p5U0ZJUmdzTnFmVVJtR1YwU0tBaUZOaS1qNDlT?oc=5",
-   "publisher": "Bioengineer.org",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T05:51+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "市販テープで経路設定 ササキコーポ、農業用無人搬送車発売",
-   "link": "https://www.nikkan.co.jp/articles/view/797286",
-   "publisher": "日刊工業新聞",
-   "via": "日刊工業新聞",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-17T05:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "Nigeria: Dangote Eyes Ghana Cocoa Hub, Opens Talks With Ghanaian Government On 500,000-Tonne Deal",
-   "link": "https://allafrica.com/stories/202611160826.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[This Day] The Chairman of Dangote Group, Alhaji Aliko Dangote is in talks with the Ghanaian government over a proposed cocoa-processing arrangement involving 500,000 metric tonnes, as the country seeks to retain more earnings from its agricultural produce by expanding domestic processing.",
-   "cats": [
-    "policy",
-    "general"
-   ],
-   "published": "2026-11-17T03:01+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Shoppers in Ireland spend an extra €6.2m on fresh poultry",
-   "link": "https://www.agriland.ie/farming-news/irish-shoppers-spend-an-extra-e6-2m-on-fresh-poultry/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Shoppers in Ireland have spent an additional €6.2 million on fresh poultry, driving an increase in sales between August and November. The jump in poultry sales comes as a new report today (Monday, November 16) also shows grocery price inflation has risen to 6%. According to the Worldpanel by Numerat…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T02:45+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Highlights so far from day 1 of the Carrick Winter Fair",
-   "link": "https://www.agriland.ie/farming-news/highlights-so-far-from-day-1-of-the-carrick-winter-fair/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Day one of the annual Carrick Winter Fair is currently underway today (Monday, November 16) at the Showgrounds in Carrick-on-Shannon, Co. Roscommon. Today sees over 200 senior cattle and bull weanlings exhibited in the pre-sale show with selling kicking off shortly before lunch-time today. The judge…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T02:30+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "FrieslandCampina and Aldi SÜD launch partnership to cut dairy farm emissions and boost sustainability",
-   "link": "https://www.dairyreporter.com/Article/2026/11/16/frieslandcampina-and-aldi-sud-launch-partnership-to-cut-dairy-farm-emissions-and-boost-sustainability/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "FrieslandCampina is further strengthening its sustainability credentials by entering a partnership with supermarket chain Aldi SÜD Group.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T01:20+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "desc_checked": true
-  },
-  {
-   "title": "Watch: Corrin Mart manager on trade, weanlings sales and TB changes",
-   "link": "https://www.agriland.ie/farming-news/corrin-mart-manager-on-trade-weanlings-sales-and-tb-changes/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Corrin Mart manager Sean Leahy has warned farmers to be aware of potential price differences arising from changes to TB testing requirements. Leahy has advised them to present younger cows and animals suitable for milking for the 30-day test. The Corrin Mart manager has also been looking back on the…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-17T00:30+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "よつ葉乳業、TVCMシリーズ「よつ葉のある暮らし」新作の「バター篇」「チーズ篇」をこの秋より放映開始",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOc0x6SldycEY5T2pqbHl4anpVenZBMXlYdVhpMGFUWGNEOENQdXhub0JYbEhIME5aUjYwMF9wbGtiaDljdTZNUFNrNzhQdjdVWl9pNnNYcG1jWlBqcjVBaEhOUU5uUUtT?oc=5",
-   "publisher": "ニコニコニュース",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T23:51+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Heydon introduces bird flu biosecurity regulations",
-   "link": "https://www.agriland.ie/farming-news/heydon-introduces-bird-flu-biosecurity-regulations/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Minister for Agriculture, Food and the Marine Martin Heydon has announced the introduction of biosecurity regulations in relation to avian influenza, or bird flu. These measures will require all flock keepers to apply specific biosecurity measures at establishments keeping poultry and other captive…",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-11-16T23:32+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Gachagua Opens DCP Nairobi Office, Says No Sacred Cows in Party",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUJLSXNBNVNpRzJVVDNscEVkZTNqT0NsR2ZiQ1d3ZlItZ1N2czlUQ1EwRExIZTh1QmQybWdYNkZ5MFZUS0NMMHJuYTcxdEoxcmFJZ3FXVHB2VTdBd0pLc2V0Q3g3R080M3Z6VUxKdmhlbWtGckNFSmpFblJrdXhLUG5YanVWMDA1VmNGTExxM0hxazA4ZWJ3?oc=5",
-   "publisher": "Dawan Africa",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T23:20+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "South Korea: Seven agtech startups share AI crop-breeding results",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV21PcldDR3JHMGo4WlNVZDBmSFBhRld2OUJIMExHd3JGRlNfT2pDSzQ4XzdhWENxclZMYUJNREU0QXJvSDZhY281MHUydGNoa3JhOWdpeXZ4OGVNZ2FiMU1PWEZXR3ViWTNJUE52aEhsSHJZTEw5a05kRmJNRzJwYndpT0lJNnQxdWl6cE5ZTTRhbWtTYV93TmM0cHFuS01pREd4endTcEZSMGpDZXU1T2RxU0RsUQ?oc=5",
-   "publisher": "Vertical Farm Daily",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-16T23:19+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Dairygold the latest processor to confirm October milk price",
-   "link": "https://www.agriland.ie/farming-news/dairygold-the-latest-processor-to-confirm-october-milk-price/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Dairygold has become the latest processor to announce its milk price for October supplies. The business has opted to hold the price it paid for September milk. The board of Dairygold confirmed an October quoted milk price of 40c/L based on standard constituents of 3.3% protein and 3.6% butterfat, th…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T23:15+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "High-protein boom fuels Leprino’s $35 million whey expansion",
-   "link": "https://www.foodnavigator.com/Article/2026/11/16/leprino-quadruples-microparticulated-whey-protein-capacity/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "Leprino’s $35 million Lubbock expansion boosts microparticulated whey protein capacity for high-protein foods and drinks with smoother textures.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T23:14+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Exclusive: Zya raises $15m Series A to rethink sugar reduction, no reformulation required",
-   "link": "https://agfundernews.com/exclusive-zya-raises-15-5m-to-rethink-sugar-reduction-no-reformulation-required",
-   "publisher": "AgFunderNews",
-   "via": "AgFunderNews",
-   "region": "world",
-   "snippet": "Zya has completed feasibility projects with multinational food manufacturers, several of which are progressing towards co-development agreements.",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-16T23:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Factory quotes: Beef price firm to positive amid peak pre-Christmas kills",
-   "link": "https://www.agriland.ie/farming-news/factory-quotes-beef-price-firm-to-positive-amid-peak-pre-christmas-kills/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "This week’s factory quotes for beef cattle sees price offers firm to positive as peak Christmas kills get underway,. Most procurement staff have said this week and next week will wrap up most of the pre-Christmas beef orders. Price offers have edged up 5c/kg in some cases since last Monday (November…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T23:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Migratory pests threaten East Africa's food security as experts turn to drones",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQjZYbmJrdVJEYTE2UWpoRnlIMERFWElRR2tnc2liSXNwdnE5S3pObnV0SEhzVGU5VGQzQnNxdFN4bVNQQ1dpUUo1YTVTd2k2NGNSOUR4RHgtYlhWQlg4T2dxOURxbl8zNkk5dmNxdmtpOUM1V3NvNkNvMVJRVzUxTzktUHc4bnNjNlpJ?oc=5",
-   "publisher": "therespondents.co.tz",
-   "via": "Google News Africa ag events",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "event"
-   ],
-   "published": "2026-11-16T22:50+09:00",
-   "first_seen": "2026-11-28T21:07+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Tyson sees beef woes easing as cattle supplies improve",
-   "link": "https://www.farmprogress.com/livestock/tyson-sees-beef-woes-easing-as-cattle-supplies-improve",
-   "publisher": "Farm Progress",
-   "via": "Farm Progress",
-   "region": "world",
-   "snippet": "Tyson sees beef business turnaround as cattle supply grows, plant closures ease costs—signaling potential relief after years of herd shortages.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T22:39+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Kenya hosts 2026 Global Parliamentary Summit Against Hunger and Malnutrition",
-   "link": "https://farmersreviewafrica.com/kenya-to-host-2026-global-parliamentary-summit-against-hunger-and-malnutrition/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "Kenya is hosting the 2026 Global Parliamentary Summit Against Hunger and Malnutrition from 16-17 November, bringing together parliamentarians, parliamentary networks and development partners from around the world to strengthen efforts towards ending hunger and improving nutrition. The summit provide…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T22:29+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "OGS 2026 offers AGTech Reception & Field Demos at Reservoir Farms",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQb0NvTHpUbVo2Z2FjZmR1anktUFVxaDduWlNxQi1wSDczQlhzdHpLTk5sVkthM0VkYno0c1NKUWtXWUZiTGxFLW5NYlM2ZUNCak4tUng4Z0cxWVhxRG5ZalJpYy11VGJZck8xd05xVVdWcG5IYTlmVzZlTHE2dkZVVWVQZ3M0V2I2Rm44NWN4Mk9qVmtkMzdNV1Jxblc5dzVXdkduTjVMSG42T2RSMWc?oc=5",
-   "publisher": "Organic Produce Network",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-16T22:23+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Amboseli communities race to build 50,000 earth dams ahead of El Niño rains",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnNqZnhCRDlVWWlCS0dfRzV1S1VUZTFDSTdJM2FrNGtfZTRiQTZBZ0JBTXdaUGEwY2NGZF9QU216WnZ3d1d4WXZFUU80bW93YXRueVNVVzFjS2JPRGtVbDRVa01hU2dHRDZpbDhqcFVBOXIwd3RGSHZJZURNZ2xiM2RFOU0wXzB2SzBodEtKbUVHcmhsclpUMHJoekZKTW03QkE?oc=5",
-   "publisher": "Capital FM Africa",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T22:18+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Danone completes Made Group acquisition",
-   "link": "https://www.foodnavigator.com/Article/2026/11/16/danone-completes-made-group-deal-to-boost-asia-pacific-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "Danone completes Made Group acquisition, boosting Asia-Pacific health brands portfolio",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T21:35+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Meru weavers burst onto TikTok after being stranded by NGO exit",
-   "link": "https://farmbizafrica.com/meru-weavers-burst-onto-tiktok-after-being-stranded-by-ngo-exit/",
-   "publisher": "FarmBiz Africa",
-   "via": "FarmBiz Africa",
-   "region": "africa",
-   "snippet": "A women’s group in Meru that turns Sh3,000 of raw Kenyan wool…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T21:31+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "US dairy exports set to top $10bn in 2026 as global demand drives growth",
-   "link": "https://www.dairyreporter.com/Article/2026/11/16/us-dairy-exports-set-to-top-10bn-in-2026-as-global-demand-drives-growth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "US dairy exports are expected to exceed $10 billion this year boosted by robust global demand, according to the U.S. Dairy Export Council (USDEC).",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T21:23+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "desc_checked": true
-  },
-  {
-   "title": "Kenya targets 1.5 million acres under irrigation by 2030 in push for food security",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSFJLdm4wdHpxRlNNUFE4d1RtaWlETnFSTlBsMmp4T0NxaUE4SGRmeFhzTUNFbEpkY1N4SnpiVlhsa1dQNnhOdWdPRVIzaDJ0WUhBejFvOFFkSW9pWVVlRWtYZURXUmZwdkxrcUtScEdFN3FCLVFLRERlSDlxbXFtblhrUXdFZ3BxUFM4T0FrUm5JRW9OaGVYLXI3LTI5TWlGSmNtYWotSFVxN2x1aUNfaXp3OVEwcHBURlYyQXNNMXBqclVvOVE?oc=5",
-   "publisher": "The Star, Kenya",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T21:18+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "What happened to 81 agri-tech start-ups? REAP reveals decade-long performance data",
-   "link": "https://www.agnavigator.com/Article/2026/11/16/what-happened-to-81-agri-tech-start-ups-reap-reveals-decade-long-performance-data/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "FeedNavigator",
-   "via": "FeedNavigator",
-   "region": "world",
-   "snippet": "Agri-TechE’s REAP conference revealed that of 81 agri-tech start-ups showcased over 12 years, 55 remain active or have been acquired, collectively raising over £310m in investment and £42m in UK research funding, while about a third are no longer operating independently. Case studies such as EcoNoma…",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-16T21:12+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Watch: Catch up at the mart – ‘I’ve nice stock, nine or ten months old, they should sell well’",
-   "link": "https://www.agriland.ie/farming-news/watch-catch-up-at-the-mart-ive-nice-stock-nine-or-ten-months-old-they-should-sell-well/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "What do farmers at the mart think about current calf prices and the challenges and opportunities facing the sector as the industry looks ahead to 2027? Agriland was at Corrin Mart in Co. Cork, near Fermoy, during its fortnightly weanling sale to hear the views of farmers and buyers. On the day (Thur…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T21:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Kenya Leads Africa in Milk Production Despite Recent Retail Shortages, Says President Ruto",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUTRIUXIyaDRvZGx3UkthTk9RTjBrRmpVbGp5Q2IyYkc1ZGk2VmNfYlBTZDNFR0FXdW9NenNpSW9OZk5oRnl4alFJSkVUcmt4MUxlY3VYZTlkRlF6OUotLUJEODdaVFJEUURfRXdNTmhFa0d4bm1NOTNNM0Q5TGJkMW5lZldkODA5aWhvNDVhd0psZ3k5OHphRFQ0RTRyRDdvLVhqV2dIQ2s?oc=5",
-   "publisher": "Mpasho",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T21:00+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Sugar market under pressure: El Niño and biofuels further tighten global supply",
-   "link": "https://farmersreviewafrica.com/sugar-market-under-pressure-el-nino-and-biofuels-further-tighten-global-supply/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "Sugar prices have soared by nearly 25 % since the start of the year. The rally reflects tighter global supply conditions driven by El Niño, rising ethanol production and export restrictions. Global supply under strain, prices on a sustained upward trend Whilst most agricultural commodity markets hav…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T20:47+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "From Donor-Funded Project to Continental Institution: Africa’s Plan to Sustain CAADP-XP4 Gains",
-   "link": "https://kilimonews.co.ke/general-news/from-donor-funded-project-to-continental-institution-africas-plan-to-sustain-caadp-xp4-gains/",
-   "publisher": "Kilimo News（ケニア）",
-   "via": "Kilimo News（ケニア）",
-   "region": "africa",
-   "snippet": "By Kimuri Mwangi The African Union Commission (AUC) is exploring plans to institutionalise the Comprehensive Africa Agriculture Development Programme ex-Pillar 4 (CAADP-XP4), turning the initiative into a permanent continental agricultural research, innovation and extension system following achievem…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T20:47+09:00",
-   "first_seen": "2026-11-17T13:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Nakuru to offer free veterinary services during animal health field day",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORkJqbEFXWWY3QjM5V0czUjI5dnFybGN0TFFJWkdGZk5KczlyUGt2aHRGbXJ3MWJ2MWZtVHNFQWxLWkxiMVBweXpYdF9jN3RuLTdTZU5YaElKdVNIRUh4WUtEVUViSXI0NWRldzdxU3NTb0ZRNTRwdjJlcFNXOHhtQ3c5dkV2dGc0R2dLVm9BbDVoNGpjNWxZTk1oM3VwdFdqUHc?oc=5",
-   "publisher": "Kenya News Agency",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "event",
-    "general"
-   ],
-   "published": "2026-11-16T20:23+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "＜十勝AI農業＞技術開発 期待と課題語る 「特区」指定記念 帯広でシンポ詳報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NRFNneTVOT3RaZGwyWkRHZmRtQndRWnRicGI5bkI0TXZ1MkRwMEtWUGlQUUQxdjhHVVdPZWdJMG1NcmY5VUNOTHpCRWlSWWZzTGYwd3FHRGQxZw?oc=5",
-   "publisher": "北海道新聞デジタル",
-   "via": "Google ニュース「農業 AI」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "event"
-   ],
-   "published": "2026-11-16T20:02+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Liberia: The Liberian Rice Quagmire",
-   "link": "https://allafrica.com/stories/202611160346.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Liberian Observer] Liberia continues to spend hundreds of millions of dollars importing rice, a commodity that occupies a central place in the country's food culture, household budgets and political history. Yet, as the government prepares its 2027 National Budget, the level of public financing pro…",
-   "cats": [
-    "policy",
-    "general"
-   ],
-   "published": "2026-11-16T19:49+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "COP31 and the test of lasting food security",
-   "link": "https://farmersreviewafrica.com/cop31-and-the-test-of-lasting-food-security/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "By Simile Mkize, Social Investment Analyst at Tshikululu Social Investments The 31st United Nations Climate Change Conference (COP31) which kicked off in Türkiye, on 9 November includes food safety among its priority themes of its Action Agenda. This covers climate-resilient agriculture, and stronge…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T19:49+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "廃棄物から資源へ：環境に配慮した畜産において、考え方を変える時が来ました。",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPajdXU0huQzVXc3VOYlBxRW5sR3BkSm9PYjV5V1dud1JfV1dqZC1TWDRMWHVxeTVXeGc0Mkl3SGhJTGdsVzA0clRNQ0ItVkdfV0o1enN6S1oxTThYWG9HeFROdU1aUkF4d0c5NXZpQTZzQjNfY3d0MjJkQ1JSckdtdmY4aWdFMlZnZzByTUx0SXBPSWNsaEx4VkRVRGlqcmFqWTNxSVRR?oc=5",
-   "publisher": "Vietnam.vn",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-16T19:13+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Namibia: FMD Restrictions Partially Lifted in Zambezi",
-   "link": "https://allafrica.com/stories/202611160296.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[New Era] Katima Mulilo -- The Ministry of Agriculture, Fisheries, Water and Land Reform has partially lifted movement restrictions on cloven-hoofed animals and their products in the Zambezi region.",
-   "cats": [
-    "policy",
-    "general"
-   ],
-   "published": "2026-11-16T19:06+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Nigeria: We're Out to Promote Businesses, Not Frustrate Them, Says NAFDAC DG",
-   "link": "https://allafrica.com/stories/202611160293.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[This Day] Abuja -- The National Agency for Food and Drug Administration and Control (NAFDAC) has assured small business owners that its primary responsibility is not obstruct business growth but to protect consumers and help genuine manufacturers produce safe and quality products.",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-16T19:04+09:00",
-   "first_seen": "2026-11-16T20:48+09:00",
    "lang": "en",
    "area": "africa"
   }
