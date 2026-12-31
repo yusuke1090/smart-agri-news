@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:12+09:00",
+ "updated": "2026-12-31T10:55+09:00",
  "sources": [
   {
    "name": "日本農業新聞",
@@ -39,7 +39,7 @@
   {
    "name": "ITmedia",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "日刊工業新聞",
@@ -64,7 +64,7 @@
   {
    "name": "Google ニュース「畜産 IoT」",
    "ok": true,
-   "count": 47
+   "count": 46
   },
   {
    "name": "Google ニュース「農業 IoT」",
@@ -84,7 +84,7 @@
   {
    "name": "Google ニュース「農業のセミナー」",
    "ok": true,
-   "count": 19
+   "count": 17
   },
   {
    "name": "AgFunderNews",
@@ -109,7 +109,7 @@
   {
    "name": "Farm Progress",
    "ok": true,
-   "count": 6
+   "count": 3
   },
   {
    "name": "Agriland",
@@ -169,7 +169,7 @@
   {
    "name": "TechCabal",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "Disrupt Africa",
@@ -199,6 +199,521 @@
  ],
  "items": [
   {
+   "title": "進むスマート農業",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYnM2SERnWFJXNWtPb1NKeDRtZWdxUUNjVDlPekdTVHc2NWk5eVA4eUFSVEpvTEVUM2pScU5OemdZVmlDdWlvaGJJUzJsd01KMEFDWVBTUG90cW0wazJN?oc=5",
+   "publisher": "AGARA 紀伊民報",
+   "via": "Google ニュース「スマート農業」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-31T10:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "Namibia: Unam Targets 25 Tonnes of Mangoes From Zambezi Farmers",
+   "link": "https://allafrica.com/stories/202612300437.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[New Era] Katima Mulilo -- The University of Namibia (Unam) plans to buy 25 tonnes of mangoes from farmers and household growers in the Zambezi Region this season at N$25 per kilogramme, providing a ready market for fruit that often goes to waste because the market is saturated.",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-31T08:59+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Pioneers fold: High-profile agtech collapses of 2026",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQ0k2LW4wSzN3TTJRbE9ITVFtY0FpcEZiaDR5Tk5qcmluYUgxbUEzcUFLNnZWTVpmNWtDUzRPTEtFbnJhME9BT0l4MnhpVXJIMHI0Sjc2VFE1YUFoSW5hemdFSWdCQlJFLUh6TW9FM0EzNC13U0tWRXhFdVJIZ2lWRGF3LVl5RGwtTEQzX3lHM0tqVWdMbmlYQ1A3WHctY1h6RGZtQUJnZFpvZGxLaVV0TjFELUgwOHVMRE5VTlViQ2RLM3MtbnU0U2tuTTRzQXZNOWVzN3ZoZ1NNUWp5aHlrV09vandSYjYwYnhENWpad3BDdWEtd1hBR1VfSjdIOVRWMEtwRjJnbTFxb3RCcUYwUFdaZ1lXU0lBdUE?oc=5",
+   "publisher": "The Weekly Times",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-31T08:27+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "6Pチーズ ＜酪農大地の恵み＞（雪印メグミルク）2026年12月1日発売",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5udEhFX0tVU2JxTWxTblBPYVZ2WllKelBpYUh6d2dzNTA0bTY0NzJUZGpscFZHU3owbTdLbE5ld0tBV2R3VXVLTkVnOUZ4RE02c0IySEtZanI1aXc?oc=5",
+   "publisher": "日本食糧新聞・電子版",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-31T08:02+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "2026記者の目⑦ 新時代の酪農【中標津町】",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aMGlYMXJIS3RIM2FPM1g3dVNLRVNCQUtTQU10R2VnLUpGcmtHdWc1NW03RHBQQXpuX1pFVm9lM2tKRElJQXJWZEJPXzV3d1hUSWZN?oc=5",
+   "publisher": "釧路新聞電子版",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-31T04:02+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "Tanzania: Magu Targets 130,000 Cattle for Vaccination",
+   "link": "https://allafrica.com/stories/202612300329.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[Daily News] Mwanza -- More than 130,000 cattle are expected to be vaccinated during the second phase of the National Livestock Vaccination and Identification Campaign in Magu District, Mwanza Region, as the government steps up efforts to control animal diseases.",
+   "cats": [
+    "dairy",
+    "policy"
+   ],
+   "published": "2026-12-31T02:37+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Tanzania: DC Demands Compliance With Fertiliser Prices",
+   "link": "https://allafrica.com/stories/202612300323.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[Daily News] Tabora -- Tabora District Commissioner, Upendo Wella has called upon fertiliser traders to adhere to government-set indicative prices to ensure farmers access agricultural inputs at affordable rates.",
+   "cats": [
+    "policy",
+    "general"
+   ],
+   "published": "2026-12-31T02:37+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "ビビッドガーデンが企業の農業参入支援サービスを開始、品目選定や販路開拓をサポート",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5kTFdWSTQ4NVNTSE9lY3daRmZNVEgzbE5YUE1oR2w3RnQ2WkR0c0pSenpNNmRrQnVVc2dIRTVHZWhnb3JLZDQ2ZzJVWQ?oc=5",
+   "publisher": "農業とITの未来メディア",
+   "via": "Google ニュース「スマート農業」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-31T02:02+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "AI can be useful technology for farmers, but ‘you have to challenge it’",
+   "link": "https://www.agriland.ie/farming-news/ai-can-be-useful-technology-for-farmers-but-you-have-to-challenge-it/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "As the capabilities around artificial intelligence (AI) continue to grow at pace, many farmers are wondering if the technology can help create more viable, sustainable and resilient farms. Generative AI has captured the world’s interest, sparked by the release of ChatGPT in 2022 along with other cha…",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-31T02:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "AgTech & Food Innovation ETF declares semi-annual distribution of $0.2100",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPY1BBMHk2YXBuZTBXd1lhWjFsa1BxTDF4amN4X3FGRDhvdFA1SnpZQTVwVS05RDZGM0s2WUtfRGN5WVZBdUV1dlh6NldNdHpJeHpaQjJlRThyNERiWjh4MTE0Q2tISHFLbUlGVDc1TkJQLWM1eFMwbUpsNXZaNnYycmdkUHluY3lyVXd3RnEtaWZQZmRJbGRSOEJSNnJaWnJWNzFvdDk3TlphQVZpZkRVbHNwSTd0WHFRdkhvQjQ3cEJEVG1ISWtPM3RYbW9Udw?oc=5",
+   "publisher": "TradingView",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-31T02:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Eastern Equatoria governor backs regional plan to tackle cross-border challenges",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWWxVSlpuUXMxR0dVaFJNUWdLQzRVTkZzc0RFOHZ0WlpudndYOEpadjhkRGxXdmFzWkhlNS1wb2YzN1hZSndPZ2ZXWEgwd05Qa01EQWd2b2pfdUFZOW95eGo4ajBaUnBCM3JrUHMtcm02YS1RRm1wek53ekxVaV8yOWtVaXlFMUJzWEI1cnpWelY3Z3o1YngtT2VMSkZXYnJBS3ZZc2pOUEtSUTNf?oc=5",
+   "publisher": "Sudans Post",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T22:32+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "How a St. Pete agtech startup's tax pivot is fueling growth​‌",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdTkwYkVOVXhwY1hnQmJoREpPcUY0YXpxcFd3U3VKQW9BeHlxRjZlSXBvd09LMWdIeWVicDd2bl95SkRvblZ5eWljOUMyUmVBbDltbzRXRWVDQkxvY0VZVzFrUld2Y1Mwck43Zkk5TG53RDRXSWlMOTdIblplLTd1OVJMTDJVcHhRcHp1LUxhYzA?oc=5",
+   "publisher": "The Business Journals",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-30T20:49+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Fireworks and livestock – what farmers need to know",
+   "link": "https://www.agriland.ie/farming-news/fireworks-and-livestock-what-farmers-need-to-know/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "With New Year’s Eve approaching, law firm Clarke Willmott is urging farmers and landowners to consider the risks posed by nearby fireworks displays and understand their legal options if livestock are injured or property is damaged. The sudden noise, flashes of light and unpredictability of fireworks…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-30T20:15+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Major events in cybersecurity, animal ag, and crop protection hint at what’s in store for agtech in 2027",
+   "link": "https://agfundernews.com/major-events-in-cybersecurity-animal-ag-and-crop-protection-hint-at-whats-in-store-for-agtech-in-2027",
+   "publisher": "AgFunderNews",
+   "via": "AgFunderNews",
+   "region": "world",
+   "snippet": "Predictions are a risky business in agtech.",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-30T20:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Farmer struggles to sell luxury wool, as Kenya bins Sh8bn of wool a year",
+   "link": "https://farmbizafrica.com/farmer-struggles-to-find-luxury-wool-buyers-as-kenya-bins-sh8bn-of-wool-a-year/",
+   "publisher": "FarmBiz Africa",
+   "via": "FarmBiz Africa",
+   "region": "africa",
+   "snippet": "Sheep farmer Joseph Muriithi is selling one of the world’s finest wools,…",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T19:15+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Drought squeezes Kajiado meat traders as festive season sales drop",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWV9sdGZSVUhrSW52MHkyY0xEbG5aYjQ5WE1Wd2FHWkFpZ0kwRHZpNjlTcHAwR3BmUTByd1QwU0FOWWVmVncwY3NuVGRuTXhCR1VmNmVNSnpqbnRNRFc1cExlLWl6MG56X3prNEZRa0I2XzNBOEdQU1pXWGtvTm9sZUdZZ3lIMUYwN3RwaFRBcGhrV3ZHalJ5TkNhR1dwMHNQMzRjalNNLVR5TU1Wc19obWlOMXhuTXNJODN1eg?oc=5",
+   "publisher": "Daily Nation",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T19:13+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "African tech founders, scientists and leaders we lost in 2026",
+   "link": "https://techcabal.com/2026/12/30/african-tech-leaders-lost-2026/",
+   "publisher": "TechCabal",
+   "via": "TechCabal",
+   "region": "africa",
+   "snippet": "Africa’s technology story was shaped by more than its best-known founders. In 2026, the continent lost scientists, engineers, researchers and institution-builders whose work strengthened its digital infrastructure, financial systems, agricultural innovation, and scientific research.",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-30T18:44+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Mombasa tea auction: Better prices, but less tea on offer",
+   "link": "https://smartfarmerkenya.com/mombasa-tea-auction-prices-volumes-2026/",
+   "publisher": "Smart Farmer Kenya",
+   "via": "Smart Farmer Kenya",
+   "region": "africa",
+   "snippet": "Year-end reports indicate that average prices improved while the quantity offered fell, drawing attention to quality and the changing markets for East African tea.",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T17:43+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Preparing livestock for the hotter months ahead",
+   "link": "https://smartfarmerkenya.com/preparing-livestock-for-hotter-months-kenya/",
+   "publisher": "Smart Farmer Kenya",
+   "via": "Smart Farmer Kenya",
+   "region": "africa",
+   "snippet": "Warmer-than-average temperatures are expected from December to February. A little preparation now can keep animals comfortable and protect their health when the heat sets in.",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-30T17:43+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Approval of the Project on the Application of the Internet of Things in Agriculture and Environment",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOU01UVzFydHVGSnB3SF83WVdLeW8tZXAwUXRCZHJuS3VFaG05NzVRaFV0X2w5Q0pPZ19leGp4Q2xfSnFvNzVoUmRhNDBObmhiQ2lFSHNLSzdkY1JCQldiU0ZmVE96SlJUVFdJSXFxN05HdXA5SFdvU3Eyc21lekNPZG5GWll3Rk4zcjlYSVZpYTVfWDBicXVtam8tU191Qkdi?oc=5",
+   "publisher": "Vietnam.vn",
+   "via": "Google News \"farm IoT\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "iot"
+   ],
+   "published": "2026-12-30T17:31+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Iowan’s 2-cow start grows to thriving 200-acre grass-fed beef business",
+   "link": "https://www.farmprogress.com/conservation-and-sustainability/iowan-s-2-cow-start-grows-to-thriving-200-acre-grass-fed-beef-business",
+   "publisher": "Farm Progress",
+   "via": "Farm Progress",
+   "region": "world",
+   "snippet": "With the help of USDA funding, Aaron Alons has built a thriving grass-fed beef business using high-tensile fence, freshly seeded forage, rotational grazing, watering systems and virtual fencing.",
+   "cats": [
+    "dairy",
+    "policy"
+   ],
+   "published": "2026-12-30T17:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Study: Missouri agriculture delivers $121 billion economic boost",
+   "link": "https://www.farmprogress.com/farm-business/study-missouri-agriculture-delivers-121-billion-economic-boost",
+   "publisher": "Farm Progress",
+   "via": "Farm Progress",
+   "region": "world",
+   "snippet": "Ag Matters: From beef and poultry processing to crops and forestry, diversity supports economic activity and jobs.",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-30T17:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Updated TB rules: A quick refresher",
+   "link": "https://www.agriland.ie/farming-news/refresher-on-adapted-tb-rules/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "The new TB rules that came into effect on April 13, 2026, have been met with a level of confusion among some farmers and livestock marts. In the previous guidelines, regulation required cows of all ages and males over 36 months-of-age that were moving farm-to-farm or through a mart to be TB tested i…",
+   "cats": [
+    "dairy",
+    "policy"
+   ],
+   "published": "2026-12-30T16:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Africa: All of Africa Today - December 30, 2026",
+   "link": "https://allafrica.com/stories/202612300102.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[allAfrica]",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T15:18+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Managing heifer mastitis in the final push ahead of calving",
+   "link": "https://www.agriland.ie/farming-news/managing-heifer-mastitis-in-the-final-push-ahead-of-calving/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "The majority of work is complete with heifers ahead of spring calving; however, keeping your eye out for heifer mastitis is still crucial. Farmers need to maintain hygiene standards during housing to prevent mastitis or blind quarters in the spring, which could massively affect production. Studies h…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-30T15:15+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "【農家・JA・自治体・企業が対象】「農業現場のAI活用 実態調査（2026秋）」を開始",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HWEk1ZkZLZmdGY29HeXFmWDVYLWROektCZVBicm1pU0VjenMwckxkcHpOc2VGWG9tbTVTbnA3bTVMLXRoY1N1cXViMms2Q3M2bGpMLU9iT0JOODdOclI5RGpnbWJOc0g3WDBaVTlxTQ?oc=5",
+   "publisher": "山陽新聞",
+   "via": "Google ニュース「農業 AI」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-30T15:05+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "2026 top 5: Most read articles on robots",
+   "link": "https://www.futurefarming.com/tech-in-focus/field-robots/2026-top-5-most-read-articles-on-robots/",
+   "publisher": "Future Farming",
+   "via": "Future Farming",
+   "region": "world",
+   "snippet": "From robotic dogs on patrol to a bankruptcy that shook the sector: these are the 5 robot articles Future Farming readers read most in 2026.",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-30T15:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "How do Bord Bia’s assurance schemes benefit Irish farmers?",
+   "link": "https://www.agriland.ie/farming-news/how-do-bord-bias-assurance-schemes-benefit-irish-farmers/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "Bord Bia’s farm quality assurance programmes pair food safety, traceability, and welfare checks with farm-level sustainability tracking under Origin Green. The Sustainable Beef and Lamb Assurance Scheme (SBLAS) covers cattle and sheep producers, combining sales, movement, and input records with audi…",
+   "cats": [
+    "dairy",
+    "iot"
+   ],
+   "published": "2026-12-30T15:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "ABP PRISM farms see emissions fall in beef and lamb production",
+   "link": "https://www.agriland.ie/farming-news/abp-prism-farms-see-emissions-fall-in-beef-and-lamb-production/",
+   "publisher": "Agriland",
+   "via": "Agriland",
+   "region": "world",
+   "snippet": "Farmers supplying beef and lamb to ABP in Northern Ireland who are participating the ABP Programme for Improving the Sustainability of Red Meat (PRISM) have seen positive developments in their latest programme reports. The year three findings for NI farmers involved in PRISM demonstrate links betwee…",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-30T15:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
+   "title": "Malawi: Minister Mbilizi Faces Concerns Over Fertiliser Shortages As Fake Products Spread",
+   "link": "https://allafrica.com/stories/202612300009.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[Nyasa Times] Agriculture Minister Roza Mbilizi is facing fresh scrutiny as shortages of genuine fertiliser and the proliferation of counterfeit products expose growing challenges in Malawi's struggling agricultural sector.",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T13:45+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Sudan: WFP Reaches Fewer People As Funding Falls Short",
+   "link": "https://allafrica.com/stories/202612300001.html",
+   "publisher": "AllAfrica Agriculture",
+   "via": "AllAfrica Agriculture",
+   "region": "africa",
+   "snippet": "[UN News] Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T13:38+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Milk crisis: Experts warn of a harsher 2027",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOWZUcjU0OGV4bGNFc3ZJcmlaUmJKeW1nYlVOS04xWFlvV3Bfem9jRVNzTFRudWJSUlNkVmxtbkFqOWt1elZ1WGRYWkNoblZGYk9PaUQyd3NkUFNMbTlYNFBBakhJdW5mbW9BNFNZTVRodU9VR3I0d1FuVXhUWEIzR0QwWGZiODdVSmN3ZGhB?oc=5",
+   "publisher": "Daily Nation",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-30T12:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "[ITmedia ビジネスオンライン] 創業以来「寄付額の前年割れゼロ」 さとふる流「物価高でも売れる」返礼品開発の極意",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/30/news013.html",
+   "publisher": "ITmedia",
+   "via": "ITmedia",
+   "region": "jp",
+   "snippet": "物価高で実質消費が落ち込み、2027年4月には飲食料品の消費税率1％への引き下げも控える中、企業には「安さ以外で選ばれる商品開発」が求められている。2014年の創業以来、寄付額の前年割れゼロを続ける「さとふる」は、人気1位の「厚切り塩だれ牛タン」を生んだ専門部署「お礼品開発グループ」を設置した。「特定の取引先を担当しない」からこそ貫ける寄付者目線の開発と、受発注・物流まで一体で担う組織連携の極意に迫る。",
+   "cats": [
+    "iot"
+   ],
+   "published": "2026-12-30T11:30+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "[AFPRO 2026] “Witness the Future of K-Agtech AX”… ‘AFPRO 2026’ Kicks Off at Seoul COEX on the 15th",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlhzWXBtZjZwRlNUcm9fQWJhYUZWZkEtZWxlYUUzbFFKVTNkSWNkcVFOSUpGbFh4MXAzM0ZWem83TjFEZUVFVGRsWE9RRzFaQTdhYlhkaUlOV3QzdWxVTzJiTnVlWDhWeVlObXNxVXJNRXI0d3JBaXN3T1EwT2JBQVZmc3FfSmMzTmc5NDk3MmNNNHp3ZGZoMTNKT0NpQXNiUHZrTllYdENoVi1qd0Nz?oc=5",
+   "publisher": "The National Law Review",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-30T08:53+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
    "title": "Nigeria: Gunmen Attack Herders in Plateau Community",
    "link": "https://allafrica.com/stories/202612290474.html",
    "publisher": "AllAfrica Agriculture",
@@ -226,6 +741,21 @@
    ],
    "published": "2026-12-30T05:56+09:00",
    "first_seen": "2026-12-30T11:12+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "Nakuru dispatches 620 bags of subsidised fertiliser to Molo farmers",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2NmUWcyTW1SVzlWZXR6dF9qXzhTeWF0d1JXYkdJT0IwcGlqOVVUSUFtbGR3SW9rdWJKWW5RTUVSRVhMZjY1TTVnSE5DTURxN0ZXSnJYWlNXeFVpMTB4V0RRamdibl9qcGdad0tjOW9Md3hCVmw2QmRwa05TOWd4azZBNWN4ZUttSzd3X3ZVQkdvWnlGRE8yUG0wYzM?oc=5",
+   "publisher": "Kenya News Agency",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "general"
+   ],
+   "published": "2026-12-30T02:43+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
    "lang": "en",
    "area": "africa"
   },
@@ -714,6 +1244,21 @@
    "first_seen": "2026-12-30T11:12+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "AgTech in Chile: Where to invest to improve producer margins",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE42WEZKeXp2NU1TNC1fYTZ4c0FETzV6RDA2WU9VSkdwYU1DYUstaU9LVkVEM0hfdHhDZWZVUUZjVGFnQ0o5Q3RNYlpIOEcxVE9Qdnl1Y1hSbWtRZm85dlpiNEtaYXhUZXg3VDVoU0xaQm_SAYABQVVfeXFMT3pWaENFT09kRXdtVktJTnV4bnZtR2gybFY1Tm45cDFVVEFkeXpjSUljTXgwc1JDSW1kQ3dBX2xtME93SzhLTDcwc2w3dmdieGM5Y3V3ejJBZ0NIZnhMMmtxam50Rzk1S2puRzVDZ2N1Yy1QRW5UaV84djdEa0lPbmI?oc=5",
+   "publisher": "InvestChile",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-29T00:04+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "Dairy Throwback: Inside Waterford’s award-winning farm",
@@ -1550,6 +2095,21 @@
    "area": "overseas"
   },
   {
+   "title": "佐々木畜産株式会社 代表取締役社長 佐々木章哲氏～２０２７トップインタビュー【先読み新年号】",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxcXRWMW1teTJvNW1PdFp6RVEtb2psQ3htZlNHdVAyUWY2SlJHM1hfajgtZnJCY0NJMVNJc0pwUG1fTVlfYmFwems1U2VRel9sRG9PbXk5WG4teHlUbTBfQi1YSGlWZw?oc=5",
+   "publisher": "十勝毎日新聞",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-26T17:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
    "title": "Monaghan teen devises wireless camera system to eliminate blind spots",
    "link": "https://www.agriland.ie/farming-news/monaghan-teen-devises-wireless-camera-system-to-eliminate-blind-spots/",
    "publisher": "Agriland",
@@ -1623,6 +2183,22 @@
    "first_seen": "2026-12-27T10:01+09:00",
    "lang": "ja",
    "area": "japan"
+  },
+  {
+   "title": "Taiwan-Made Smart Farming Machines Advance Livestock Automation",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRTVNS2QyamJueG92cVZTaXZ4czAyMGZOa0hXNzlYNzZmemJLSlpDdkF4Z3Q0WmtJYlMtc21ZM2lZZmc1TEFyRXlEZmNyUzRJdll6bkpva2g4UlNvVTRoLXFPVFJqRjJRN2wtc184LWZIaDRYc0VlZDA4S3huaDM0VG14ZG45Y0hYWGFrQjQ3RFliclBwN05yQVR4a0xmUVl3RVZ2azlTZGp0ak5XNWcyQ2Z3VFh3b29SUE01VHpzNFN5TVF0TDNYMnFn?oc=5",
+   "publisher": "Industrial Technology Research Institute",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "dairy",
+    "smart"
+   ],
+   "published": "2026-12-26T10:33+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
   },
   {
    "title": "資金繰り悪化に代表者の高齢化が重なり事業停止 酪農を手がける「ティーアンドケー・ファーム」が破産手続き開始決定 負債約3200万円 北海道根室市",
@@ -1988,6 +2564,21 @@
    "first_seen": "2026-12-26T10:44+09:00",
    "lang": "en",
    "area": "africa"
+  },
+  {
+   "title": "（お知らせ）北海道産牛乳乳製品の消費拡大について",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sMXh6MjNIVW9FNGhyVGJuSUxnVHFab2VURVBfV1pKcThWVXdILXFYZXJRSHNWTG5KckI0M3lUY1dENVhqbUZRRTBJOUxoaFFISzRzVlBzNzVoVm91WlpwVElBMFFpcFp4MDRvRG9sVnlWcEdCaFlMQzdn?oc=5",
+   "publisher": "北海道のホームページ",
+   "via": "Google ニュース「酪農」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy"
+   ],
+   "published": "2026-12-25T17:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "ja",
+   "area": "japan"
   },
   {
    "title": "[ITmedia PC USER] ASUSがROGブランド20周年記念のフルタワーゲーミングPC「ROG G1000 Edition 20」を発表 220万円を想定",
@@ -6029,6 +6620,21 @@
    "area": "overseas"
   },
   {
+   "title": "The future of farming: Building an agtech center in the heart of the Bluegrass State",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaC1GU3lISzgybEg4NXF6VjloaC1IZW1NeFMxM00xZ3AtT3JycFFBRW1xTDR3bUU5czNUSmoyRUdkaTJPMExid1hBaDZSTVhDZXN2cE8xcVY5LWpNM3RYVkMxZklha3BCdWxxVWRoRDNBYk5aQmZRN2h3cmlHdmhPTk5kQUFXNFJmMjhUZUdsVzlkRFVDTXpjbkFMU1NuOXQ1Y3EtS1VtSEFHanBRdlNkb2NKVUVKZDBfdnc?oc=5",
+   "publisher": "TechRepublic",
+   "via": "Google News \"smart farming\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-21T17:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
    "title": "「GIS Day in Hokkaido 2026」開催のお知らせ - 酪農学園大学",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sQWdrcEpONHJWSTBhSmRBUXlhNmMxbURST2FQVVpsVkwtN2ZKRE9wazROVjczUDRkem9j?oc=5",
    "publisher": "Howl.link",
@@ -7780,6 +8386,21 @@
    ],
    "published": "2026-12-18T20:53+09:00",
    "first_seen": "2026-12-19T09:53+09:00",
+   "lang": "en",
+   "area": "africa"
+  },
+  {
+   "title": "From data gaps to digital transformation: How KIAMIS is reshaping agriculture in Kenya",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLUhGcHNDZU13c0JIMGVCOHBreFhBX2hHd1RKSHItVjV5a0ZiN0Y5QjlqNWljcDlVWnlxcUZTVmYzYklRcmJtT3ZIRF9XNVFyYXlsWnpfd0VUcy1rS1FXa191dkNxdUx0WHNuSTJBRy13VlVpNGpqaXNHTjZNT2REUUJici1QVnpSME5tRGZCYzNZQ2o4Q3RkS0RNX1RjX3FXaTZCSDhGdDZKNWJZRXdVUlVMLUVXNEMzb0ZCODVqQ2F6NDFWaXI2THJqSi1XYUZmSS1TUTBtYw?oc=5",
+   "publisher": "Food and Agriculture Organization",
+   "via": "Google News Kenya",
+   "region": "africa",
+   "snippet": "",
+   "cats": [
+    "smart"
+   ],
+   "published": "2026-12-18T20:29+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
    "lang": "en",
    "area": "africa"
   },
@@ -10883,6 +11504,22 @@
    ],
    "published": "2026-12-16T17:00+09:00",
    "first_seen": "2026-12-23T10:43+09:00",
+   "lang": "ja",
+   "area": "japan"
+  },
+  {
+   "title": "畜産に関する情報：北陸農政局",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBEdTY3TmY4OGdtR0RnazZHdEYwTlhFVkZxTjY0RDZiU0ZldnNxdTBPQmFkeHlkMVFIdm9HYlJEMnBNcTZhTnR1VzJCZUstYWZoZmc0MzRiTk9UdjViN2Fadmp4V2dUNFlFYkE?oc=5",
+   "publisher": "農林水産省",
+   "via": "Google ニュース「農業のセミナー」",
+   "region": "jp",
+   "snippet": "",
+   "cats": [
+    "dairy",
+    "event"
+   ],
+   "published": "2026-12-16T17:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
    "lang": "ja",
    "area": "japan"
   },
@@ -24517,6 +25154,21 @@
    "area": "japan"
   },
   {
+   "title": "Škoda links connected cars to smart home energy systems through Homey",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUVpWEJlcEJwYTEzY2g1ZWdIc2x1T2cwbjFJTkJwR2dVMDQxU2daeWViZmNJQXRXRWU2NHJMWXhNdnIxZVhQbHhNYXdzb2cyeVFuU0RxM0Q0d3F1aGxNb1FHWGx2X0VpbWZvSFdEZXdFbC1QQ2t5NzdCbXhaZjNEZVQ4NW9IN2c0OVBlbHVpUVpnaE5sRG5NMHJPMVVoelY5Y3BsNFRWWFdEMVhQWXQ4dVlWbE9xSnprSVE?oc=5",
+   "publisher": "IOT Insider",
+   "via": "Google News \"farm IoT\"",
+   "region": "world",
+   "snippet": "",
+   "cats": [
+    "iot"
+   ],
+   "published": "2026-12-03T17:00+09:00",
+   "first_seen": "2026-12-31T10:55+09:00",
+   "lang": "en",
+   "area": "overseas"
+  },
+  {
    "title": "牛乳販売店を次世代に、東乳商が事業承継セミナー",
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBNSkNWRVgzd2g1SWpzYWZ2UlkyZGw3cGZZSGRlMXZndF9iTkhnTEw5S1JDUjlSM2xpdkNxQ0JOYlAtU1RBSXVkV1RTbXo?oc=5",
    "publisher": "酪農乳業速報",
@@ -27597,1494 +28249,6 @@
    "first_seen": "2026-12-01T20:48+09:00",
    "lang": "ja",
    "area": "japan"
-  },
-  {
-   "title": "ＡＩ農業特区が始動 “十勝から農業変える” 規制改革で未来切り開く│",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1MlY0UW9MS1gyXzFKZTB6LXBWLWQ1QU11d0dkZXF5WkxnU2JHSTZGMkt1eVBuTEJmeXBST1NYSzdQRDBxOHFOMGZqcHJ2ZkhlTkR0UG5uaFF0WFk?oc=5",
-   "publisher": "www.nouson-n.com",
-   "via": "Google ニュース「農業 AI」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-12-01T10:03+09:00",
-   "first_seen": "2026-12-22T11:51+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Future Food Fund投資先の農業DXのテラスマイル社 Oisixへ青果の調達ニーズと収穫予測の分析サービス「ジャスタウェイ」を導入",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYk5wb2RrSkJHRUpIeDZETmFOeTU1TzAzR2F2dU1uUWlqV1JIRm1yM1ZvRU1JRDA3X0k1UWF6MFkzU3N2X2RYWTZ4bjVvY0Z0ZDBDdl80UFVEQVd2X0E?oc=5",
-   "publisher": "新潟日報",
-   "via": "Google ニュース「農業 AI」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-12-01T10:00+09:00",
-   "first_seen": "2026-12-02T20:12+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "野菜小売価格動向調査（令和8年11月）を掲載しました。",
-   "link": "https://vegetan.alic.go.jp/retail-price-trends/price-trend-survey.html",
-   "publisher": "農畜産業振興機構（ALIC）",
-   "via": "農畜産業振興機構（ALIC）",
-   "region": "jp",
-   "snippet": "野菜小売価格動向調査（令和8年11月）を掲載しました。",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-12-01T08:46+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "野菜の輸入動向 2026年10月速報レポートを掲載しました。",
-   "link": "https://vegetan.alic.go.jp/import-export-trends/latest-2.html",
-   "publisher": "農畜産業振興機構（ALIC）",
-   "via": "農畜産業振興機構（ALIC）",
-   "region": "jp",
-   "snippet": "野菜の輸入動向 2026年10月速報レポートを掲載しました。",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T08:45+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "埼玉県における高病原性鳥インフルエンザの疑似患畜の確認（国内6例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について",
-   "link": "https://www.maff.go.jp/j/press/syouan/douei/261201.html",
-   "publisher": "農林水産省 報道発表",
-   "via": "農林水産省 報道発表",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-12-01T08:30+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "新潟県における高病原性鳥インフルエンザの疑似患畜の確認（国内5例目）及び「農林水産省鳥インフルエンザ防疫対策本部」の持ち回り開催について",
-   "link": "https://www.maff.go.jp/j/press/syouan/douei/261201_1.html",
-   "publisher": "農林水産省 報道発表",
-   "via": "農林水産省 報道発表",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-12-01T08:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "【マンガ】やりなおし農家はじめ君《第58話》スマート農業機械の失敗しない選び方",
-   "link": "https://agri.mynavi.jp/2026_12_01_616352/",
-   "publisher": "マイナビ農業",
-   "via": "マイナビ農業",
-   "region": "jp",
-   "snippet": "過去の失敗が脳裏をよぎり、青ざめた表情で展示会場を後にした主人公・はじめ。帰宅後に自らの営農環境を改めて分析すると、やはり「今のうちには宝の持ち腐れ」という結論に達するのだった。補助金の誘惑を振り切り、本当に必要な投資を見極めるはじめの決断を追った。",
-   "cats": [
-    "smart",
-    "policy",
-    "event"
-   ],
-   "published": "2026-12-01T07:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "新規就農からの挑戦 渡部牧場・渡部将史さん（北海道） ＪＡ全農酪農経営体験発表会から",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ETmd0QTNyaEtaVzFsaHZBamlpVDNZWUxtNV9KbHJVTUdXd3ZYQW01WVNoaUNjQUJQSjNWaU5BSElKMzFOTW1KRHRYRlU1ZnY5aGpybjVxUjIzOVZRWmppVlpCXzQ?oc=5",
-   "publisher": "JAcom 農業協同組合新聞",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T06:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "東亜工業、ユニットハウス倍増 開発-生産一貫体制",
-   "link": "https://www.nikkan.co.jp/articles/view/798430",
-   "publisher": "日刊工業新聞",
-   "via": "日刊工業新聞",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "iot"
-   ],
-   "published": "2026-12-01T05:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "マゼックス、農業用ドローン 購入時に充電池",
-   "link": "https://www.nikkan.co.jp/articles/view/798477",
-   "publisher": "日刊工業新聞",
-   "via": "日刊工業新聞",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-12-01T05:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "山洋電気、JAXAから感謝状",
-   "link": "https://www.nikkan.co.jp/articles/view/798508",
-   "publisher": "日刊工業新聞",
-   "via": "日刊工業新聞",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "iot"
-   ],
-   "published": "2026-12-01T05:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "JAXA、「22形態」完全民間移行 「H3」技術確立で決断",
-   "link": "https://www.nikkan.co.jp/articles/view/798511",
-   "publisher": "日刊工業新聞",
-   "via": "日刊工業新聞",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "iot"
-   ],
-   "published": "2026-12-01T05:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "児童に「スマート農業」実演 トラクターやコンバイン自動運転 赤磐で中四国クボタとファーム安井",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05S1hodlFrcjRSNkZxeC04UXB5ZHp0d2NyZWRHVVp4VUNFN2htQ2VsM2lpMWFDcmhPcEMwNVNJNDJmZjdNc2k3YzJQaG5ZTVdzV084Q2N1UTRlelMwYUZSU2lBUDh5MzIwTlE?oc=5",
-   "publisher": "山陽新聞",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-12-01T05:00+09:00",
-   "first_seen": "2026-12-04T19:48+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "埼玉県スマート農業技術実演・展示会 出展28社、来場339人で盛況│",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TVFMcVZMT2I1Yll2WXE4dnJLWGFCa1VvTlhRZ3Z5OEhDSi1yMmh4WmU1ZlllQzYxNERVTUdTOGdZMWxYbW1tOEFRZWEtMkdscTdjREluN3JJMHM?oc=5",
-   "publisher": "農村ニュース",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "event"
-   ],
-   "published": "2026-12-01T04:45+09:00",
-   "first_seen": "2026-12-03T02:00+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "【動画】松岡昌宏、北海道牛乳の思い出や酪農家への思いを語る 「ミルクランド北海道」新CM＋インタビュー",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE52ek9tY2hUUFR3bHA0dU9ybG1WNlRYb3JVRTg3NjA0VV8xdjY4N2VDREwzX2NTZDJFb0JVRkZJekFwSHVZNFdaMy1pX3dkZ00zZ3VOekpBQQ?oc=5",
-   "publisher": "Mantan Web",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T04:15+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "ミルクランド北海道、松岡さん起用の新CM",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjMW90UnJTUnJnSnVjREx4bXhlWUNyeU5uSHpac2QycWEtWnZ2eDU4bkxPWkRBZlVDNW8wTmFTN1pGYlVjeGp4dklTOGI?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T04:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "松岡昌宏さんがラジオブースから北海道牛乳の思い出や酪農家への思いを語る、ミルクランド北海道 新CMが12日1日（火）公開。さらに、豪華賞品が当たる牛乳白書キャンペーンも同時スタート！",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84SFg4LXk0c3RyMWpOdWhIcGdiNVoyMjM5T0h1WmQyVTl6VW9yaTQyZ3JiSzhhVW8weWZBdDkzN3VMWkNxRWl5UkZjVkU2NUo1SUUyai0wLU1QNm5kc0Jwa1VNc0wwOTdLcVE?oc=5",
-   "publisher": "PR TIMES",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-12-01T04:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "松岡昌宏、ホクレン新CM出演 ラジオブースで北海道牛乳の思い出や酪農家への思いを語る",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wbVNEZDhlXzB6WHliY0NvV2NONEktWFVmeEZjdDdrSVRoczFJcW1iYTRVLW10RlJWd0VuTTRjVmxtRXN3OGZGRlYtWERkWGxlRDNoTlNZdUhTU0JlLU9v?oc=5",
-   "publisher": "ライブドアニュース",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T04:00+09:00",
-   "first_seen": "2026-12-01T20:48+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "What is the outlook for incomes on cattle farms next year?",
-   "link": "https://www.agriland.ie/farming-news/what-is-the-outlook-for-incomes-on-cattle-farms-next-year/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Incomes on the country’s suckler farms are set to decrease further in 2027, according to a new report from Teagasc. The latest Annual Review and Outlook report published today (Monday, November 30) shows that average family farm incomes fell on Irish cattle farms in 2026 as the sector faced renewed…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T03:15+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "South Africa: Nelson Mandela Bay's Hunger Crisis Deepens As More Families Struggle to Feed Children",
-   "link": "https://allafrica.com/stories/202611300565.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Daily Maverick] Rising unemployment and the soaring cost of living are pushing more Nelson Mandela Bay families into food insecurity. Estelle's Buckets of Nutrition is helping feed vulnerable children -- and readers can help.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T02:58+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Seed industry wants farm bill completed before Congress adjourns",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmVFVDlVZFoyVWNjT0J5RFNFaVU3OU5DVGs4dWZUU3FBQlBSV29MeEJlVzlQNHRxdkxONzhqY0VGRTZYVkJGZWtQMmFSRHFXYVV6djNFMDU5S0JYVk81VjBhYnMyRmZmaWhLMll3U2ljZFMxa3VtMzMxUzRuQ01vNXVPZE9FcW1SblR2ZVVyTFFucEczTDlNcG95LTJjWTBo?oc=5",
-   "publisher": "Brownfield Ag News",
-   "via": "Google News \"ag events\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "event"
-   ],
-   "published": "2026-12-01T02:49+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Irish dairy farm incomes to plunge 48% in 2026 as milk prices fall",
-   "link": "https://www.dairyreporter.com/Article/2026/11/30/irish-dairy-farm-incomes-to-plunge-48-in-2026-as-milk-prices-fall/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "Dairy farms in Ireland are estimated to see an income drop of 48% in 2026 compared to 2025 due to higher production costs and lower milk prices, according to the latest analysis.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T02:29+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "desc_checked": true
-  },
-  {
-   "title": "Uganda: Nonda Takes Premium Ugandan Coffee to Kalerwe, Targets Everyday Consumers",
-   "link": "https://allafrica.com/stories/202611300487.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Nile Post] Nonda Coffee is stepping up efforts to grow domestic coffee consumption by taking locally produced premium coffee closer to ordinary consumers, with a market activation in Kalerwe aimed at challenging perceptions that coffee is expensive and difficult to prepare.",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-12-01T02:17+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "農業・畜産の展示会「AGTS農業展 in 群馬」が12月9日～11日にGメッセ群馬で開催",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xNjJYWDVJYUJ0cWxzeWZKTVFHbVRZYVZTaDA0RHY0YW0yUlNHS2FjR01xMXFGb19zcU9YN25QcU5uZHhZRHMzSFdVRQ?oc=5",
-   "publisher": "農業とITの未来メディア",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "smart",
-    "event"
-   ],
-   "published": "2026-12-01T02:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "松岡昌宏が北海道牛乳を語る「ミルクランド北海道」新CM公開 ホクレン",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01c2RFdlVndG9UdHpSUEpNWUJ4WGRHQkNaeU50dTk2cDhMU3dJeHF2ckgwNDVNSGcxQXV5NlVKTXRDVHk1M2Mzd0l1NGptR1R3MWRHa3ZJX1RLMk0tT3VndHcyZG8?oc=5",
-   "publisher": "JAcom 農業協同組合新聞",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T02:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "ASSOCHAM AgriTech Summit: Shivraj Singh Chouhan Calls for AI and Integrated Farming",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORUFmQk9DZkVJaV95czFRelVwVkFUekU1YkZoZk5XZlRzakRWNjZ6WW9TSXVqNzRrSjZSQlFIMTBSVTRsc1Q3c3A2MW5VV2QtUmw4RlN1SjFEUm1YZkVzVkNYVFJYLUpGTnVmV1lBVlk1Ny1IMlBNZlE2cGMtU1pHNHRKNDR3enNfZy1kSjc5Yk9tZEVJWnY4LXBpVGxXVWo2Vlc3WmR4R3dlM3plTjh4SWNjb3k0dUNJclY2UDhOQWd1Q1VYamtkVkFmbw?oc=5",
-   "publisher": "Global Agriculture",
-   "via": "Google News \"ag events\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "event"
-   ],
-   "published": "2026-12-01T01:54+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "How George Lucas’ sheep inspired an ICU nurse to change livestock management",
-   "link": "https://agfundernews.com/how-george-lucas-sheep-inspired-an-icu-nurse-to-change-livestock-management",
-   "publisher": "AgFunderNews",
-   "via": "AgFunderNews",
-   "region": "world",
-   "snippet": "LivestockDoc is \"an AI-supported care assistant\" built to address the widespread shortage of livestock and food-animal veterinarians.",
-   "cats": [
-    "dairy",
-    "smart"
-   ],
-   "published": "2026-12-01T01:35+09:00",
-   "first_seen": "2026-12-01T20:48+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Astral Aviation, Zeal Global launch twice-weekly Navi Mumbai-Nairobi freighter service",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ2gxMTJVdUNYNkVzTHl4SVZjQUFVTkpraHZKWndzbkFkZF9lSVh2anI3ZWI1NkZsOUd6dVE3Y2dFcDl2ck00NW5xUTdCMlgwSmVtTU1YUk1aRk8tcHZ5Vmo3Z2ZNenZWMDRIdUlSb3VFMmF4MHo2TFBxSEI5UWkxc0pIS0k5emxDNVJwUHljMFBnbUVHUVlONmFKOGg4Q3hJb3Fnc2JDTFdRWVp1RFRaZVNzRkJ6TEdEUUE?oc=5",
-   "publisher": "Food Business Middle East & Africa",
-   "via": "Google News Africa ag events",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "event"
-   ],
-   "published": "2026-12-01T01:29+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "北海道産生乳100%「6Pチーズ 酪農大地の恵み」数量限定発売 雪印メグミルク",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzRzRDQ2xfbllRUWh2eWpEU012a1I5eGxUYWZuZnY5X3B3NGRHRmxnSjdaanp1UV84U0w0V0JOc2hmcFFaa0w1c21YLTdWM2lGQ2NZdVZ2SHVuaHlpQzBRdWlJUDY?oc=5",
-   "publisher": "JAcom 農業協同組合新聞",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-12-01T00:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Coca-Cola HBC completes US$2.6B acquisition of 75% stake in CCBA",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGsxZXNUWGFYLW5PNzlCbXVxWXllaWxwdm1QTF9Jd3BHYUp1RzAtUzNBVUh5WVJWRnVoeUNoZ3h1dWhHZ1JaUkhWaXNBakpYblhXN1lYNklWdloxRXZFRWVBcU5ORmxBZFl1dlllY19UR2JQNGhIVURaUmpaRHZHM0dCY1liQ28tWm0xT1JZSW9uV0I4U3FRekl3aw?oc=5",
-   "publisher": "Food Business Middle East & Africa",
-   "via": "Google News Africa ag events",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "event"
-   ],
-   "published": "2026-11-30T23:09+09:00",
-   "first_seen": "2026-12-02T20:36+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Ceres AI eyes 30% revenue growth, hires new CEO to tackle ag’s ‘last mile’ AI challenge",
-   "link": "https://agfundernews.com/ceres-ai-eyes-30-revenue-growth-hires-new-ceo-to-tackle-ags-last-mile-ai-challenge",
-   "publisher": "AgFunderNews",
-   "via": "AgFunderNews",
-   "region": "world",
-   "snippet": "Once you crack the code on \"last-mile AI,\" it'll be an \"exponential curve and I think over the next 12-24 months, things are going to change pretty dramatically,\" says Ceres AI chairman Krishna Gupta.",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T23:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Pre-Apprenticeship Program offers Technical College HS students a pathway to AgTech careers",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0YW0ySWc1Y0Zyb05UelU2blFFUk9iZ0FCOXRhSUtJS2t3d2xzb09hSkVBUzJLVEM1YXdUSHU2NUJwSnhNa041c2YxQnpUOWhKd1E?oc=5",
-   "publisher": "The Unionville Times",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T22:54+09:00",
-   "first_seen": "2026-12-01T20:48+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Factory quotes: Where are beef price offers heading this December?",
-   "link": "https://www.agriland.ie/farming-news/factory-quotes-where-are-beef-price-offers-heading-this-december/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "This week’s factory quotes sees beef price offers heading into December looking steady at best. There is not a lot of real positive sentiment from procurement staff on the trade currently but no real talk of imminent price cuts to prime cattle either. Cow prices have eased again in some cases also a…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T22:45+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Outlook 2027: Dairy farm incomes set to average €105,000 in 2027",
-   "link": "https://www.agriland.ie/farming-news/outlook-2027-dairy-farm-incomes-set-to-average-e105000-in-2027/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "The average dairy farm income is forecast to rise by 30% to €105,000 in 2027, following a sharp drop in incomes this year, according to a new report. The latest Annual Review and Outlook published today (Monday, November 30) by Teagasc shows that the average income on dairy farms is estimated to be…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T22:15+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Farm credit: What German village can teach Kenya",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYnpFaDNrV0FsRGxZTWs3MVRudWk1dmRZajdzYTYtY1JUYllJLWVzV3M2ekg4NFcxYko4eGtEbmllV3d3d3VrWjVEUkZ4NlJFNXJqUkc1eGthak9PR1RXc0JxeWtNTjl5MEpPQkp5NzJPTkpUSm1PZnVTQ3ZleVA4enNFY0k2amxka1hBRVdyazZ1NTIwblctN3ZDdlB5bzdXMzdBU0hXc2tlR0p1aV9VVF9GWElzMlZNOVk1c0NUSQ?oc=5",
-   "publisher": "Business Daily",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T22:15+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Vol. 125 From Early Passion to AgTech Innovation: Building Digital Solutions for a Sustainable Future",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pU0VrWjdGUEhydXFGTndZTEJlV0ZHeXBIcG44SEFKNlJfcnpBSHBSbXEzT1FWekNSb3h2S1luMm4zdEpWRzBSazRiSW1TVkFLLTU1VFZySnVtSHh2?oc=5",
-   "publisher": "green carbon",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T22:00+09:00",
-   "first_seen": "2026-12-01T20:48+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Over €4m in payments begin under Dairy Beef Weighing Scheme",
-   "link": "https://www.agriland.ie/farming-news/over-e4m-in-payments-begin-under-dairy-beef-weighing-scheme/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Over €4.1 million in payments have today (Monday, November 30) begun to issue to farmers under the National Dairy Beef Weighing Scheme 2026. In total, payments will be issued to some 8,470 participating farmers for a total of 205,461 calves. Under the scheme, farmers were required to weigh eligible…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T21:53+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "NSF AgTech Engine Names Seven North Dakota AgTech Champion Communities",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV0NKY29qRlVHYXdMR3g2cTJBUXhDbkI2Vk5HZTh4VzlnZmtES1JiWkRqYkxRdXAxUzF5TUhwSE54T3VSc1VkOGNEOWJNazFxVmtVc0JNb1B1YkFab1NHNG1fTlhhQUN1OGlYeGFNTWRYdGNjenpyRkFhU3NWeVRwY2hxblM5cV9wUWhWNzBya0NjM1dVYlJPYVZGSWVqZ2Z0bldOZEZGbVBqc0duT0ZTcndaT2ItT0U?oc=5",
-   "publisher": "American Ag Network",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T21:52+09:00",
-   "first_seen": "2026-12-01T20:48+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "VIV Asia 2027 Spotlights Aquaculture with Dedicated Pavilion and Expert Conference",
-   "link": "https://farmersreviewafrica.com/viv-asia-2027-spotlights-aquaculture-with-dedicated-pavilion-and-expert-conference/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "The dedicated Aquatic Pavilion brings together solutions across fish and shrimp production, complemented by an expert-led conference on 9 March. The Aquatic Pavilion will return to VIV Asia 2027, taking place on 10–12 March at IMPACT, Bangkok, bringing together companies and expertise from across th…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T21:47+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Orffa strengthens Feed Efficiency expertise with Professor Yuwares Ruangpanit",
-   "link": "https://farmersreviewafrica.com/orffa-strengthens-feed-efficiency-expertise-with-professor-yuwares-ruangpanit/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "Breda, the Netherlands – Orffa is pleased to welcome Associate Professor Yuwares Ruangpanit of Kasetsart University, Thailand, to its Scientific Advisory Board (SAB). With extensive expertise in animal nutrition, poultry nutrition, feed efficiency and feed additives, Professor Ruangpanit brings a va…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T21:24+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Fonterra appoints Ronald Kumar as chief financial officer",
-   "link": "https://www.dairyreporter.com/Article/2026/11/30/fonterra-appoints-ronald-kumar-as-chief-financial-officer/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "Fonterra, the New Zealand co-operative, which is owned and supplied by around 8,000 farms, has recruited Ronald Kumar as its new Chief Financial Officer.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T21:20+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "desc_checked": true
-  },
-  {
-   "title": "「道南酪農プチサミット2026」が初開催されました。：北海道農政事務所",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tUkpPTkNfLWV3ZkhkNHhtUFpVYmlyY2djUTIzYmxySE5hejhXUjFvdkxCMDVoeUp6NG5FZjlVdkdsdWM1T20xMVlfZXhTdzlZOXByR0NlSG95MzlRNFhBZEtLMXY4ZFFCa1JDdWZPbGl5TDZFbnp2el9ZZw?oc=5",
-   "publisher": "農林水産省",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "event"
-   ],
-   "published": "2026-11-30T21:19+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "AWL Agri Business revenue rises 26% to US$240.3M in Q2 FY27",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHByUnhXM19KQ3luTGV5b1llTEs4UUs0RlZEcjg3dXk1UzNpRmhXTE9qQlE2VTZsUWdpbHZFcWhGcEFJQ1d5dkVBSWZqdnp1TllFLTQxWHdBemRNTVItczV4ZjVfS2ViWlBhcnpEWXlxZk04Q08tdHlzbk9jdU01d1J4VHJOVXl0T3pyb0Q2b2YzaUhn?oc=5",
-   "publisher": "Food Business Middle East & Africa",
-   "via": "Google News Africa ag events",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "event"
-   ],
-   "published": "2026-11-30T21:18+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Ashleigh Farms takes top honours at FBD Pig Farming Awards",
-   "link": "https://www.agriland.ie/farming-news/ashleigh-farms-takes-top-honours-at-fbd-pig-farming-awards/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Ashleigh Farms based in Co. Waterford took the top accolade at the inaugural FBD Pig Farming Awards 2026. The awards recognise outstanding achievements across pig production, animal welfare, environmental sustainability and industry leadership. Along with highlighting individuals and businesses sett…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T21:15+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "【日本の食を支える北海道の畜産・酪農】昨日11/29(日)、自民党畜産・酪農対策委員会の北海道...",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5dF9WbEI0YU5tWFhMWHNMcTduOWhjZ1h3cHFYdlB6VjRVNXl1WF9vWkl5Rzc2ZjV5MnlpQUxSenViMGJJdVFkaF9wOEsxX0Y2S3RGeUt5UzRNTGw3VHc?oc=5",
-   "publisher": "選挙ドットコム",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T20:43+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Outlook 2027: Milk price forecast to rise by 10%",
-   "link": "https://www.agriland.ie/farming-news/outlook-2027-milk-price-forecast-to-rise-by-10/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Milk price looks set to increase by about 10% next year, even though grass growth in 2026 was below the five-year average. The growth was hindered by periods of unfavourable spring and summer weather. That’s according to the latest Annual Review and Outlook published by Teagasc today (Monday, Novemb…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T20:05+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "酪農場の雨水管理でスラリーコストを削減 - ニュースと統計",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRjVUOWtvYUZXRTl6ckNWWWRGaVB5Q21DT0c1eHJpR2xTMlpGaVdueUc0bk91VU9HcmdsOXlHWXRiSEd5Ui1wTUZzV0RFTVJWcExTSjdGM1hwMWhCbVVsWTNIYUxOYzhPUEdoWUthVXZxWjJzZUlUTXhOS2RnVU0tUjhsdDNVcW96Ul9wOC1HWQ?oc=5",
-   "publisher": "IndexBox",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-11-30T20:01+09:00",
-   "first_seen": "2026-12-02T20:12+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Sauder’s Eggs rolls out ‘ethically hatched’ eggs as in-ovo sexing gains traction in US",
-   "link": "https://agfundernews.com/sauders-eggs-rolls-out-ethically-hatched-eggs-as-in-ovo-sexing-gains-traction-in-us",
-   "publisher": "AgFunderNews",
-   "via": "AgFunderNews",
-   "region": "world",
-   "snippet": "\"I do think in the premium space in ovo sexing will become basically mandatory,\" says Sauder's Eggs CEO Mark Sauder.",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T20:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "UK agtech BugBiome raises £2.5m to advance microbial insecticides",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQXROaENmOXh3QnZNcGVpd0hXdHFieFU1TzFCd0RTRm4wcGJEZ0I3NjRpQ1ZqV19rREljM2hBYTZxczVrMmxaZVpoS2dINENWUGtKTGd3TzFLSzFPQWgwTXJyMjhzUjluUjNTalg0RnVldHRDbW93RE1kTEsyNHhuUEt4djVHQmRYQWdNM0dFNDYzZzVXaEJsZWN0OTFPT2NKSHdBUXdpTQ?oc=5",
-   "publisher": "Business Weekly",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T19:55+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "GB dairy farms face winter margin squeeze as costs rise and milk prices fall",
-   "link": "https://www.dairyreporter.com/Article/2026/11/30/gb-dairy-farms-face-winter-margin-squeeze-as-costs-rise-and-milk-prices-fall/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "DairyReporter",
-   "via": "DairyReporter",
-   "region": "world",
-   "snippet": "Rising input costs, falling milk prices and widening contract differentials are set to squeeze Great Britain (GB) dairy farm margins this winter, according to new analysis.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T19:40+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "desc_checked": true
-  },
-  {
-   "title": "Ruto Warns Sugar Importers as Kenya Targets End of Sugar Imports by 2028",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczluLWl6SHZJamdFZzRWYm9IRXRGdk51UGw0YnJZZUlydUFqQmt6OGVOTnpXRXdab3Y0a3ItMm5TVDZvSnpLTWlEUWpCSHpDX1Y5dl9Lc1RSNHpSLUl6blJ6Vy1RZk1iMktrc2N3ek5yWGtzdmJxS2h1cXRCT0NEMGtnMUFOeXJlbTc0UGRFRkpSS1lrMjNxWkMxMHlaUFNTaHZDbg?oc=5",
-   "publisher": "Dawan Africa",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T19:30+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Solidaridad Breaks New Ground with Biochar Carbon Credits in Zambia",
-   "link": "https://farmersreviewafrica.com/solidaridad-breaks-new-ground-with-biochar-carbon-credits-in-zambia/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "Solidaridad has reached a major milestone in Southern Africa with the successful first issuance of Carbon Dioxide Removal Certificates (CDRCs) through a biochar project in Zambia. Issued through the Carbon Standards International (Global C-Sink Registry) under the Pathways to Prosperity (P2P) progra…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T19:24+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Chasing the Sun: CITROËN Brings the Legendary Croisière Verte Story to the Screen",
-   "link": "https://farmersreviewafrica.com/chasing-the-sun-citroen-brings-the-legendary-croisiere-verte-story-to-the-screen/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "The world première of “Chasing the Sun -The Story of the Croisière Verte” by Emmy award winning filmmaker, Claudio von Planta’s has brought the story of an extraordinary African expedition to the world, while highlighting how Citroen’s electric mobility solutions can help meet the continent’s everyd…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T18:51+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Transformation must build businesses that can stand on their own",
-   "link": "https://farmersreviewafrica.com/transformation-must-build-businesses-that-can-stand-on-their-own/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "As the world marks International ESG Day, businesses have an opportunity to reflect on what meaningful transformation should achieve. In South Africa, where unemployment and economic inequality remain significant challenges, the answer must extend beyond compliance and reporting. It must be about cr…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T18:45+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "【累計販売10万袋突破】世界的なホエイ原料高騰に、日本の脱脂粉乳で挑む。ビーレジェンド、JA全農「ニッポンエール」と新",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kWTBSMXRDaEFDYnpNLW5iV3kyamJDMXFLZjRvcmJQS0tWRmdxbGlTTEhxdmNRUGZWUmczY01nRkFMd3pyZlhMRlloamlwQXFqTEwyal8xWjk2Z2hrZE5PY0Q3VTVaUUdH?oc=5",
-   "publisher": "ニコニコニュース",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T18:15+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "overseas"
-  },
-  {
-   "title": "ICMSA: Success of new SBCI loan depends on low interest rates",
-   "link": "https://www.agriland.ie/farming-news/icmsa-success-of-new-sbci-loan-depends-on-low-interest-rates/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "The success of a new loan open to farmers will be judged on keeping interest rates low, the Irish Creamery Milk Suppliers’ Association (ICMSA) has said. The government-backed Growth and Sustainability Loan Scheme, which is operated by the Strategic Banking Corporation of Ireland (SBCI) has been expa…",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-11-30T18:13+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Ruto declares war on traders exploiting loopholes to import sugar into Kenya",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVUJPTlF4R3pDaXlJNDNxMUtXTVNHNHRaRXVTWVhuaENJeWpkYTY5Y0NFTTJhU0YySFFEaVo1dEJZTW02RS1kMnpma3YtUXVsT1BRcVBUQkZfUTNnTzh0V01TTzVHZTFCSWJET3E1dFlxZmtIOFNhbEhnYU50MEpET1djRlFScFVWR2tySHhpR0xKd1Z0U2pQZzdWa2p0RDZ3cjYwX245VGxSNkJsUXJWZ0Y5c05YQlBi?oc=5",
-   "publisher": "The Eastleigh Voice",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T18:01+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "SUA Told to Take Research to Farmers and Focus on Productive Herds",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWEN2ZWY2bDJacXViMjdnckNiRTlsZHdPWlBkYmZqNUVNMGduVmJ4Z0UweHVmUXpWVHZrU0NFQ0UwNUdNNTg3allMOUtaNXVjYzNEQWM0S0JOTUlhM0RIMW9nTFB3WlJ3X2p3d0FXOFRCOG5UdjVNY3JtR1pxUnRfV2pkVThtSVZkVG1GYS04ZzRvV0l6aUZJdlJhaVF5T19YUlE?oc=5",
-   "publisher": "The Chanzo",
-   "via": "Google News Tanzania",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T17:45+09:00",
-   "first_seen": "2026-12-01T20:48+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "How to Invest in African Farmland Without Becoming a Farmer",
-   "link": "https://farmersreviewafrica.com/how-to-invest-in-african-farmland-without-becoming-a-farmer/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "Africa’s agricultural potential comes up in almost every conversation about frontier investing. Populations are growing, cities keep expanding, and much of the continent’s farmland is farmed well below what it could produce. The more difficult question to answer is: how does someone in Europe, Asia…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T17:44+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Vets warn Livestock Bill could undermine disease control, trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUTJlZG9mQUdzMy1xZUppeVdPY0lxVEVZZHhlbzhyVmpuOHUzaHlWaV9VbHBuMTVPMEY3ZVJOeWhLOElvd05SZ25ncVdONVZpNGlRRkxwSzNxU191NWw1RDlYbnk1ZVBfNE1GTktsTTI4OGdtWXJYcEg0SkdfMmVjS0cwQXhxVF9ERUhMZlIyWlVoSGVYZFNDUlFGNk5xTHc2RUZ0OUdIZXBWSHpxWkhtM1dPUG9nS0t1cTVKV1lXYw?oc=5",
-   "publisher": "The Standard",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T17:33+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "六甲バターが1月1日付で組織改正と人事異動",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rV2JkRzJzNk9Ydk5JMlJWQ0M0VENXeGowLVJ1YnN3ZFdXb0s1Q2hweEQtTmNsS040SmtxMTBMUklkTGFiMFFCcG5EMHA?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T17:28+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "FAO Eastern Africa charts priorities for climate-resilient agrifood systems",
-   "link": "https://farmersreviewafrica.com/fao-eastern-africa-charts-priorities-for-climate-resilient-agrifood-systems/",
-   "publisher": "Farmers Review Africa",
-   "via": "Farmers Review Africa",
-   "region": "africa",
-   "snippet": "FAO aligns Eastern Africa’s regional priorities on climate-resilient investment, anticipatory action and country-led solutions ahead of COP32. Strengthening climate resilience across Eastern Africa’s agrifood systems and translating commitments into practical investments and scalable solutions were…",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T17:22+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "減少する全国の酪農家戸数、9000戸割る",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mUm1iTWtjYTV0Q1BfUzF4MGQ2cVJrWWJmWDUzNDJoa1lIZTE3Mm1iQzdyZW9JZ1l1MjdsY2Nac0dFejdpWXhlbUtIQmE?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T17:19+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "10月の乳製品輸入量3％増、NCやホエイ拡大",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE93LVFKUEdsaVVsUllNa2JxUHp2ZlJ5cDRGRFVHZnllblZBRDh6c3Y4cHlDSWJ2X2xSMzBJYVJieS03Q2tUb2RsenhDMzM?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T17:15+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "補給金単価、算定見直しも検討・神田畜酪委員長",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9qbmgxVkRWU2pXSktjVzg3R2tDYXRKN21yTURUX3NFdWhsTE11WGtGdFlndTRjMGd6TTh5R0pQUGdKSGxFajR2VFRuSnA?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T17:11+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "生産過剰は「数字が独り歩き」、農水省釈明",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9jM2Jmd25VMk8xTHF0LV8yN0NaYXl4ZUczNWNyQVdaNEw1YWR6SUpwcjNDS2V0YWlWdmM5X0hLTE1BYVExVG1jR1k4dzU?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-11-30T17:08+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "地域住民との協議と会員向けワークショップでは、プロジェクトの概要説明、バリューチェーン開発の方向性の説明、そしてシンホー村の協同組合への農家の参加促進が行われた。",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbGZ0eU1wU1lBMnBTZXVpZjZ5WmdrQWhRZU5tQmNDWlFjUU1yR0k1bnBneFFrcTFkN0lRWjdxOElHUWxXTXN6N3BFRzhSRlgtelFBdVlfWFNFdTRORkZmc3ptbUtLeDExVko5WXhaV2lUZUJBaHZyZWRaTllyWU5RcnVyQXgxYWxqaW1XR1B3TEE0eHVXODZLYzM5WDJ5OWxBSXNIVFJJREc4YlAta2VjRWpNVWhpRTVoNTVEcG1sdWE1eFMxamZoNTRpR3RyVVA2WkFKZjA4UEkwTk5aLVdJQTFVTHZfejhUcGRzaDZ4OUhwU2VCMW5QblRCa3FxZ0hsRktmQlBibkVTMWlrdFdieDM4SWc?oc=5",
-   "publisher": "Vietnam.vn",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T17:00+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "From Sam Elliott to ChatGPT: Beef's new playbook for reaching Gen Z",
-   "link": "https://www.farmprogress.com/marketing/from-sam-elliott-to-chatgpt-beef-s-new-playbook-for-reaching-gen-z",
-   "publisher": "Farm Progress",
-   "via": "Farm Progress",
-   "region": "world",
-   "snippet": "Beef is still what’s for dinner — even if ChatGPT replaced Mom’s recipe book. Learn how the Kansas Beef Council cuts through the noise to keep beef on the dinner plate.",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T17:00+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "「ニッポンエール酪農応援プロジェクト」 ～共同開発商品を順次発売～ | お知らせ一覧 | ニッポンエール",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ealp6SEQtLXFCM2NaUVFLd1dOQUJJTnk1aWh4T2QtS3NOcXB3NHhXR1lLTWZWelhXQ1R6LTFYaGVzZld3OUJLZndkSjZ6YXJhTVYwZHExZy1FenplNHZsU2ZFeExxRVZCb01zZg?oc=5",
-   "publisher": "全農",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T17:00+09:00",
-   "first_seen": "2026-12-17T13:08+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "帯広国際農機展を1年延期・口蹄疫のため",
-   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5kTjFvd1BSYkNndmZHR2ZRUzdDSU1YNjdWZ01ITWlnZnBYNi1udlUtUXBMTnFDZXVoTnJSYUhucWcxOFU?oc=5",
-   "publisher": "農経しんぽう",
-   "via": "Google ニュース「農機の展示会」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "event"
-   ],
-   "published": "2026-11-30T17:00+09:00",
-   "first_seen": "2026-12-21T09:43+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "愛媛農機展か盛況／農林水産参観デーに協賛",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0wUDFjREZTdnNfTkVBanExbVozOFpFOEVQZ3lDYmRTeTFiS2ZTd0taTVdOTjZUZEhkY25ESHRjbWNpOWZ2?oc=5",
-   "publisher": "農経しんぽう",
-   "via": "Google ニュース「農機の展示会」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "event"
-   ],
-   "published": "2026-11-30T17:00+09:00",
-   "first_seen": "2026-12-22T11:51+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Correction for Roman et al., Modeling the global potential of smart farming innovations",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFazVHb0VLaWk2VVVWeHE4elFHdXRkNzJEdWRZTURKWDlFUnhyalhkMnVHS2Joc05QdGdJRlhncExVQzNkaG5HX1hHaDRxdmtRcS1IRWVQTWpzYlhU?oc=5",
-   "publisher": "PNAS",
-   "via": "Google News \"smart farming\"",
-   "region": "world",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T17:00+09:00",
-   "first_seen": "2026-12-28T10:41+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "Coffee regulations public participation starts in four towns",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUNIbUpMNXhIM1R6dUdGVkhzTTZrSFBDTkFmdmE2X0J6UXZWUnJTcGpqRXpETWlFbEl6MkNMSmM5S1czUHgwZlZPaUtpSW4zRldVUS1rOG9nVmw2VDRRdDdfc0xfMHNNTHRKUDlHSlVkUHZORVM2d1F6bU00MW9Dd2FrbUdOMjVkd1lVSmpYMHE?oc=5",
-   "publisher": "Sacco Review",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "policy",
-    "general"
-   ],
-   "published": "2026-11-30T16:43+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "デジタル技術と現代農業の深い融合を推進＝黒竜江省",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96QkNEaC1FcXJtNDcydDMxU2oyLWxzWkxIeGtTWFJZZHlIOEpFLUlNWlhKUjJBYWR4aS1xUWUtd1dtOFM4Sk9NRkptSUhDQTV6Q1pTV3F3cGcyWFZtQnBWZThiRE1GX28?oc=5",
-   "publisher": "Record China",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T16:40+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Kansas farmer weighs ROI before trusting new technology",
-   "link": "https://www.farmprogress.com/technology/kansas-farmer-weighs-roi-before-trusting-new-technology",
-   "publisher": "Farm Progress",
-   "via": "Farm Progress",
-   "region": "world",
-   "snippet": "Ag Tech on the Farm: Scott Gigstad prioritizes ROI and compatibility when adopting ag tech on his Kansas farm.",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T16:40+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "学校法人酪農学園 理事長 髙島英也客員教授による特別講義「変わるもの、変わらないもの〜変えるもの、変えてはいけないもの」を開講",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1NcjRKZXRUcEtwSHNuMy15bko2anBKbTZnaXJiZkg2c3pubWplTVBYeW5oYVBzb255SW05WTJSV1luN0pMZDJUOEtDZW5NLWpRMndJejVvZllHQlE1WWhHb0lzaHJQV3J0S1BOWEF3cG00YlpZNzZUMG93?oc=5",
-   "publisher": "NSGグループ",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T16:24+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "酪農家と高校生が交流、牛乳価値向上へ議論",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JVU9pWVBNbnY2dzdobXZ3eTlRTTEtSTFrTUUwMXdnQ1BGd1BJNll6UWJKa2NGWTFmTXNpSmMwaF9ZSC1PSXNETjYtU0s?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T16:00+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "「問い」の重要性を確認、酪農教育ファーム集会",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jbk14SUdMN0hSREFPMnBxT05iOFA0WnN4TnB2ekZrUUdoX2ZTWUMxRnJ4WUxmLUo0VkxjWVgxejQzLVdCQmZBQjF3d2I?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T16:00+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "交牧連、12月から牛乳不需要期の取り組み開始",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HdzVFZWhmNEVVbXFDVmhzX1RoRnRwWHZjbTRGUHV6Mkh5ZWhfdko2alo5ZzN3Ri1BRkNEQjBOWXpsSHotOVZEdmYtU0g?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T16:00+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "九州生乳販連が熊本地震の被災者に見舞金",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9US3hYTm5TVDBDQkswWTF3V2U3ZjJnaEl3UVBIRXBoMENqLTl4T3ktRlN3Tl92QVFjQ2xHYkV3QzNQdkFMY3ZLVUN4RW0?oc=5",
-   "publisher": "酪農乳業速報",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T16:00+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Nitrates derogation crucial for 7,000 Irish dairy farms",
-   "link": "https://www.agriland.ie/farming-news/improving-nitrogen-efficiency-key-to-retaining-nitrates-eerogation/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Nitrates derogation is fundamental to Ireland’s dairy sector, which accounted for exports amounting to €7.3 billion in 2025. Approximately 7,000 farms across the island of Ireland make use of nitrates derogation. That means 50% of Irish dairy farms are stocked at more than the 170kg of Nitrogen (N)/…",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T15:15+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "デジタル技術と現代農業の深い融合を推進 中国黒竜江省",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FMDQ5V2dRMUNrRFBhRzhjZW9neTdSS2h3elhsTkNQTHl2R3ZGSm9XU2pHZ2xIdjRnQUlUNUI3OGtyUzNUQ1B5bU9TUUR3bThuNF9sbVlJdzhCeWQ0TnVF?oc=5",
-   "publisher": "ライブドアニュース",
-   "via": "Google ニュース「スマート農業」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T15:06+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "overseas"
-  },
-  {
-   "title": "Legendairy Holsteins embrace youngstock monitoring technology",
-   "link": "https://www.agriland.ie/farming-news/legendairy-holsteins-embrace-youngstock-monitoring-technology/",
-   "publisher": "Agriland",
-   "via": "Agriland",
-   "region": "world",
-   "snippet": "Farming in Co. Fermanagh, Vicki Byers, alongside her husband Dale, manage a 200-pedigree Holstein herd under the prefix name of Legendairy Holsteins. It’s an autumn-calving herd producing 12,000L/cow, with cows housed all year-round. Running a busy indoor herd while raising three young children is a…",
-   "cats": [
-    "dairy",
-    "iot"
-   ],
-   "published": "2026-11-30T15:00+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas"
-  },
-  {
-   "title": "畜産経営 収益増へ支援重要",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WczhwS3JKNzItLTFmald4anhWeUgtUzdWYXhkMGhGYWNVTlFUWmtrdzhPbGlZUXNWcWg3RUhKeHU0RjVLemlSTUxkWWV2dHJ0OHQxLQ?oc=5",
-   "publisher": "公明党",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T14:52+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "帯広のファームノートが農水大臣賞 AIとIT活用した酪農支援で高評価",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvRzNYbFFHODhnZVpTTU9pOVVpcWNOTERmVG1CUHA4RldwSGVQVjMyaGRwLW92VXhSVFpPRlJLdDJzd1ZGVHRYQ2lWZlJXMWd6Wjhib0J0NG9qUQ?oc=5",
-   "publisher": "北海道新聞デジタル",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy",
-    "smart"
-   ],
-   "published": "2026-11-30T14:39+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Kenya Arrests Ol Pejeta CEO Over Elephant Tusks and Lion Skin",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zUC1UYjJYS1pQb2JqRXV3QnBrM2ZTa0JRd2taRm9QU2NUWkgxY08zeC02bGlmdWV2eXhVTXlucDQ4eEh5YnZrR3FLc3JDRnlyNDRwNEVzOVFZZl9WcUFqMV9fMEhVaGpmUkM3c1N3?oc=5",
-   "publisher": "www.suaralandak.co.id",
-   "via": "Google News Kenya",
-   "region": "africa",
-   "snippet": "",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T14:33+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "「農業の生産性の向上のためのスマート農業技術の活用の促進に関する法律」に基づき開発供給実施計画を認定しました",
-   "link": "https://www.affrc.maff.go.jp/docs/press/261130.html",
-   "publisher": "農林水産省 報道発表",
-   "via": "農林水産省 報道発表",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart",
-    "policy"
-   ],
-   "published": "2026-11-30T14:00+09:00",
-   "first_seen": "2026-12-07T13:06+09:00",
-   "lang": "ja",
-   "area": "japan",
-   "desc_checked": true
-  },
-  {
-   "title": "米やコーヒー農家向けに、農業技術に関する技術的なアドバイスを提供するAIアシスタントを開発する。",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU3JjbHhsam1ETmYtbUMwZ1RsRG5zM2tpNnNyZGNvWklVeUV1cmNUM2hRQVRnZ29KSjBpN2pndGFmTlVHSDRMaE52Skw2Q0FfZDNGV3NuZDNraEFBSnM5bEc2M2tHb1lvM2twV3QteFNudW5VaVM5dUZUakVvTGtldDk0Wlo4WnFzM1AyT2FlLW9IYXhjdUV6T1VMcXBTcm9jX0VKQU1COA?oc=5",
-   "publisher": "Vietnam.vn",
-   "via": "Google ニュース「農業 AI」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T13:35+09:00",
-   "first_seen": "2026-12-01T19:10+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Beyond the microscope: South Korean researchers test AI grading for Hanwoo embryos",
-   "link": "https://www.agnavigator.com/Article/2026/11/30/south-korean-researchers-test-ai-grading-for-hanwoo-embryos/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS",
-   "publisher": "FeedNavigator",
-   "via": "FeedNavigator",
-   "region": "world",
-   "snippet": "Researchers in South Korea are conducting field trials to determine whether artificial intelligence can improve pregnancy outcomes in Hanwoo cattle",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T13:10+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "overseas",
-   "desc_checked": true
-  },
-  {
-   "title": "豪州フィードロット部門、飼養頭数が過去最高（豪州）",
-   "link": "http://www.alic.go.jp/chosa-c/joho01_004460.html",
-   "publisher": "農畜産業振興機構（ALIC）",
-   "via": "農畜産業振興機構（ALIC）",
-   "region": "jp",
-   "snippet": "豪州フィードロット部門、飼養頭数が過去最高（豪州）",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T13:07+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "overseas"
-  },
-  {
-   "title": "Nigeria: Gombe Irrigation Project - Farmers Await Details of Compensation Plans",
-   "link": "https://allafrica.com/stories/202611300115.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Leadership] Gombe State's plan to rehabilitate the Balanga Irrigation Scheme has raised questions about the protection of farmers' land rights, compensation and community consultation, following the commencement of preparations for construction work at the facility.",
-   "cats": [
-    "general"
-   ],
-   "published": "2026-11-30T12:51+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "【農業DIY】プログラミング不要！AIとLINEで作る「ビニールハウス自動巻き上げシステム」",
-   "link": "https://agrijournal.jp/technology/96164/",
-   "publisher": "AGRI JOURNAL",
-   "via": "AGRI JOURNAL",
-   "region": "jp",
-   "snippet": "北海道の農家であり、現場で使える自動化装置を自作して発信している冨安さん。今回は、格安のパーツとChatGPTを組み合わせて自作した「LINE連携・自動巻き上げシステム」を紹介！AI を「専属エンジニア」として活用して、チャレンジしてみよう。 The post 【農業DIY】プログラミング不要！AIとLINEで作る「ビニールハウス自動巻き上げシステム」 first appeared on AGRI JOURNAL .",
-   "cats": [
-    "smart"
-   ],
-   "published": "2026-11-30T12:43+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "畜産現場に緊張…牛のランピースキン病、長崎の離島で相次ぎ確認 本土への感染拡大を警戒",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90Ql9tOFVIVDZvVjhFaXJIVGdDS05mMzBIYmFGMWUxWnd2OFQ3YkE4ZV9XLW5xbGNUVG1RRElzcnhmRGN0ZHR6cDIxZw?oc=5",
-   "publisher": "47NEWS",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T12:37+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "畜産現場に緊張…牛のランピースキン病、長崎の離島で相次ぎ確認 本土への感染拡大を警戒（長崎新聞）",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HbjVfNi1DS2Z6cVh5dVdjTEZ6SlFubkNWQVh3TUVDbHB0cHdwQmJmUnFjYWtaT1ljQnA5SzZHSldKeWwxMmFNRTlya3RjSlRac0FDU0tQQ2gydnVZMDVXaF9oUkFMZlJ6QXJSU3ZFbFphTFRIZEV2WV80czQ3c1U?oc=5",
-   "publisher": "Yahoo!ニュース",
-   "via": "Google ニュース「酪農」",
-   "region": "jp",
-   "snippet": "",
-   "cats": [
-    "dairy"
-   ],
-   "published": "2026-11-30T12:34+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "[ITmedia PC USER] 時代はやっぱりAM4!?――PCIe 4.0対応の新CPU「Ryzen 5 5500F」が約1.7万円で登場",
-   "link": "https://www.itmedia.co.jp/pcuser/articles/2611/30/news042.html",
-   "publisher": "ITmedia",
-   "via": "ITmedia",
-   "region": "jp",
-   "snippet": "先週は、AMDからSocket AM4対応のミドルレンジCPU「Ryzen 5 5500F」が登場して注目を集めた。その他、ASUS JAPANと「鬼武者」がコラボしたRadeon RX 9070 XTカードや、“お尻レス”のつまみ持ち特化マウスなども売り出されている。",
-   "cats": [
-    "iot"
-   ],
-   "published": "2026-11-30T12:10+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "ja",
-   "area": "japan"
-  },
-  {
-   "title": "Sudan: Int'l Partners Warn of Rising Famine Risk in Sudan",
-   "link": "https://allafrica.com/stories/202611300080.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Dabanga] The EU, US, UK and more than 20 countries have warned that Sudan faces a worsening hunger crisis, urging the warring parties to remove restrictions on aid deliveries and allow humanitarian access.",
-   "cats": [
-    "policy",
-    "general"
-   ],
-   "published": "2026-11-30T11:56+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "africa"
-  },
-  {
-   "title": "Kenya: Farmers Demand Cheaper Vaccines As Livestock Disease Threatens Herds",
-   "link": "https://allafrica.com/stories/202611300040.html",
-   "publisher": "AllAfrica Agriculture",
-   "via": "AllAfrica Agriculture",
-   "region": "africa",
-   "snippet": "[Capital FM] Nairobi -- Livestock farmers have called on the government to lower the cost of animal vaccines, warning that high prices are putting disease prevention beyond the reach of small-scale producers and exposing their herds to avoidable losses.",
-   "cats": [
-    "dairy",
-    "policy"
-   ],
-   "published": "2026-11-30T11:55+09:00",
-   "first_seen": "2026-11-30T19:56+09:00",
-   "lang": "en",
-   "area": "africa"
   }
  ]
 }
